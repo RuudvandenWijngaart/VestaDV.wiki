@@ -5,14 +5,14 @@
 * [[A.2 Functioneel ontwerp en Rekenregels]]
 * [[A.3 Toepassingsgebied en beperkingen van Vesta]]
 
-[[B)-Installatie-instructies]]
-B.1-Installeren-van-Vesta]]
-B.2-Check-werking-Vesta-na-Installatie]]
-B.3-Bekende-issues]]
-B.4-Issue-pagina]]
-B.5-Mantis]]
-B.6-Advanced]]
-B.7-Tips-voor-de-gebruiker]]
+[[B) Installatie instructies]]
+* [[B.1 Installeren van Vesta]]
+* [[B.2 Check werking Vesta na Installatie]]
+* [[B.3 Bekende issues]]
+* [[B.4 Issue pagina]]
+* [[B.5 Mantis]]
+* [[B.6 Advanced]]
+* [[B.7 Tips voor de gebruiker]]
 
 [[C) Rekenen met het model]]
 
