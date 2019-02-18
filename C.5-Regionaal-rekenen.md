@@ -1,0 +1,1 @@
+Om voor Vesta een regionale doorrekening te maken zijn verschillende stappen nodig. Om een ruimtelijke selectie te maken moeten de stappen worden doorlopen die hier beschreven staan.

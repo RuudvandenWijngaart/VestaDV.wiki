@@ -1,0 +1,65 @@
+## BAG Inleiding
+De bron voor de vastgoed informatie voor woningen en utiliteit in Vesta is de [BAG](https://www.kadaster.nl/bag).
+
+De [BAG](https://www.kadaster.nl/bag) is een historische database waarin voor meerdere tijdsperioden informatie over panden en verblijfsobjecten is opgenomen. In Vesta wordt gebruik gemaakt van een momentopname (een zogenaamd snapshot) uit de BAG, voor de deskundige versie betreft dit: 1 januari 2016.  
+
+De BAG wordt vrijwel dagelijks geupdate en beschikbaar gesteld. Het is mogelijk om de in Vesta gebruikte BAG te updaten (bijvoorbeeld om vergelijkingen te maken tussen verschillende jaren). Hiervoor kan gebruikt gemaakt worden van dezelfde GeoDMS software als gebruikt in Vesta.
+Wel dient hiervoor de door Object Vision beschikbaar gestelde BAG_Toolkit gedownload te worden, zie: 
+
+http://www.objectvision.nl/geodms/projects/bag-toolkit, sectie: Download en download the Vesta versie.
+
+## BAG ToolKit
+De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor meerdere toepassingen, waaronder Vesta. De Toolkit bestaat uit 3 configuraties, waarvan voor Vesta de eerste twee relevant zijn:
+* Xml2FSS: Om de BAG te converteren van xml-formaat naar het interne fss-formaat van de GeoDMS
+* MakeSnapshot: Om een momentopname van de BAG te maken en een aantal relevante afleidingen te doen
+* Geocode: Om te geocoderen op basis van de adressen van de BAG
+
+## Update de BAG, Stappenplan:
+1. Download de BAG van [inspireadressen](http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadressen.xml). Hier vindt u een zip file met meer dan 3.000 xml files.
+Maak de bronfolder: %SourceDataDir%/BAG/_date_/NGR aan voor deze XML bestanden, waarbij _date_ wordt vervangen door de datum genoemd in de zip file met als formaat: yyyymmdd.
+
+2. Unzip de BAG_Toolkit bestanden (dubbele unzip).
+
+3. Open het bestand Xml2FSS.dms met een text editor (bijvoorbeeld Crimson Editor).
+
+4. Configueer in dit bestand de datum waar de xml bestanden zijn uitgepakt (_date_) op regel 27: `parameter<string> date = 'date'`, met als formaat: yyyymmdd. Bewaar het bestand.
+
+5. Open het Xml2FSS.dms in de GeoDMSGUI en update het item: MaakFSSBestanden, door te dubbelklikken op het item in de TreeView. Het verwerken van de XML bestanden kan even duren.
+
+6. De resulterende FSS bestanden zijn weggeschreven naar een folder: %SourceDataDir%/BAG/_date_/FSS.new folder. Hernoem de FSS.new subfolder naar FSS.
+
+
+Alle XML bestanden zijn nu verwerkt tot een set van FSS bestanden per BAG ObjectType. Hieruit kunnen momentopnames van de BAG gemaakt worden.
+
+7. Open het bestand MakeSnapshot.dms met een text editor (bijvoorbeeld Crimson Editor).
+
+8. Pas in dit bestand op regel 27 de code aan: `parameter<string> FSSDir := '%SourceDataDir%/BAG/20161211/fss'`
+, door de datum te vervangen door de datum subfolder waarin de FSS bestanden zijn verwerkt (zie 3).
+
+9. Een nieuwe momentopname wordt geconfigurerd op regel 30 met de volgende code: `container snapshot_20160101 := MakeSnapshot( 20160101[eenheden/datum] );` Pas de datum aan aan de gewenste momentopname datum of voeg een nieuwe regel toe met deze datum (formaat yyyymmdd). Bewaar het bestand.
+
+10. Optioneel kan de momentopname gemaakt worden voor een geografische selectie op basis van een extent. Zie hiervoor: http://www.objectvision.nl/geodms/projects/bag-toolkit/make-snapshot#GS
+
+11. Voor een volledige Vesta snapshot is ook het OHN(Object Hoogte Nederland) bestand nodig. Neem contact op met PBL als u hier niet over beschikt. Het bestand dient in de folder "%SourceDataDir%/PblPrivData/OHN/BAG_pand_hoogte.fss" te worden geplaatst.
+
+12. Open het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_/MaakVolledigeSnapshot voor een volledige snapshot. Dit proces kan even duren. 
+
+13. De momentopname uit de BAG is nu weggeschreven in de folder:
+%SourceDataDir%/BAG/snapshots.ext/_date_.new folder. 
+Hernoem de `date.new` subfolder naar date.
+
+## Extra Attributen
+
+Er is nu een momentopname gemaakt van de BAG, waarbij tevens 2 extra attributen voor panden zijn aangemaakt:
+
+o type_woonpand_rel: een attribuut coderingen voor woonpandtypes, te weten:
+* 0: geen wooonpand
+* 1: vrijstaand 
+* 2: twee onder 1 kap 
+* 3: hoekwoning 
+* 4: tussenwoning 
+* 5: meergezinspand 
+
+Dit attribuut is volledig afgeleid van de pand geometrie en de vbo - pand relatie uit de BAG. Zie voor een [voorbeeld] (http://maps.objectvision.nl/gallery/?layers=BRT,PANDTYPERING_OBJECTVISION_PAND_TYPE,&zoom=12&lat=455152.3&lon=138916.52&language=nl)  
+
+o nr_bouwlagen: Dit attribuut is bepaald door de panden te relateren aan het Object Hoogte Bestand Nederland (OHN). De veronderstelde verdiepingshoogte hierbij is 2.8 meter (dit is inclusief de vloerdikte).
