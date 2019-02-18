@@ -5,6 +5,4 @@ Wij wensen u een interessante onderzoeksreis met het Vesta model!
 Het Vesta team.
 
 # Eerdere versies
-De laatste versie van het Vesta model is versie 3.3 (dag datum XXXX). De wijzigingen ten opzichte van eerdere versies staan respectievelijk in de documenten [[Wijzigingen Vesta 3.2| https://github.com/RuudvandenWijngaart/VestaDV/blob/master/20180609_Wijzigingen%20Vesta%203.2.pdf]] en [[Wijzigingen Vesta 3.3| nader in te vullen]]. 
-
-Test.
+De laatste versie van het Vesta model is versie 3.3 (dag datum XXXX). De wijzigingen ten opzichte van eerdere versies staan respectievelijk in de documenten [[Wijzigingen Vesta 3.2| https://github.com/RuudvandenWijngaart/VestaDV/blob/master/20180609_Wijzigingen%20Vesta%203.2.pdf]] en [[Wijzigingen Vesta 3.3| nader in te vullen]].
