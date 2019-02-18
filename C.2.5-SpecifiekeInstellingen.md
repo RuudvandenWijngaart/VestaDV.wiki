@@ -121,5 +121,16 @@ Daarnaast is het ook mogelijk om een vaste warmteprijs op te geven, hierbij word
 
 De laatste instelling is de GroenGasFactor, deze factor geeft aan welk aandeel van het geleverde gas wordt geleverd door groen gas. Op dit moment wordt er binnen Vesta vanuit gegaan dat dit voor eenzelfde prijs gebeurd als gewoon aardgas. Er vindt dus niet een aparte berekening gemaakt voor de prijs van groen gas per m3 met een afweging per gebouweigenaar. De GroenGasFactor heeft daarom nu nog voornamelijk effect op de CO2-emissies gerelateerd aan gas. Het is natuurlijk wel mogelijk om deze in de toekomst aan te passen, zodat doorgerekend kan worden hoeveel CO2-emissies worden uitgestoten in bepaalde zichtjaren.
  
-[[images/UserInput1_Overige instellingen.jpg]] 
+[[images/UserInput1_Overige instellingen.jpg]]
+
+# Voormalig UserInput4
+Zoals in [[UserInput1|B.3.2 UserInput1]] al is uitgelegd is het mogelijk om elke instelling uit [[UserInput1|B.3.2 UserInput1]] ook op te nemen in UserInput4. Hierbij geldt het principe dat wanneer er niks wordt opgegeven in UserInput4 uit wordt gegaan van de instellingen in [[UserInput1|B.3.2 UserInput1]]. In het voorbeeld dat hieronder verder toegelicht wordt zijn er twee aanpassingen ten opzichte van [[UserInput1|B.3.2 UserInput1]], namelijk de instellingen voor energiebesparing en gebiedsopties. Hierbij geldt dat deze instellingen in UserInput4 alleen worden beschreven voor 2020, maar in de [[Runfile|B.3.1 Runfile]] wordt aangegeven dat de instellingen voor 2020 worden overgenomen voor 2030, 2040 en 2050. Het is mogelijk dit aan te passen, maar daarvoor kunnen andere UserInput files worden aangemaakt.
+
+In het voorbeeld hieronder wordt energiebesparing toegepast wanneer dit rendabel is. Dit wordt ingesteld doordat de instelling “SpringMeestRendabel” op ‘True’ staat. Deze rentabiliteitsafweging wordt uitgevoerd voor alle besparingsopties waar ‘Always’ is ingevuld, dus wanneer er staat ‘Criteria/Always’ dan wordt deze overgang meegenomen in de rentabiliteitsafweging. In het onderstaand voorbeeld worden dus alle overgangen meegenomen in de rentabiliteitsafweging. De schilsprong wordt alleen gedaan wanneer deze rendabel is, waarbij het natuurlijk ook kan zijn dat er meerdere schilsprongen rendabel zijn. Hierbij wordt de meest rendabele optie voor de eigenaar dan geselecteerd. 
+ 
+[[images/UserInput4_Energiebesparing.jpg]] 
+
+Daarnaast is het mogelijk om het aantal gebiedsopties in te stellen dat wordt meegenomen in het betreffende zichtjaar, waarbij het ook mogelijk is om te variëren in welke gebiedsopties worden meegenomen. Het minimum van de in te stellen gebiedsopties is 0 en het maximum is 5. Het gekozen aantal moet ook terugkomen in de opties hieronder, wanneer het ingestelde aantal 5 dan moeten eronder ook 5 gebiedsopties terugkomen. In deze opties geldt ook dat de volgorde hierin een belangrijke rol speelt. Dit bepaald namelijk de volgorde waarin de gebiedsopties worden meegenomen. Hierbij wordt per gebied eerst gekeken of optie 1 rendabel is, wanneer deze niet rendabel is dan wordt gekeken naar de rentabiliteit van optie 2 enz.. Hierdoor kan het zo zijn dat optie 2 misschien wel meer rendabel is dan optie 1, maar omdat optie 1 eerder in de rangorde staat wordt deze toegepast. De volgorde van de gebiedsopties is dus een belangrijke input voor Vesta. 
+ 
+[[images/UserInput4_Gebiedsopties.jpg]] 
 

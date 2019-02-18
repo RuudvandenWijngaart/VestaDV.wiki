@@ -1,6 +1,99 @@
 # Elementen in naamgeving
 
-To be written.
+Work in progress...
 
-# PlanRegio
+## algemeen
+* K: kosten
+* O: opbrengsten
+* P: prijs
+* V: vraag
+* R: ratio
+* L: lengte
+* E: eigenaar
+* D: deelnemer
+* SF: schalingsfactor
+* _i: initieel
+* m: maatschappelijk
+* _tr: transport (gas/electriciteit)
+* _di: distributie (gas/electriciteit)
+* pt: primair transport
+* id: inpandinge distributie
+* R_: relatieve fractie
+* Rj_: groeifactor (eenheid is yr^-1)
+* Rs_: ratio subsidie
+* _pm: per meter
+* _lv: leverancier
+* _id: inpandige distributie 
+* _wd: wijk distributie
+* _gv: gebouwverbetering
+* mr: maatschappelijk rendement
+* ow: opwekking energieproducenten
+* _lo: lokale opwekking
+* wd: wijkdistributie
+* _hv: huurverlaging
+* PR: planregio
+* ASW: aansluitwaarde
+
+## bebouwingscomponenten:
+* BC: bebouwings component
+* _w: woningen
+* _bw : bestaande woningen
+* _u: utiliteit
+* _nw : nieuwe woningen
+* _bu : bestaande utiliteit
+* _nu : nieuwe utiliteit
+* _bt : bestaande glastuinbouw
+* _nt : nieuwe glastuinbouw
+
+## opwekking:
+* Zon_PV : zonnepanelen
+* mWKK : micro warmte kracht koppeling
+* EWV: elektrische weerstandsverwarming
+* eWP: elektrische warmtepomp
+* hWP: hybride warmtepomp
+* COP: coefficient of performance
+
+## energiedragers
+* _g: gas
+* _e: elektricteit
+
+## financieel
+* Ki_: investering
+* Kj_: annualisering investering tegen rentevoet actor
+* Km_: annualisering investering tegen maatchappelijk rendement
+* Ko_: kosten onderhoud per jaar
+* Kt_: kosten totaal per jaar
+* Ka_: kosten administratie per jaar
+* _excl: exclusief BTW
+* _incl: inclusief BTW
+* O_net: netto opbrengsten
+* NCW: netto contante waarde
+* EIA: energie investerings aftrek
+* EEA: energie exploitatie aftrek
+
+## energielabels en sprongen:
+* A..G: Label A..G
+* AP: A+
+* H: Huidig
+* T: Tussenlabel
+* S_x_y: Labelsprong van x naar y.
+
+## emissies
+* CO2: koolstofdioxide
+* NOx: stikstofoxiden
+* SO2: zwaveldioxide
+* VOS: vluchtige organische stoffen 
+* TS:  totaalstof, een combinatie van verschillende vormen van fijnstof (voornamelijk PM 2.5 en PM 10).
+
+## warmtenetten
+* WOS: Warmteoverdrachtstation
+
+## eenheden
+* MU: modelunit
+* JU: jointunit
+
+## leercurves
+* Cx: Curve x
+
+## PlanRegio
 De in Vesta onderscheiden clustering tbv toewijzing van de meeste gebiedsopties. Default is PlanRegio gedefinieerd als  CBS buurten. PlanRegio is ook in te stellen op: PC4, 2km blok en 500m blok.
