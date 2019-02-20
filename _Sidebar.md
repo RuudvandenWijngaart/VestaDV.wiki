@@ -1,9 +1,9 @@
 **Navigatiepaneel**
 
 [[A) Algemene Beschrijving]]
-* [[A.1 Introductie]]
-* [[A.2 Functioneel ontwerp en Rekenregels]]
-* [[A.3 Toepassingsgebied en beperkingen van Vesta]]
+* [[A.1 Functioneel ontwerp en Rekenregels]]
+* [[A.2 Toepassingsgebied en beperkingen van Vesta]]
+* [[A.3-Vesta-glossary.md]]
 
 [[B) Installatie instructies]]
 * [[B.1 Installeren van Vesta]]

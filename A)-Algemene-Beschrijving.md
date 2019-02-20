@@ -4,7 +4,10 @@ Het model weegt de kosten van gebouwmaatregelen om energie te besparen, per indi
 
 De rekentijd varieert van enkele minuten tot een uur afhankelijk van het aantal zichtjaren, maatregelen, de gewenste uitvoer en de hardware. Vesta wordt gemodelleerd met de GeoDMS software die is ontwikkeld door ObjectVision. Het model wordt gebruikt door experts van het  PBL en TNO en sinds januari 2017 wordt Vesta ook via deze GitHub-pagina als open source aangeboden waardoor ook andere organisaties het kunnen gebruiken.
 
-Onder de sub-pagina [[A.1 Functioneel ontwerp en Rekenregels]] vindt u meer informatie over de ontwikkelingsgeschiedenis van het model, de ontwerpdocumenten én rekenregels.
+**Verder in onderdeel A...**
+* De sub-pagina [[A.1 Functioneel ontwerp en Rekenregels]] geeft u meer informatie over de ontwikkelingsgeschiedenis van het model, de ontwerpdocumenten én rekenregels.
+* De sub-pagina [[A.2 Toepassingsgebied en beperkingen van Vesta]] geeft u meer informatie over de doeleinden waarvoor het Vesta model geschikt is, maar ook waarvoor het model minder geschikt is.
+* De sub-pagina [[A.3-Vesta-glossary.md]] geeft een overzicht van afkortingen en terminologie die veelvuldig terugkomt in de code van het model. Deze pagina is bedoeld als naslagwerk.
 
-Onder de sub-pagina [[A.2 Toepassingsgebied en beperkingen van Vesta]] kunt u meer lezen over de doeleinden waarvoor het Vesta model geschikt is, maar ook waarvoor het model minder geschikt is.
+
 
