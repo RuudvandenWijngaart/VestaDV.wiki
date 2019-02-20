@@ -1,6 +1,6 @@
-# Elementen in naamgeving
+Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig terugkomt in de code van het model. Deze pagina is bedoeld als naslagwerk.
 
-Work in progress...
+*Nota bene: Het overzicht is op dit moment nog niet volledig en daarom nog in ontwikkeling.*
 
 ## algemeen
 * K: kosten
