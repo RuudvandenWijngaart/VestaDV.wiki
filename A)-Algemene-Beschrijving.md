@@ -7,7 +7,7 @@ De rekentijd varieert van enkele minuten tot een uur afhankelijk van het aantal 
 **Verder in onderdeel A...**
 * De sub-pagina [[A.1 Functioneel ontwerp en Rekenregels]] geeft u meer informatie over de ontwikkelingsgeschiedenis van het model, de ontwerpdocumenten én rekenregels.
 * De sub-pagina [[A.2 Toepassingsgebied en beperkingen van Vesta]] geeft u meer informatie over de doeleinden waarvoor het Vesta model geschikt is, maar ook waarvoor het model minder geschikt is.
-* De sub-pagina [[A.3-Vesta-glossary.md]] geeft een overzicht van afkortingen en terminologie die veelvuldig terugkomt in de code van het model. Deze pagina is bedoeld als naslagwerk.
+* De sub-pagina [[A.3 Vesta glossary]] geeft een overzicht van afkortingen en terminologie die veelvuldig terugkomt in de code van het model. Deze pagina is bedoeld als naslagwerk.
 
 
 
