@@ -1,4 +1,4 @@
-﻿Op deze pagina wordt de thematische ordening van de Vesta model Wiki nader toegelicht. Deze Wiki omvat een verzameling van verschillende pagina’s die zelfstandig leesbaar zijn. We raden de modelleur aan om de Wiki chronologisch te doorlopen middels het navigatiepaneel om zo goed te kunnen doorgronden hoe men het Vesta model kan gebruiken. Voor een snelle introductie tot het Vesta model kan de modelleur zelf de inschatting maken welke pagina's hij of zij in detail doorneemt en welke hij of zij als naslagwerk in ogenschouw neemt.
+﻿Op deze pagina wordt de thematische ordening van de Vesta model Wiki nader toegelicht. Deze Wiki omvat een verzameling van verschillende pagina’s die zelfstandig leesbaar zijn. We raden de modelleur echter aan om de Wiki chronologisch te doorlopen middels het navigatiepaneel om zo goed te kunnen doorgronden hoe men het Vesta model kan gebruiken. Voor een snelle introductie tot het Vesta model kan de modelleur zelf de inschatting maken welke pagina's hij of zij in detail doorneemt en welke hij of zij als naslagwerk in ogenschouw neemt.
 
 **De Wiki is als volgt opgezet:**
 
