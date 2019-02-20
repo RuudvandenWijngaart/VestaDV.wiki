@@ -3,7 +3,7 @@
 [[A) Algemene Beschrijving]]
 * [[A.1 Functioneel ontwerp en Rekenregels]]
 * [[A.2 Toepassingsgebied en beperkingen van Vesta]]
-* [[A.3-Vesta-glossary.md]]
+* [[A.3 Vesta glossary]]
 
 [[B) Installatie instructies]]
 * [[B.1 Installeren van Vesta]]
