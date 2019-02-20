@@ -1,4 +1,22 @@
-Welkom op de home pagina van dé Wiki van het **Vesta model** van het Planbureau voor de Leefomgeving. Het **Vesta model** is een rekenmodel voor warmteopties in de gebouwde omgeving. Op deze Wiki pagina vindt u *praktische informatie* over wat het Vesta model is en waarvoor het model gebruikt kan worden. Deze informatie omvat de *installatie instructies*, *gebruikershandleiding* en *hands-on voorbeelden* om met het model te leren werken. Een uitgebreide beschrijving van de opbouw van de Wiki vindt u onder de [[Algemene Beschrijving | A) Algemene Beschrijving]] van de Wiki. Daarnaast kunt u aan de rechterzijde in de 'sidebar' gemakkelijk navigeren naar uw onderwerp van interesse. 
+Welkom op de home pagina van dé Wiki van het **Vesta model** van het Planbureau voor de Leefomgeving. Het **Vesta model** is een rekenmodel voor warmteopties in de gebouwde omgeving. Op deze Wiki pagina vindt u *praktische informatie* over wat het Vesta model is en waarvoor het model gebruikt kan worden. 
+
+De Vesta model Wiki bestaat uit een verzameling van verschillende pagina’s die zelfstandig leesbaar zijn. De model Wiki is echter ook thematische geordend om de modelleur te helpen snel bij zijn of haar onderwerp van interesse aan te komen. We raden de beginnende modelleur aan om de Wiki chronologisch te doorlopen middels het navigatiepaneel - zie rechterzijde - om zo goed te kunnen doorgronden hoe men het Vesta model kan gebruiken. Voor een snelle introductie tot het Vesta model kan de modelleur zelf de inschatting maken welke pagina's hij of zij in detail doorneemt en welke hij of zij als naslagwerk in ogenschouw neemt.
+
+**De Wiki is als volgt opgezet:**
+
+**[[Onderdeel A| A) Algemene beschrijving]]:** Hier wordt ingegaan op de algemene achtergrond van Vesta: Waarvoor Vesta is ontworpen en voor welke doeleinden is het wel én niet geschikt.
+
+**[[Onderdeel B| B) Installatie instructies]]:** Om met het Vesta model aan de slag te kunnen gaan moet de modelleur allereerst het model installeren. In dit onderdeel wordt stapsgewijs toegelicht welke bestanden, programma's en instellingen er benodigd zijn voor een goede werking van het Vesta model. Tevens bevat dit onderdeel een aantal tips & tricks bedoelt om de modelleur te helpen in de bediening van het Vesta model.
+
+**[[Onderdeel C| C) Technische beschrijving]]:** Dit onderdeel gaat in op de technische opzet van het Vesta model zelf. Allereerst worden de verschillende *structuren* van het Vesta model toegelicht. Vervolgens wordt aan de hand van de Grafische User Interface de modelleur meegenomen om de structuur en inhoud van het model te leren kennen.
+
+**[[Onderdeel D| D) Het bedienen van het model]]:** Nu de modelleur de structuur van het model kent en weet hoe hij of zij met het model kan interacteren wordt in dit onderdeel dieper ingegaan op de daadwerkelijke bediening van het model. In dit onderdeel leert de modelleur hoe hij of zij met het model kan rekenen en model aanpassingen kan doen. In dit onderdeel wordt tevens ingegaan op de mogelijkheid om het model op regionaal niveau modeloutput weg te laten schrijven - standaard is de output namelijk geaggregeerd tot Nationaal niveau.
+
+**[[Onderdeel E| E) Presentatie van resultaten]]:** Nadat de batch-berekeningen voltooid zijn is er een grote hoeveelheid output gegenereerd. Om deze output makkelijk te analyseren zijn er verschillende Excel templates ontworpen welke de output omzetten naar handzame grafieken en tabellen. 
+
+**[[Onderdeel F| F) Voorbeelden van scenarioberekeningen]]:** Aan de hand van scenarioberekeningen worden voor enkele instellingen voorbeelden gegeven hoe bestanden aangepast kunnen worden binnen de Vesta data. 
+
+**[[Onderdeel G| G) Documentatie Vesta wiki-versies]]:** De productieversie (masterversie) van Vesta ontwikkelt zich. Om te zorgen dat gebruikers de wiki-documentatie voor eerdere (openbare) Vesta versies kunnen terugvinden wordt deze hier opgeslagen. Voor de code van de huidige en eerdere versies van het Vesta-model zelf verwijzen we naar de pagina [[‘Code’| https://github.com/RuudvandenWijngaart/VestaDV ]] binnen de VestaDV GitHub. 
 
 Wij wensen u een interessante onderzoeksreis met het Vesta model!
 
