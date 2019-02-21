@@ -22,4 +22,4 @@ Wanneer de gebruiker een foutmelding heeft is altijd een goede eerste optie om e
 
 **Reken met een grid**
 
-als je met een grid rekent werkt dat alleen met een lege startstate voor restwarmte en rapportageregio NL.
+Wanneer je met een grid rekent werkt dat alleen met een lege startstate voor restwarmte en rapportageregio NL.
