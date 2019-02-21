@@ -2,7 +2,7 @@ Vesta is een uitgebreid model en daarom is het handig om soms enkele handigheden
 
 **Zoeken in Crimson Editor**
 
-Het is mogelijk om binnen Crimson Editor te zoeken in alle verschillende dms-files tegelijk. Dit kan makkelijk zijn wanneer een gebruiker wilt weten waar een bepaalde variabele/parameter (nog meer) in de code te vinden is. Om dit te doen moeten de volgende stappen gezet worden:
+Het is mogelijk om binnen [[Crimson Editor| B.1-Installeren-van-Vesta#installatie-overige-software]] te zoeken in alle verschillende dms-files tegelijk. Dit kan makkelijk zijn wanneer een gebruiker wilt weten waar een bepaalde variabele/parameter (nog meer) in de code te vinden is. Om dit te doen moeten de volgende stappen gezet worden:
 -	Open Crimson Editor
 -	Open een dms-bestand
 -	Klik op het kopje ‘Search’, er verschijnt dan een drop-down lijst met hierin ‘Find in Files’ waarmee een pop-up browser wordt geopend (Shortcut: CTRL+SHIFT+F)
