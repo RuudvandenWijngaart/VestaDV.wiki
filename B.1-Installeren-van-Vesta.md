@@ -33,8 +33,7 @@ Maak een hoofdfolder onder de root van de schijf aan genaamd "Vesta" of kies een
 Ga naar https://github.com/RuudvandenWijngaart/VestaDV en klik op de groene knop "Clone or Download" en kies voor Download zip. Plaats de uitgepakte bestanden (de map VestaDV-master) in de map genaamd "PD". (Let op bij uitpakken, selecteer de PD-map).
 
 * Installatie Vesta SourceData:  
-Laadt de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V33/]] en pak deze uit in de Vesta-folder. Hierbij kan op dit moment worden gekozen tussen twee SourceData bestanden, met (SourceData32.zip) of zonder Ruimtelijke Ontwikkeling (SourceData32_Ruimtelijke_Ontwikkeling_uit.zip). Download het SourceData bestand dat u wilt gebruiken, voor de werking van Vesta heeft u maar één van deze bestanden nodig. De zip-file is password-protected en kan worden opgevraagd bij het Vesta-team van PBL. Mocht de ftp site niet werken, dan kunt u contact opnemen met info-vesta@pbl.nl, dan versturen we u het bestand via wetransfer. Op de ftp-site staat ook nog de oude versie van de SourceData behorende bij github-versie 53f08425ef0ba16078b240821400a2e716e6c3e4 (19 april 2018) genaamd SourceData31.
-
+Laadt de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V33/]] en pak deze uit in de Vesta-folder. De zip-file is password-protected en kan worden opgevraagd bij het Vesta-team van PBL. 
 Na deze installatiestappen dient de gehele folderstructuur er als volgt uit te zien in de Windows Verkenner:  
 [[images/mapsstructuur_vesta.jpg]]
 
