@@ -10,7 +10,15 @@
 * Glastuinbouwbestand 2018
 * HT-warmtebronnen 2018
 
+# Modellering HT-warmtenetten
 
+* Hulpketels nu aangeslagen volgens grootverbruikerstarieven aardgas
+* Kosten wijkdistributie meergezinswoningen gecorrigeerd voor overlap met inpandig
+* Precariobelasting niet langer meegenomen voor nieuw aan te leggen infrastructuur
+* Buurtoppervlaktes gecorrigeerd voor aandeel binnenwater
+* Percentage collectief verwarmde meergezinswoningen in basisjaar verlaagd naar 15%
+* Aansluittarieven en vastrecht geactualiseerd op ACM-warmtebesluit 2019
+* Kosten aardgasketels utiliteit verlaagd op basis van nieuwe Arcadis-kengetallen
 
 # Overige aanpassingen
 
