@@ -1,6 +1,6 @@
 Na installatie van Vesta dient gecheckt te worden of Vesta daadwerkelijk gebruikt kan worden. Open hiervoor de shortcut GeoDms Gui 7182 x64 onder het startmenu (of onder de groep GeoDMS) of browse naar het bestand "GeoDmsGui.exe" (in sommige browsers: GeoDmsGui.Application) onder de map waar de geodms-sofware is geïnstalleerd (Bij default gekozen bestandslocatie installatie "../Program Files/ObjectVision/GeoDms7182").
 
-De onderstaande screendumps laten de stappen zien die doorlopen dienen te worden om de check uit te voeren. Na openen van het bestand "GeoDmsGui.exe" verschijnt de volgende vrijwel lege GUI-interface van Vesta met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder), verdere uitleg zie [[C.2.1 Werken met de GUI]].
+De onderstaande screendumps laten de stappen zien die doorlopen dienen te worden om de check uit te voeren. Na openen van het bestand "GeoDmsGui.exe" verschijnt de volgende vrijwel lege GUI-interface van Vesta met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder), verdere uitleg zie [[C.1.3 Vesta configuratiestructuur en de GUI]].
 
 [[images/startscherm_na_installatie_vesta_stap1.jpg]]  
 
@@ -28,7 +28,7 @@ Check in het oppopmenu onder het tabblad "General Settings" dat de volgende pade
 - Kopje External programs, DMS Editor: Het pad naar de executable van in dit geval de Crimson Editor. Dit zou bijvoorbeeld kunnen zijn:  
 C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"   
     
-[[images/startscherm_na_installatie_vesta_stap6.jpg]]    
+[[images/Vesta_oude_versie_options_menu_v2.jpg]]
 
 Vervolgens dient er op de OK-knop te worden gedrukt, dan popt waarschijnlijk de melding op "new LocalDataDir only becomes active after restarting the GeoDMS". Sluit de GUI af met het zwarte kruisje in de rechterbovenhoek. De executable dient vervolgens opnieuw te worden opgestart (zie wederom de eerste stap).  
  
@@ -37,7 +37,7 @@ Vervolgens dient er op de OK-knop te worden gedrukt, dan popt waarschijnlijk de 
 
 Browse in de containterstructuur naar (bijvoorbeeld):
 VestaRun/Vesta/BronData/WarmteBronnen/RestWarmte/bron/P (dubbelklik)
-Als het goed is verschijnt de kaart zoals in de onderstaande screendump. Indien dit niet het geval is, het betreffende containeritem is dan rood, is dat een teken dat er iets niet goed is gegaan. Een veel voorkomend probleem is bijvoorbeeld dat het pad naar de SourceData niet goed staat. Er verschijnen dan meldingen bij het openen van containteritems zoals "Error reading geographic reference info from" of "Cannot read data from .... because DBF Error: Cannot open .... for read (2: No such file or directory)". Andere issues zie [[F.5 Bekende issues]].
+Als het goed is verschijnt de kaart zoals in de onderstaande screendump. Indien dit niet het geval is, het betreffende containeritem is dan rood, is dat een teken dat er iets niet goed is gegaan. Een veel voorkomend probleem is bijvoorbeeld dat het pad naar de SourceData niet goed staat. Er verschijnen dan meldingen bij het openen van containteritems zoals "Error reading geographic reference info from" of "Cannot read data from .... because DBF Error: Cannot open .... for read (2: No such file or directory)". Andere issues zie [[B.3 Bekende issues]].
   
 [[images/startscherm_na_installatie_vesta_stap8.jpg]]    
 
