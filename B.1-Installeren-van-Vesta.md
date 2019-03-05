@@ -44,8 +44,10 @@ GeoDms Version 7.182 for x64
 Klik in het volgende scherm op x64  
 Kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
-[[images/installatieschermen_setup_geodms7180.jpg]]  
-Voorbeeld van installatiescherm voor versie 7.180
+[[images/installatieschermen_setup_geodms7182.jpg]]
+[[images/installatieschermen_setup_geodms7182_2.jpg]]  
+
+Voorbeeld van installatiescherm voor versie 7.182
 
 # Installatie overige software
 * Installatie editor:  
@@ -58,7 +60,7 @@ Kies voor de default voorgestelde bestandslocaties indien er geen reden is om hi
 
 * Installatie Python:  
 Ten behoeve van verdere verwerking van de Vesta-reken-resultaten dient nog als laatste het volgende geïnstalleerd te worden, ga naar:  
-https://www.python.org/download/releases/2.7    
+https://www.python.org/download/releases/2.7
 Browse een stukje naar beneden en kies:  
 Windows X86-64 MSI Installer (2.7.0) 1 (sig)
   
@@ -71,7 +73,7 @@ Naast Python wordt bij de verwerking van de resultaten ook gebruik gemaakt van M
 Dit is het programma dat default gebruikt wordt, het is ook mogelijk dit met andere software te doen.
 
 # Controle
-Om te controleren of de installatie goed is gegaan kunt u de instructies op  [[F.2 Check werking Vesta na installatie]] volgen.
+Om te controleren of de installatie goed is gegaan kunt u de instructies op  [[B.2 Check werking Vesta na installatie]] volgen.
 
 # Herinstallatie Geodms
 
