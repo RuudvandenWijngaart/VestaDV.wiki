@@ -18,7 +18,7 @@
 
 [[C) Technische Beschrijving]]
 * [[C.1 Vesta structuren]]
-  * [[C.1.1 Vesta folderstructuur]]
+  * [[C.1.1 Vesta PD folderstructuur]]
   * [[C.1.2 Vesta SourceData structuur]]
   * [[C.1.3 Vesta configuratiestructuur en de GUI]]
 * [[C.2 Invoer]]
