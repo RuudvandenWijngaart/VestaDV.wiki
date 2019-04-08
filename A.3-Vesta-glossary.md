@@ -33,6 +33,7 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * _hv: huurverlaging
 * PR: planregio
 * ASW: aansluitwaarde
+* T: Temperatuur
 
 ## bebouwingscomponenten:
 * BC: bebouwings component
