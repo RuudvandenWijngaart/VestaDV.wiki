@@ -10,7 +10,7 @@ Stappen:
 
 3. Ga in de TreeView naar de container `/Parameters/Bijstook/Vermogensaandelen`.
 
-4. Press Ctrl-E: In Crimson Editor wordt nu de bijbehorende configuratie code geopend. Activeer Crimson Editor om deze code te zien. Zie ook [[C.2 Rekenen met de GUI procedure#run-instellingen]].
+4. Press Ctrl-E: In Crimson Editor wordt nu de bijbehorende configuratie code geopend. Activeer Crimson Editor om deze code te zien. Zie ook [[C.1.3 Vesta configuratiestructuur en de GUI#Navigeren van de GeoDMS GUI naar de programmacode:]].
 
 5. Wijzig nu bijvoorbeeld de hoeveelheid capaciteit die vanuit de primaire bron nodig is, bijvoorbeeld van 0.30 naar 0.50. Zie [[http://www.objectvision.nl/geodms/modellers-guide/modellers-guide-basic-structure-and-syntax]] voor info over de GeoDMS script syntax.
 
