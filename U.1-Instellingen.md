@@ -19,10 +19,10 @@ Deze bestanden bevatten zowel parameters als de rekenregels waarin wordt gebruik
 
 De bestanden met parameters in de Vesta-config staan in verschillende bestanden, op verschillende locaties. Zo staan de bestanden [[BronData|B.3.4 BronData]], [[Infraparams|B.3.5 InfraParams]] en [[ScenarioSpecs|B.3.6 ScenarioSpecs]] op de volgende locatie:
 
-Vesta/PD/cfg/stam
+Vesta/PD/model/stam
 
 En staan de bestanden [[KostenBatenSchema|B.3.7 KostenBatenSchema]] en [[VestaRun|B.3.8 VestaRun]] in de volgende map:
 
-Vesta/PD/cfg/stam/CalculationSchemes
+Vesta/PD/model/stam/CalculationSchemes
 
 Deze verschillende bestanden worden verder beschreven in [[Onderdeel B.3|B.3 Instellingen]]. Een overzicht van het grootste deel van de parameters binnen Vesta is te vinden in het volgende bestand: [Parameteroverzicht](https://github.com/RuudvandenWijngaart/VestaDV/blob/master/Runs/20180629_Documentatie_Parameters_Invoerbestanden_RunInstellingen_GitHub.xlsx).

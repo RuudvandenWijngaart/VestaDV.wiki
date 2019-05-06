@@ -4,7 +4,7 @@ Stappen:
 
 2. Zorg dat de detail-Page (te toggelen met Ctrl-1) zichtbaar is op het tabblad Metadata, hier is een brondocument te zien.
 
-3. Druk op Ctrl-E: Uw tekst editor opent `%projDir%\cfg\stam\CalculationSchemes\VestaRun.dms` met de cursor bij de definitie van Rj_Precario_m. Hier is te zien:
+3. Druk op Ctrl-E: Uw tekst editor opent `%projDir%\model\stam\CalculationSchemes\VestaRun.dms` met de cursor bij de definitie van Rj_Precario_m. Hier is te zien:
 
 > 	`parameter<Eur_Yr_m> Rj_Precario_m := 4.3[Eur_Yr_m]`
 

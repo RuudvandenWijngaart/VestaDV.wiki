@@ -2,7 +2,7 @@ Stappen:
 
 1. Open een Vesta model configuratie in de GeoDmsGui.exe en ga naar /RunContext/Y20x0/VestaRunData/Onderhoud
 
-2. Druk op Ctrl-E: Uw tekst editor opent %projDir%\cfg\stam\CalculationSchemes\VestaRun.dms met de cursor bij de definitie van de verschillende onderhoudsfactoren als jaarlijkse rate op een aantal soorten gedane initiele investeringen.
+2. Druk op Ctrl-E: Uw tekst editor opent %projDir%\model\stam\CalculationSchemes\VestaRun.dms met de cursor bij de definitie van de verschillende onderhoudsfactoren als jaarlijkse rate op een aantal soorten gedane initiele investeringen.
 R_Onderhoud definieert het aandeel netto onderhoudskosten als aandeel in de totale O&M kosten; het overige aandeel is uiteraard ter dekking van Administratiekosten die standaard ieder de helft van de totale O&M kosten verondersteld zijn. Een `Rj_WOS := 0.03 [_yr] / R_Onderhoud;` geeft dus aan dat de totale jaarlijkse O&M kosten gerelateerd aan Warmte Overdracht Stations 0.03 / 0.5 = 0.06 = 6% van de initiele investeringen daarin bedragen.
 
 3. Wijzig, sla op (Ctrl-S) en ga terug naar de GeoDmsGui en druk op Ctrl-R om het model opnieuw te laden, verbeter eventuele sytax fouten.  Let op dat wijziging van deze definitie effect heeft op alle zichtjaren en in alle hierna uit te voeren runs in dezelfde %projDir% aangezien deze modelconfiguratie file  vanuit alle runs (indirect) wordt aangeroepen.

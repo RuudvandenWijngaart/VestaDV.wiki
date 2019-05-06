@@ -1,5 +1,5 @@
 # Voormalig KostenBatenSchema
-Een groot deel van de rekenregels binnen het Vesta model zijn opgenomen in CalculationSchemes.dms. Dit bestand is op de volgende directory te vinden: \PD\VestaDV-master\cfg\stam. Binnen dit dms-bestand worden weer andere dms-bestanden aangeroepen, daarom is er binnen de modelstructuur ook een map ‘CalculationSchemes’. Deze is te vinden op de volgende directory: \ PD\VestaDV-master\cfg\stam\CalculationSchemes. In deze map zijn verschillende dms-bestanden te vinden, maar enkele van deze dms-bestanden bevatten parameters ter ondersteuning van deze berekeningen. KostenBatenSchema.dms is één van deze bestanden, een ander bestand is [[VestaRun|B.3.8 VestaRun]].
+Een groot deel van de rekenregels binnen het Vesta model zijn opgenomen in CalculationSchemes.dms. Dit bestand is op de volgende directory te vinden: \PD\VestaDV-master\model\stam. Binnen dit dms-bestand worden weer andere dms-bestanden aangeroepen, daarom is er binnen de modelstructuur ook een map ‘CalculationSchemes’. Deze is te vinden op de volgende directory: \ PD\VestaDV-master\model\stam\CalculationSchemes. In deze map zijn verschillende dms-bestanden te vinden, maar enkele van deze dms-bestanden bevatten parameters ter ondersteuning van deze berekeningen. KostenBatenSchema.dms is één van deze bestanden, een ander bestand is [[VestaRun|B.3.8 VestaRun]].
 
 Naast de rekenregels voor het berekenen van de rentabiliteit van warmtenetten worden binnen KostenBatenSchema.dms ook parameters beschreven gerelateerd aan deze warmtenetten. Hierbij gaat het om diverse aspecten van een warmtenet, zoals de lengte van het aan te leggen primaire net en secundaire net. Daarnaast worden hier diverse investeringskosten meegenomen, zoals de investeringskosten gerelateerd aan de Warmte-Overdracht Stations (WOS) of de capaciteitskosten voor het aansluiten van utiliteit of huishoudens. Enkele voorbeelden van parameters opgenomen in KostenBatenSchema.dms zijn:
 -	Verliespercentage van warmte in het secundaire leidingnet
@@ -7,7 +7,7 @@ Naast de rekenregels voor het berekenen van de rentabiliteit van warmtenetten wo
 -	Aantal meter leiding per aansluiting in het secundaire net
 
 # Voormalig VestaRun
-Net als [[KostenBatenSchema|B.3.7 KostenBatenSchema]] is VestaRun.dms te vinden op de volgende directory: \PD\VestaDV-master\cfg\stam\CalculationSchemes.
+Net als [[KostenBatenSchema|B.3.7 KostenBatenSchema]] is VestaRun.dms te vinden op de volgende directory: \PD\VestaDV-master\model\stam\CalculationSchemes.
 
 Het bestand VestaRun.dms beschrijft verschillende parameters, waaronder enkele invoerparameters voor de WKO berekeningen. De berekening van WKO volgt een andere methode dan voor de andere gebiedsopties, waarbij WKO bottom-up wordt gemodelleerd. De rekenmethode voor WKO wordt verder toegelicht in het onderdeel [[Rekenregels|B.5 Rekenregels]]. Naast de inputparameters voor WKO worden ook enkele algemene kostenposten hier ingesteld, zoals het percentage Onderhoud & Beheer (O&B) kosten van de investeringskosten en de administratiekosten. Enkele voorbeelden van parameters opgenomen in VestaRun.dms zijn:
 -	Leerfactoren voor een WKO systeem
