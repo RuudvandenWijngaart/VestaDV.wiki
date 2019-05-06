@@ -26,13 +26,13 @@ b.       Windows versie: Vista, 7, 8, of 10
 # Installatie Vesta
 Alvorens met Vesta te kunnen werken dienen de volgende drie stappen doorlopen te worden:
 
-1. Aanmaken folderstructuur:    
+**1. Aanmaken folderstructuur:**
 Maak een hoofdfolder onder de root van de schijf aan genaamd "Vesta" of kies een eigen gekozen naam en bovenliggende folderstructuur. Maak in de folder Vesta de volgende folders aan: "PD" en "LD". PD staat voor Project Directory en LD staat voor Local Data.
 
-2. Installatie VestaDV project map:  
+**2. Installatie VestaDV project map:**
 Ga naar https://github.com/RuudvandenWijngaart/VestaDV en klik op de groene knop "Clone or Download" en kies voor Download zip. Plaats de uitgepakte bestanden (de map VestaDV-master) in de map genaamd "PD". (Let op bij uitpakken, selecteer de PD-map).
 
-3. Installatie Vesta SourceData:  
+**3. Installatie Vesta SourceData:**
 Laadt de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V33/]] en pak deze uit in de Vesta-folder. De zip-file is password-protected en kan worden opgevraagd bij het Vesta-team van PBL. 
 Na deze installatiestappen dient de gehele folderstructuur er als volgt uit te zien in de Windows Verkenner:  
 [[images/mapsstructuur_vesta.jpg]]
