@@ -35,8 +35,10 @@ Vervolgens dient er op de OK-knop te worden gedrukt, dan popt waarschijnlijk de 
  
 [[images/startscherm_na_installatie_vesta_stap7.jpg]]    
 
-Browse in de containterstructuur naar (bijvoorbeeld):
-VestaRun/Vesta/BronData/WarmteBronnen/RestWarmte/bron/P (dubbelklik)
+*Nota bene: Controleer ook of de verwijzing naar de SourceData op het tabblad 'ConfigSettings' in het dialoogvenster 'Tools/Options' overeenkomt met de mapstructuur op uw schijf. De term '%sourceDataDir%/Vesta' wijst aan dat achter het gedefineerde SourceData pad op het tabblad 'General settings' er ook nog een map genaamd 'Vesta' te vinden is vóórdat de verscheidene submappen van de SourceData aan bod komen.*
+
+# Testen of alles werkt
+Browse in de containterstructuur naar (bijvoorbeeld): VestaRun/Vesta/BronData/WarmteBronnen/RestWarmte/bron/P (dubbelklik of CTRL+M)
 Als het goed is verschijnt de kaart zoals in de onderstaande screendump. Indien dit niet het geval is, het betreffende containeritem is dan rood, is dat een teken dat er iets niet goed is gegaan. Een veel voorkomend probleem is bijvoorbeeld dat het pad naar de SourceData niet goed staat. Er verschijnen dan meldingen bij het openen van containteritems zoals "Error reading geographic reference info from" of "Cannot read data from .... because DBF Error: Cannot open .... for read (2: No such file or directory)". Andere issues zie [[B.3 Bekende issues]].
   
 [[images/startscherm_na_installatie_vesta_stap8.jpg]]    
