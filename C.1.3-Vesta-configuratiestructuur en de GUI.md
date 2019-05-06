@@ -48,6 +48,7 @@ In het voorbeeld zien we de volgende iconen:
 * [[images/table_grid_icon.jpg]] Een container met daaronder ook data items, alle data items die hetzelfde domein hebben als het eerste item in de container kunnen in een tabel worden opgevraagd. 
 * [[images/wiskundig_verzamelteken_icon.jpg]] De berekening van een eenheid aan, er kan geen data worden opgevraagd.
 
+## Navigeren van de GeoDMS GUI naar de programmacode:
 Vanuit de GUI kan direct geschakeld worden naar de code, mits de DMS Editor goed geconfigureerd is, zie [[B.2 Check werking Vesta na Installatie]] bij External programs. 
 Selecteer een item in de TreeView en activeer de rechtermuisknop optie: ‘Edit Config Source’.
 

@@ -1,4 +1,4 @@
-[[Gebruikerschil parameters|E.1 Gebruikerschil parameters]] zijn model parameters die gedefinieerd worden in de in te lezen run script file zelf in plaats van door verschillende run files aangeroepen model component scripts. Alle schil parameters zijn te vinden in de `container Parameters` in %projdir%\Runs\Run4Combi_2016_Referentie.dms zelf (en in aan te passen kopieën daarvan), tbv het eenvoudig kunnen dupliceren en wijzigen van deze run configuraties
+[[Gebruikerschil parameters|F.1 Gebruikerschil parameters]] zijn model parameters die gedefinieerd worden in de in te lezen run script file zelf in plaats van door verschillende run files aangeroepen model component scripts. Alle schil parameters zijn te vinden in de `container Parameters` in %projdir%\Runs\Run4Combi_2016_Referentie.dms zelf (en in aan te passen kopieën daarvan), tbv het eenvoudig kunnen dupliceren en wijzigen van deze run configuraties
 
 #Wijzigen benodigde capaciteit vanuit het primaire net voor gebiedsopties.
 
