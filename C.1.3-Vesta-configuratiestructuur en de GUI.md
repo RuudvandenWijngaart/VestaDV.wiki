@@ -15,7 +15,7 @@ Op het eerste gezicht lijkt de logica van de Treeview in de GUI mogelijk moeilij
 
 Na deze definitiecontainers wordt alle benodigde invoerdata voor de modelberekeningen ingelezen vanuit de container 'Invoer' - zie voor meer informatie de pagina [[C.2 Invoer]]. Onder de container 'Invoer' vallen tevens de scenario-instellingen die men definieert voor het uitvoeren van een run. Hiervoor kijkt men met name naar de container [['DefaultInstellingen'|C.2.4 DefaultInstellingen]] en in tweede instantie de container [['SpecifiekeInstellingen'|C.2
 
-De volgende stap is het inlezen van de rekenschema's voor de berekeningen die het model uitvoert. Deze stap vindt plaats in de container [[C.3 Model | 'model']]. Deze rekenschema's worden gebruikt ten behoeve van het doorrekenen van de [[C.4 TussenResultaten | 'TussenResultaten']] en [[C.5 Resultaten | 'Resultaten']].
+De volgende stap is het inlezen van de rekenschema's voor de berekeningen die het model uitvoert. Deze stap vindt plaats in de container [['model' | C.3 Model]]. Deze rekenschema's worden gebruikt ten behoeve van het doorrekenen van de [['TussenResultaten' | C.4 TussenResultaten]] en [['Resultaten' | C.5 Resultaten]].
 
 Binnen de container 'TussenResultaten' bevinden zich verschillende 'zichtjaren'. Binnen deze zichtjaren is er wederom een grote diversiteit  aan containers, waarbij de containers wederom worden getoond op basis van de volgorde van de berekeningen in het model. Op basis van de containers is het dus mogelijk de verschillende stappen in de modelberekeningen te doorlopen, waarbij de structuur van het model duidelijker wordt. Op het eerste gezicht dus een beetje een chaotische indeling, maar wanneer de gebruiker met het model gaat werken wordt deze snel logischer.
 
