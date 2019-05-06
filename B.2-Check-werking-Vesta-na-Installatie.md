@@ -35,7 +35,7 @@ Vervolgens dient er op de OK-knop te worden gedrukt, dan popt waarschijnlijk de 
  
 [[images/startscherm_na_installatie_vesta_stap7.jpg]]    
 
-*Nota bene: Controleer ook of de verwijzing naar de SourceData op het tabblad 'ConfigSettings' in het dialoogvenster 'Tools/Options' overeenkomt met de mapstructuur op uw schijf. De term '%sourceDataDir%/Vesta' wijst aan dat achter het gedefineerde SourceData pad op het tabblad 'General settings' er ook nog een map genaamd 'Vesta' te vinden is vóórdat de verscheidene submappen van de SourceData aan bod komen.*
+*Nota bene: Controleer ook of de verwijzing naar de SourceData op het tabblad **'ConfigSettings'** in het dialoogvenster **'Tools/Options'** overeenkomt met de mapstructuur op uw schijf. De term **'%sourceDataDir%/Vesta'** wijst aan dat achter het gedefineerde SourceData pad op het tabblad **'General settings'** er ook nog een map genaamd **'Vesta'** te vinden is vóórdat de verscheidene submappen van de SourceData aan bod komen.*
 
 # Testen of alles werkt
 Browse in de containterstructuur naar (bijvoorbeeld): VestaRun/Vesta/BronData/WarmteBronnen/RestWarmte/bron/P (dubbelklik of CTRL+M)
