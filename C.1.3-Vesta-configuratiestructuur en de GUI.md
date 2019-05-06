@@ -1,9 +1,9 @@
 # Voormalig Werken met de GUI
-Met de informatie over de folderstructuur van Vesta in het achterhoofd (zie [[B.1 Vesta Directories]]) is het tijd om Vesta te starten. De GeoDMS Graphical User Interface (GUI) kan worden gebruikt om naar de berekeningen van Vesta te kijken, door voor gewenste zichtjaren (2020, 2030, 2040 en 2050) tabellen en kaarten op te vragen. Naast de GUI kan ook gebruik gemaakt worden van een GeoDMS batch tool (zie [[C.1 Rekenen met de batch procedure]]). De GUI is geschikt voor interactief werken ten behoeve van modelinzicht en modelontwikkeling, de batch tool om (veel) eindresultaten te genereren. 
+Met de informatie over de [[Vesta PD en LD folderstructuur | C.1.1 Vesta PD en LD folderstructuur]] en de [[Vesta SourceData structuur | C.1.2 Vesta SourceData structuur]] in het achterhoofd is het tijd om Vesta te starten. De GeoDMS Graphical User Interface (GUI) kan worden gebruikt om naar de berekeningen van Vesta te kijken, door voor gewenste zichtjaren (2020, 2030, 2040 en 2050) tabellen en kaarten op te vragen. Naast de GUI kan ook gebruik gemaakt worden van een GeoDMS batch tool (zie [[D.1 Rekenen met de batch procedure]]). De GUI is geschikt voor interactief werken ten behoeve van modelinzicht en modelontwikkeling, de batch tool om (veel) eindresultaten te genereren. 
 
 Voor meer informatie over het gebruik van de GeoDmsGui, zie de laatste versie van de gebruikersdocumentatie voor de Gui van de Ruimtescanner, een ander model dat ook in de GeoDms omgeving is geimplementeerd: [[http://www.objectvision.nl/geodms/users-guide/geodms-gui]].
 
-#Onderdelen van de GeoDMS GUI
+## Onderdelen van de GeoDMS GUI
 De GeoDMS GUI bestaat uit 4 hoofdonderdelen:
 -	Treeview. De Treeview bevindt zich aan de linkerzijde van de GeoDMS GUI. Hierin wordt een overzicht gegeven van de alle items, opgedeeld in folders (containers). De iconen hebben verschillende betekenissen, zie onder. In de voorbeeldafbeelding hieronder zijn verschillende items weergegeven, waarbij een ‘+’ aangeeft dat een item subtitems heeft, welke zichtbaar worden wanneer op de ‘+’ gedrukt wordt.
 
@@ -30,7 +30,7 @@ Alles bij elkaar geeft dit dan het volgende beeld
 
 [[images/overzicht_geodms_GUI.jpg]]
  
-#Iconen in GeoDMS Treeview
+## Iconen in GeoDMS Treeview
 Met de GeoDMS GUI kunnen alle bron- of berekende data worden opgevraagd, waarbij afhankelijk van het type data en de configuratie deze in tabelvorm of ook ruimtelijk kunnen worden weergegeven. De verschillende iconen in de Treeview geven dit aan.
 
 [[images/Treeview_geodms.jpg]]
@@ -52,7 +52,7 @@ De (Crimson Editor) editor waarmee de code kan worden bekeken en eventueel aange
 
 [[images/crimson_editor.jpg]]
 
-# Voormalig Rekenen met de GUI procedure
+## Voormalig Rekenen met de GUI procedure
 Zoals besproken in [[B.6 Uitvoer]] en [[C) Rekenen met het model]] is het binnen de GeoDMS GUI mogelijk om de resultaten te zien van elke rekenstap binnen Vesta. De GeoDMS GUI is dus een manier om inzicht te krijgen in het rekenmodel, waarbij de resultaten van alle tussenstappen om te komen tot het eindresultaat (zoals berekend in de batch procedure) in te zien zijn. Hierbij is het mogelijk om de berekeningen te bekijken op individueel niveau waar deze op dit niveau berekend worden, daarnaast is het mogelijk om kaarten te laten zien van data met een ruimtelijk component.
 
 De GeoDMS software is voor veel gebruikers een nieuw programma en om snel aan de slag te kunnen met de GeoDMS software worden de belangrijkste componenten van dit programma toegelicht in [[onderdeel C.2.1|C.2.1 Werken met de GUI]]. 
