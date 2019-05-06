@@ -28,7 +28,7 @@ Check in het oppopmenu onder het tabblad "General Settings" dat de volgende pade
 - Kopje External programs, DMS Editor: Het pad naar de executable van in dit geval de Crimson Editor. Dit zou bijvoorbeeld kunnen zijn:  
 C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"   
     
-[[images/Vesta_oude_versie_options_menu_v2.jpg]]
+[[images/Vesta_nieuwe_versie_options_menu.jpg]]
 
 Vervolgens dient er op de OK-knop te worden gedrukt, dan popt waarschijnlijk de melding op "new LocalDataDir only becomes active after restarting the GeoDMS". Sluit de GUI af met het zwarte kruisje in de rechterbovenhoek. De executable dient vervolgens opnieuw te worden opgestart (zie wederom de eerste stap).  
  
