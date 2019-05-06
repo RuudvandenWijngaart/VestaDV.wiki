@@ -1,6 +1,4 @@
-Grofweg bestaat het model uit de volgende onderdelen:
-* **[[C.1.1 Vesta PD folderstructuur]]:** PD staat voor 'Project Directory'. In deze specifieke map op uw computer is de programmacode van het model te vinden alsook verscheidene databestanden en overige relevante bestanden.
-* **[[C.1.2 Vesta SourceData structuur]]:** ...
-* **[[C.1.3 Vesta configuratiestructuur en de GUI]]:** ...
-
-...
+Het Vesta model kent drie structuren die van belang zijn om goed te begrijpen:
+* **[[C.1.1 Vesta PD folderstructuur]]:** PD staat voor 'Project Directory'. De PD folderstructuur is een verzameling mappen waar de programmacode van het model te vinden is. Daarnaast zijn hier ook verscheidene databestanden en overige relevante bestanden te vinden.
+* **[[C.1.2 Vesta SourceData structuur]]:** SourceData, veelal ook in het kort 'SD', betreft het leeuwendeel van de invoerdata van het Vesta model. Deze data is geordend in een aantal mappen welke in dit onderdeel nader worden beschreven.
+* **[[C.1.3 Vesta configuratiestructuur en de GUI]]:** De configuratiestructuur is de wijze waarop de GeoDMS GUI de programmacode van het model 'leest'. In dit onderdeel leest hoe dit in zijn werk gaat in de GeoDMS.
