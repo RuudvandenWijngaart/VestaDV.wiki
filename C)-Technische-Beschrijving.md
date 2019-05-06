@@ -1,24 +1,8 @@
-Vesta is een uitgebreid model met een rijke variëteit aan ‘knoppen’ waar je aan kan draaien. In dit onderdeel wordt beschreven aan welke inputs, instellingen en parameters ‘gedraaid’ kan worden binnen Vesta en waar deze te vinden zijn binnen de code. Hierbij wordt begonnen met de structuur van het model, deze wordt beschreven in [[C.1 Vesta structuren]]. Hier wordt ingegaan op de opbouw van de verschillende typen data die worden onderscheiden binnen Vesta. Hierna wordt ingegaan op de achtergrond van verschillende [[invoerbestanden|B.2 Invoer]]  en [[instellingen|B.3 Instellingen]] die van belang zijn bij de samenstelling van een doorrekening. Vervolgens wordt een overzicht gegeven van hoe je de verschillende invoerbestanden en instellingen  samen stelt tot een doorrekening binnen Vesta in het onderdeel [[Run samenstellin|B.4 Run samenstelling]]. Hierbij wordt ook ingegaan op de basisinstellingen die nodig zijn om een doorrekening te starten met Vesta. Daarnaast zijn er enkele basisprincipes binnen Vesta die goed zijn om te weten wanneer een gebruiker begint met het maken van een doorrekening, deze worden toegelicht binnen [[rekenregels|B.5 Rekenregels]]. Als laatste wordt kort ingegaan op de [[uitvoer|B.6 Uitvoer]]. De verdere verwerking van de resultaten wordt verder beschreven in [[Presentatie van resultaten| D) Presentatie van resultaten]].
+Onderdeel C beslaat de Technische Beschrijving van het Vesta model, of in andere woorden, de modeltechnische handleiding voor modelleurs. Onderdeel C is verder onderverdeeld in vijf hoofdstukken:
+* In het onderdeel [[C.1 Vesta structuren]] wordt allereerst uitgelegd middels welke 'structuren' het Vesta model is ingedeeld. 
+* Vervolgens wordt in het onderdeel [[C.2 Invoer]] aan de hand van de 'configuratiestructuur' van het Vesta model de modelinvoer van het model besproken. In dit onderdeel wordt zowel invoerdata besproken als het concept van een 'modelrun'.
+* In het onderdeel [[C.3 Model]] worden, eveneens aan de hand van de configuratiestructuur, de rekenregels van het Vesta model nader bekeken.
+* In het onderdeel [[C.4 TussenResultaten]] wordt de 'tussentijdse uitvoer' van het model beschreven. Het Vesta rekent met 'zichtjaren' waarvoor een groot aantal tussenresultaten toegankelijk is via de grafische userinterface van het model (de GeoDMS GUI).
+* Het laatste onderdeel betreft [[C.5 Resultaten]]. In dit onderdeel wordt de uitvoer voor het laatste zichtjaar van het model beschreven. Dit onderdeel bevindt zich aan de onderkant van de configuratiestructuur, met andere woorden, het betreft het einde van een modeldoorrekening met het Vesta model.
 
-Het doel van [[onderdeel B|B) Technische beschrijving]] is dat de gebruiker een gevoel heeft van welke componenten invloed hebben op een doorrekening. Daarnaast is het doel om ook een handvat te geven voor de locatie en opbouw van deze componenten binnen Vesta. Gebruikers moeten een beeld hebben van de verschillende invoerbestanden, parameters en instellingen die een rol spelen binnen Vesta. Dit onderdeel geeft de handvatten voor het model zelf, maar in [[onderdeel C|C) Rekenen met het model]] wordt verder ingegaan op het daadwerkelijk maken van een doorrekening met Vesta. Om wat meer houvast te krijgen voor aanpassingen in het model worden in [[onderdeel E|E) Voorbeelden van scenarioberekeningen]] enkele voorbeelden gegeven van aanpassingen binnen de verschillende componenten.
-
-Hieronder wordt een eerste overzicht gegeven van de samenstelling van een doorrekening binnen Vesta:
-
-**LocalData Directory**: Map waarin de berekeningen van Vesta zelf plaatsvinden
-* Data: Ruwe output van Vesta wordt hier uiteindelijk weggeschreven
-
-**Sourcedata Directory**: Map waarin voornamelijk de ruimtelijke inputfiles van Vesta opgeslagen staan, data (beschreven in [[B.2 Invoer]]):
-* Puntbronnen
-* Geothermiecontour
-* WKO-contour
-* BAG-bestand
-* Energielabels
-
-**Project Directory**: Map met voornamelijk de code van Vesta zelf en nog enkele databestanden met de volgende namen:
-* Data ([[B.2 Invoer]])
-  * Energieprijzen ([[B.2.1 Energieprijzen]])
-  * Energiekentallen ([[B.2.2 Energiekentallen]])
-* Cfg, de kern van de Vesta-code ([[B.3 Instellingen]])
-  * Parameters 
-  * Instellingen
-o	Runs, de samenstelling van een doorrekening ([[B.3 Instellingen]] en [[B.4 Run samenstelling]])
+Onderdeel C is bedoeld als naslagwerk voor modelleurs. Het is een 'levend' document dat wordt uitgebreid en ge-update naar gelang er updates zijn aan het Vesta model. Goed om te vermelden is dat de structuur van onderdeel C overeen komt met de [[C.1.3 Vesta configuratiestructuur en de GUI | configuratiestructuur]] van het model. Deze keuze is bewust omdat het hiermee gemakkelijk wordt om te navigeren van de Wiki naar de GUI. Op termijn is het bovendien ook mogelijk om te navigeren van de GUI naar de overeenkomstige Wiki pagina via het 'metadata tabblad' van een specifieke container in de GUI.
