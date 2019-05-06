@@ -13,7 +13,7 @@ De GeoDMS GUI bestaat uit 4 hoofdonderdelen:
 
 Op het eerste gezicht lijkt de logica van de Treeview in de GUI mogelijk moeilijk te volgen doordat de volgorde van de containers vrij willekeurig lijkt te zijn. Dit is natuurlijk niet waar, de volgorde van containers in de Treeview is namelijk gebaseerd op de volgorde van de berekeningen. Zo worden bijvoorbeeld eerst de benodigde eenheden voor de berekeningen ingelezen vanuit de container 'Units', direct onder 'Referentie'. Vervolgens worden er respectievelijk ruimtelijke definities vanuit 'Geography' en classificaties ingelezen vanuit 'Classifications'. 
 
-Na deze definitiecontainers wordt alle benodigde invoerdata voor de modelberekeningen ingelezen vanuit de container 'Invoer' - zie voor meer informatie de pagina [[C.2 Invoer]]. Onder de container 'Invoer' vallen tevens de scenario-instellingen die men definieert voor het uitvoeren van een run. Hiervoor kijkt men met name naar de container [['DefaultInstellingen'|C.2.4 DefaultInstellingen]] en in tweede instantie de container [['SpecifiekeInstellingen'|C.2
+Na deze definitiecontainers wordt alle benodigde invoerdata voor de modelberekeningen ingelezen vanuit de container [['Invoer'|C.2 Invoer]]. Onder de container 'Invoer' vallen tevens de scenario-instellingen die men definieert voor het uitvoeren van een run. Hiervoor kijkt men met name naar de container [['DefaultInstellingen'|C.2.4 DefaultInstellingen]] en in tweede instantie de container [['SpecifiekeInstellingen'|C.2
 
 De volgende stap is het inlezen van de rekenschema's voor de berekeningen die het model uitvoert. Deze stap vindt plaats in de container [['model' | C.3 Model]]. Deze rekenschema's worden gebruikt ten behoeve van het doorrekenen van de [['TussenResultaten' | C.4 TussenResultaten]] en [['Resultaten' | C.5 Resultaten]].
 
@@ -49,7 +49,7 @@ In het voorbeeld zien we de volgende iconen:
 * [[images/table_grid_icon.jpg]] Een container met daaronder ook data items, alle data items die hetzelfde domein hebben als het eerste item in de container kunnen in een tabel worden opgevraagd. 
 * [[images/wiskundig_verzamelteken_icon.jpg]] De berekening van een eenheid aan, er kan geen data worden opgevraagd.
 
-Vanuit de GUI kan direct geschakeld worden naar de code, mits de DMS Editor goed geconfigureerd is, zie [[F.2 Check werking Vesta na Installatie]] bij External programs. 
+Vanuit de GUI kan direct geschakeld worden naar de code, mits de DMS Editor goed geconfigureerd is, zie [[B.2 Check werking Vesta na Installatie]] bij External programs. 
 Selecteer een item in de TreeView en activeer de rechtermuisknop optie: ‘Edit Config Source’.
 
 [[images/edit_config_source.jpg]]
