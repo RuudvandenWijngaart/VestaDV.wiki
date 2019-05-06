@@ -89,4 +89,4 @@ Bij het werken met de oude versie dient na het opstarten van de GUI voor de menu
 
 Tevens dienen padnamen in het options menu te worden aangepast onder het tabblad "General settings" (gedeelte paths) voor de LocalDataDir en de SourceDataDir zoals in de screendump hieronder.  
   
-[[images/Vesta_oude_versie_options_menu_v2.jpg]]
+[[images/Vesta_nieuwe_versie_options_menu.jpg]]
