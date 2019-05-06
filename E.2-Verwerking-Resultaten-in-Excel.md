@@ -3,7 +3,7 @@ De laatste stap in het verwerkingsproces van Vesta resultaten betreft het maken 
 Hierbij is het idee van beide sjablonen dat met relatief weinig stappen er gemakkelijk verschillende tabellen en grafieken gegeneerd worden.
 
 De sjablonen zijn beschreven in:
-* [[D.2.1 Flowtabel]]
-* [[D.2.2 Grootboek]]
-* [[D.2.3 AansluitingenBoek]]
-* [[D.2.4 Labelverdeling]]
+* [[E.2.1 Flowtabel]]
+* [[E.2.2 Grootboek]]
+* [[E.2.3 AansluitingenBoek]]
+* [[E.2.4 Labelverdeling]]
