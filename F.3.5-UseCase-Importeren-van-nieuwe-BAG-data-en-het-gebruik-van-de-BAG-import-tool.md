@@ -26,7 +26,7 @@ Maak de bronfolder: %SourceDataDir%/BAG/_date_/NGR aan voor deze XML bestanden, 
 
 5. Open het Xml2FSS.dms in de GeoDMSGUI en update het item: MaakFSSBestanden, door te dubbelklikken op het item in de TreeView. Het verwerken van de XML bestanden kan even duren.
 
-6. De resulterende FSS bestanden zijn weggeschreven naar een folder: %SourceDataDir%/BAG/_date_/FSS.new folder. Hernoem de FSS.new subfolder naar FSS.
+6. De resulterende FSS bestanden zijn weggeschreven naar een folder: `%SourceDataDir%/BAG/_date_/FSS.new` folder. Hernoem de FSS.new subfolder naar FSS.
 
 
 Alle XML bestanden zijn nu verwerkt tot een set van FSS bestanden per BAG ObjectType. Hieruit kunnen momentopnames van de BAG gemaakt worden.
@@ -38,9 +38,9 @@ Alle XML bestanden zijn nu verwerkt tot een set van FSS bestanden per BAG Object
 
 9. Op regel 27 wordt vervolgens aangegeven van welk moment een snapshot gemaakt dient te worden. Door het aanpassen van de parameter "SnapShotDate    := 20190101[eenheden/datum];" kunt u aangeven welk moment moet worden gekozen. De parameter "SnapshotBaseDir" op regel 29 bepaalt waar het resultaat zal worden opgeslagen. Bewaar het bestand na het aanpassen van de nodige instellingen.
 
-10. Het is ook mogelijk een momentopname te maken voor een geografische selectie. Op deze manier worden alleen panden meegenomen die binnen de aangegeven gebiedsgrenzen vallen. Op regel 82 in hetzelfde bestand MakeSnapshot.dms vindt u de volgende of soortgelijke invoer: "StorageName     = "%SourceDataDir%/hulpbestanden/buurt/20190430_CBS_buurt_2019.shp"". Op deze regel kan naar een bestand met gebiedsgrenzen worden verwezen (in shape formaat). Bij het maken van de snapshot zal dit bestand worden aangehouden om te bepalen welke panden wel en niet worden meegenomen.
+10. Het is ook mogelijk een momentopname te maken voor een geografische selectie. Op deze manier worden alleen panden meegenomen die binnen de aangegeven gebiedsgrenzen vallen. Op regel 82 in hetzelfde bestand MakeSnapshot.dms vindt u de volgende of soortgelijke invoer: `StorageName     = "%SourceDataDir%/hulpbestanden/buurt/20190430_CBS_buurt_2019.shp"`. Op deze regel kan naar een bestand met gebiedsgrenzen worden verwezen (in shape formaat). Bij het maken van de snapshot zal dit bestand worden aangehouden om te bepalen welke panden wel en niet worden meegenomen.
 
-11. Voor een volledige Vesta snapshot is ook het PHN (Pand Hoogte Nederland) bestand nodig. Dit bestand is te downloaden via http://www.objectvision.nl/outgoing/PHN/PHN_20181001_fss.zip. Binnen de BAG-toolkit vindt u in de map cfg/MakeSnapshot/MakeSnapshot/ het bestand "afleidingen.dms". Binnen "afleidingen.dms" vidnt u op regel 25 een verwijzing naar de locatie van het hoogtebestand dat is gedownload. Standaard staat dit ingesteld op %SourceDataDir%/PHN/PHN_20181001.fss. Controleer hiermee of het bestand op de juiste locatie staat.
+11. Voor een volledige Vesta snapshot is ook het PHN (Pand Hoogte Nederland) bestand nodig. Dit bestand is te downloaden via http://www.objectvision.nl/outgoing/PHN/PHN_20181001_fss.zip. Binnen de BAG-toolkit vindt u in de map cfg/MakeSnapshot/MakeSnapshot/ het bestand "afleidingen.dms". Binnen "afleidingen.dms" vidnt u op regel 25 een verwijzing naar de locatie van het hoogtebestand dat is gedownload. Standaard staat dit ingesteld op `%SourceDataDir%/PHN/PHN_20181001.fss`. Controleer hiermee of het bestand op de juiste locatie staat.
 
 12. Open het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_/MaakVolledigeSnapshot voor een volledige snapshot. Dit proces kan even duren. 
 
