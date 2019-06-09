@@ -6,4 +6,3 @@ De pdf horende bij Vesta 3.1 is hier te vinden:
 De pdf horende bij Vesta 3.2 is hier te vinden:
 [[Wiki tekst Vesta 3.2| https://github.com/RuudvandenWijngaart/VestaDV/blob/master/doc/20180608_Wiki tekst Vesta 3.2.pdf]]
 
-20180608_Wiki tekst Vesta 3.2.pdf
