@@ -2,7 +2,7 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 
 *Nota bene: Het overzicht is op dit moment nog niet volledig en daarom nog in ontwikkeling.*
 
-## algemeen
+## Algemeen
 * K: kosten
 * O: opbrengsten
 * P: prijs
@@ -35,7 +35,7 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * ASW: aansluitwaarde
 * T: Temperatuur
 
-## bebouwingscomponenten:
+## Bebouwingscomponenten:
 * BC: bebouwings component
 * _w: woningen
 * _bw : bestaande woningen
@@ -54,11 +54,11 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * hWP: hybride warmtepomp
 * COP: coefficient of performance
 
-## energiedragers
+## Energiedragers
 * _g: gas
 * _e: elektricteit
 
-## financieel
+## Financieel
 * Ki_: investering
 * Kj_: annualisering investering tegen rentevoet actor
 * Km_: annualisering investering tegen maatchappelijk rendement
@@ -72,29 +72,29 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * EIA: energie investerings aftrek
 * EEA: energie exploitatie aftrek
 
-## energielabels en sprongen:
+## Energielabels en sprongen:
 * A..G: Label A..G
 * AP: A+
 * H: Huidig
 * T: Tussenlabel
 * S_x_y: Labelsprong van x naar y.
 
-## emissies
+## Emissies
 * CO2: koolstofdioxide
 * NOx: stikstofoxiden
 * SO2: zwaveldioxide
 * VOS: vluchtige organische stoffen 
 * TS:  totaalstof, een combinatie van verschillende vormen van fijnstof (voornamelijk PM 2.5 en PM 10).
 
-## warmtenetten
+## Warmtenetten
 * WOS: Warmteoverdrachtstation
 
-## eenheden
+## Eenheden
 * MU: modelunit
 * JU: jointunit
 
-## leercurves
+## Leercurves
 * Cx: Curve x
 
 ## PlanRegio
-De in Vesta onderscheiden clustering tbv toewijzing van de meeste gebiedsopties. Default is PlanRegio gedefinieerd als  CBS buurten. PlanRegio is ook in te stellen op: PC4, 2km blok en 500m blok.
+De in Vesta onderscheiden clustering tbv. toewijzing van de meeste gebiedsopties. Default is PlanRegio gedefinieerd als  CBS buurten. PlanRegio is ook in te stellen op: PC4, 2km blok en 500m blok.
