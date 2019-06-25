@@ -6,11 +6,6 @@ Het Vesta model weegt de kosten van gebouwmaatregelen om energie te besparen, pe
 
 De rekentijd van Vesta varieert van enkele minuten tot een uur afhankelijk van het aantal zichtjaren, maatregelen, de gewenste uitvoer en de hardware. Vesta wordt gemodelleerd met de GeoDMS software die is ontwikkeld door ObjectVision. Het model wordt gebruikt door experts van het  PBL en TNO en sinds januari 2017 wordt Vesta ook via deze GitHub-pagina als open source aangeboden waardoor ook andere organisaties het kunnen gebruiken.
 
-### Beperkingen van het model
-Zoals ieder model kent ook het Vesta model beperkingen waarvan men zich bewust moet zijn wanneer men het model gebruikt en de resultaten interpreteert. In het Vesta model zijn de belangrijkste warmtevoorzieningsoplossingen van het moment gemodelleerd: HR- aardgasketels, de elektrische warmtepomp, collectieve warmtevoorzieningsopties (uit verschillende bronnen) en isolatie. Op de lange termijn, tot en met 2050, is het echter de verwachting dat in toenemende mate ook relatief nieuwe technologieën zullen worden toegepast in de warmtevoorziening. Hierbij kan gedacht worden aan de hybride warmtepomp en vraag/aanbod gestuurde warmtenetten. Het Vesta model is op dit moment (nog) niet in staat om deze opkomende en innovatieve technologieën mee te nemen in de modelberekeningen.
-
-Vesta is een economisch rekenmodel waar actoren investeringsbeslissingen zuiver op basis van financiële prikkels nemen én altijd investeren in verduurzaming van de warmtevoorziening wanneer er een positieve businesscase is. In de praktijk baseren actoren hun investeringsbeslissingen echter ook op niet-financiële aspecten (zoals persoonlijke voorkeuren) en is bijvoorbeeld ook de beschikbaarheid van investeringsruimte van belang. Daarom dient er bij de interpretatie van de modelresultaten aandacht besteed te worden aan de sociaal-bestuurlijke haalbaarheid.
-
 **Verder in onderdeel A...**
 * De sub-pagina [[A.1 Functioneel ontwerp en Rekenregels]] geeft u meer informatie over de ontwikkelingsgeschiedenis van het model, de ontwerpdocumenten én rekenregels.
 * De sub-pagina [[A.2 Toepassingsgebied en beperkingen van Vesta]] geeft u meer informatie over de doeleinden waarvoor het Vesta model geschikt is, maar ook waarvoor het model minder geschikt is.
