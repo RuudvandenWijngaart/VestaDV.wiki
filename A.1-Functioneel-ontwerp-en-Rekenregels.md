@@ -2,7 +2,7 @@ In 2011 is het PBL begonnen met de ontwikkeling van Vesta. Tussen 2011 en nu zij
 
 Via op de pagina van de bovenstaande link zijn verschillende rapporten over de ontwikkeling van Vesta te vinden over de tijd, waarbij [Functioneel Ontwerp Vesta 3.0](https://github.com/RuudvandenWijngaart/VestaDV/blob/master/doc/pbl-2017-functioneel-ontwerp-vesta-3.0_3196.pdf) het laatste rapport is over de modelontwikkelingen van Vesta zelf. In het Functioneel Ontwerp Vesta 3.0 staan de rekenregels van Vesta beschreven, met daarbij ook de bronnen waar de data vandaan komt. Verder wordt een toelichting gegeven van de onderbouwing voor de rekenregels.
 
-Binnen de algemene beschrijving van het Vesta model, welke in december 2017 verschenen is ([[Voorbeeldberekeningen|http://www.pbl.nl/publicaties/het-vesta-mais-ruimtelijk-energiemodel-voor-de-gebouwde-omgeving-algemene-beschrijving]]), wordt ook ingegaan op de uitkomsten die kunnen worden gegenereerd met Vesta 3.1. Dit is geen daadwerkelijke analyse van bepaalde typen beleid, maar in dit rapport wordt een beeld geschetst van de verschillende outputs die zijn opgenomen in Vesta 3.1 en die nu ‘automatisch’ uit Vesta komen. 
+Binnen de algemene beschrijving van het Vesta model, welke in december 2017 verschenen is ([[Voorbeeldberekeningen|http://www.pbl.nl/publicaties/het-vesta-mais-ruimtelijk-energiemodel-voor-de-gebouwde-omgeving-algemene-beschrijving]]), wordt ook ingegaan op de uitkomsten die kunnen worden gegenereerd met Vesta 3.1. Dit is echter geen daadwerkelijke analyse van bepaalde typen beleid. In dit rapport wordt een beeld geschetst van de verschillende outputs die zijn opgenomen in Vesta 3.1 en die nu ‘automatisch’ uit Vesta komen. 
 
 
 
