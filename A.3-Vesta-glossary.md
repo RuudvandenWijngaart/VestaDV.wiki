@@ -46,7 +46,7 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * _bt : bestaande glastuinbouw
 * _nt : nieuwe glastuinbouw
 
-## opwekking:
+## Opwekking:
 * Zon_PV : zonnepanelen
 * mWKK : micro warmte kracht koppeling
 * EWV: elektrische weerstandsverwarming
