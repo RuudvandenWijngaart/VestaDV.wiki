@@ -8,7 +8,7 @@ _The program can't start because api-ms-win-crt-runtime-l1-1-0.dll is missing fr
 * Brondata kan niet worden gelezen:
 Na het openen van de GeoDMSGUI met het Vesta project en het opvragen van brondata worden items rood en verschijnen foutmeldingen over het niet kunnen lezen van data.
 
- Zie: http://www.objectvision.nl/geodms/known-issues/missing-sourcedata
+   Zie: http://www.objectvision.nl/geodms/known-issues/missing-sourcedata
 
 * Vesta draait al:
 Er kan 1 versie van Vesta (GUI or Batch) tegelijk draaien, als meerdere versies worden opgestart verschijnt een foutmelding over een gelockte CalcCache.
