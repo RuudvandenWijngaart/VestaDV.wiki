@@ -39,7 +39,7 @@ Na deze installatiestappen dient de gehele folderstructuur er als volgt uit te z
 
 # Installatie GeoDMS software:  
 * Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups en kies GeoDms Version 7.182 for x64. 
-* Klik vervolgens in het volgende scherm op x64 om GeoDms te downloaden. 
+* Klik vervolgens in het volgende scherm op _x64_ om GeoDms te downloaden. 
 * Kies tijdens de installatie van GeoDms voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
 [[images/installatieschermen_setup_geodms7182.jpg]]
@@ -48,43 +48,41 @@ Na deze installatiestappen dient de gehele folderstructuur er als volgt uit te z
 Voorbeeld van installatiescherm voor versie 7.182
 
 # Installatie overige software
-* Installatie editor:  
-Ten behoeve van het raadplegen van de code dient de Crimson Editor te worden geïnstalleerd, ga naar:  
-http://www.crimsoneditor.com  
-Klik linksboven op het kopje download  
-Klik op: Crimson Editor 3.70 Release (Sep. 22, 2004, 1224KB) - from this site  
-Kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
+Twee aditionele software programma's zijn nodig om het Vesta model volledig te kunnen besturen:
+
+**1. Installatie Crimson editor:**  
+* Ten behoeve van het raadplegen van de code dient de Crimson Editor te worden geïnstalleerd, ga naar: http://www.crimsoneditor.com  
+* Klik linksboven op het kopje download  
+* Klik op: _Crimson Editor 3.70 Release (Sep. 22, 2004, 1224KB) - from this site_  
+* Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 [[images/crimson_editor_setup_370.jpg]]  
 
-* Installatie Python:  
-Ten behoeve van verdere verwerking van de Vesta-reken-resultaten dient nog als laatste het volgende geïnstalleerd te worden, ga naar:  
-https://www.python.org/download/releases/2.7
-Browse een stukje naar beneden en kies:  
-Windows X86-64 MSI Installer (2.7.0) 1 (sig)
-  
+**2. Installatie Python: ** 
+* Ten behoeve van verdere verwerking van de Vesta-reken-resultaten dient nog als laatste Python geïnstalleerd te worden, ga naar: https://www.python.org/download/releases/2.7
+* Browse een stukje naar beneden en kies: _Windows X86-64 MSI Installer (2.7.0) 1 (sig)_
+* Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.  
 [[images/installatieschermen_setup_python27.jpg]] 
 
 # Overige opmerkingen
 Het is mogelijk dat na gehele installatie van Vesta er zich problemen voordoen bij het lezen van aangemaakte bestanden in de LD-folder. Dit kan te maken hebben met de aanwezigheid van een Virusscanner op uw systeem. Het beste is om dan contact op te nemen met uw ICT helpdesk.
 
 Naast Python wordt bij de verwerking van de resultaten ook gebruik gemaakt van Microsoft Excel (Versie 2010 of hoger).
-Dit is het programma dat default gebruikt wordt, het is ook mogelijk dit met andere software te doen.
+Dit is het programma dat default gebruikt wordt. Het is ook mogelijk om de resultaten met andere spreadsheet-software te verwerken.
 
 # Controle
 Om te controleren of de installatie goed is gegaan kunt u de instructies op  [[B.2 Check werking Vesta na installatie]] volgen.
 
-# Herinstallatie Geodms
+# Updaten van Geodms
 
-Bij herinstallatie van de Geodms is het niet noodzakelijk om de oude Geodms-versie te verwijderen. Verwijderen dient bij voorkeur niet te worden gedaan indien men oude modelresultaten opnieuw zou willen berekenen. Een nieuwe versie van de Geodms wordt op het systeem gezet naast de oude versie (een aparte folder).
+Bij de instalatie van een nieuwe Geodms-versie is het niet noodzakelijk om de oude Geodms-versie te verwijderen. Verwijderen dient bij voorkeur niet te worden gedaan indien men oude modelresultaten opnieuw zou willen berekenen. Een nieuwe versie van de Geodms wordt op het systeem gezet naast de oude versie (een aparte folder).
 
 
-# Herinstallatie Vesta
+# Updaten van Vesta
 
-Bij herinstallatie van Vesta dient de folder Vesta geheel te worden verwijderd indien men niet over de oude versie inclusief eventuele resultaten wil blijven beschikken. Vervolgens kunnen de stappen onder de paragraaf "Instructie Vesta" opnieuw worden doorlopen.
+Bij de instalatie van een Vesta-versie dient de folder Vesta geheel te worden verwijderd indien men niet over de oude versie inclusief eventuele resultaten wil blijven beschikken. Vervolgens kunnen de stappen onder de paragraaf "Instructie Vesta" opnieuw worden doorlopen.
 
-Indien men over de oude versie inclusief eventuele resultaten wil blijven beschikken is het advies om de hoofdfolder "Vesta" in stand te houden en een nieuwe folder Vesta_3_20 aan te maken waarna de stappen onder de paragraaf "Instructie Vesta" opnieuw kunnen worden doorlopen. 
-Bij het werken met de oude versie dient na het opstarten van de GUI voor de menu-optie " File" te worden gekozen en vervolgens in het uitklapmenu voor " Open Configuration File"; open het oude scenario-bestand door te browsen naar de "Vesta"-folder.
+Indien men over de oude versie inclusief eventuele resultaten wil blijven beschikken is het advies om de hoofdfolder "Vesta" in stand te houden en een nieuwe folder "Vesta_[versienummer]" aan te maken waarna de stappen onder de paragraaf "Instructie Vesta" opnieuw kunnen worden doorlopen. 
 
-Tevens dienen padnamen in het options menu te worden aangepast onder het tabblad "General settings" (gedeelte paths) voor de LocalDataDir en de SourceDataDir zoals in de screendump hieronder.  
+Om vervolgens later weer te werken met de oude versie dient na het opstarten van de GUI voor de menu-optie " File" te worden gekozen en vervolgens in het uitklapmenu voor " Open Configuration File"; open het oude scenario-bestand door te browsen naar de oude "Vesta_[versienummer]"-folder. Tevens dienen padnamen in het options menu te worden aangepast onder het tabblad "General settings" (gedeelte paths) voor de LocalDataDir en de SourceDataDir zoals in de screendump hieronder.  
   
 [[images/Vesta_nieuwe_versie_options_menu.jpg]]
