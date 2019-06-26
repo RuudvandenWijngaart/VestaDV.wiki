@@ -38,7 +38,9 @@ Na deze installatiestappen dient de gehele folderstructuur er als volgt uit te z
 [[images/mapsstructuur_vesta.jpg]]
 
 # Installatie GeoDMS software:  
-Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups en kies GeoDms Version 7.182 for x64. Klik vervolgens in het volgende scherm op x64. Kies tijdens de installatie van GeoDMS voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
+* Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups en kies GeoDms Version 7.182 for x64. 
+* Klik vervolgens in het volgende scherm op x64 om GeoDms te downloaden. 
+* Kies tijdens de installatie van GeoDms voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
 [[images/installatieschermen_setup_geodms7182.jpg]]
 [[images/installatieschermen_setup_geodms7182_2.jpg]]  
