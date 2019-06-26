@@ -19,10 +19,12 @@ Er kan 1 versie van Vesta (GUI or Batch) tegelijk draaien, als meerdere versies 
 
 * Andere known issues voor de GeoDMS, zie: http://www.objectvision.nl/geodms/known-issues
 
-* Het inlezen van csv-bestanden in Excel gaat fout:
-Het decimale scheidingsteken in de csv bestanden is altijd een punt. Dit geeft problemen indien het scheidingstekens van het systeem op niet op een punt (bijvoorbeeld een komma) staat. Dit is het geval bij sommige landinstellingen van het operating systeem zoals "Dutch (Netherlands)". 
-Er zijn twee mogelijke oplossingen:
+* Het inlezen van csv-bestanden in Excel gaat fout
+
+Het decimale scheidingsteken in de csv bestanden is altijd een punt. Dit geeft problemen indien het scheidingstekens van het systeem op niet op een punt (bijvoorbeeld een komma) staat. Dit is het geval bij sommige landinstellingen van het operating systeem zoals "Dutch (Netherlands)". Er zijn twee mogelijke oplossingen:
+
     **1.** Zorg ervoor dat het operating systeem de punt als decimaal scheidingsteken hanteert. Bij Windows 10 gaat dit als volgt. Ga naar Windows System, Control Panel, Region, tabblad Formats en zet Format op "English (United States)". Excel hanteert dan automatisch de punt als decimaal scheidingsteken. Zie de eerste onderstaande screendump.
+
     **2.** Zorg ervoor dat Excel de punt als decimaal scheidingsteken hanteert (het operating systeem hoeft dan niet te worden aangepast). Als voorbeeld hoe je dat kan doen gaan we hier uit van versie Excel 2016. De instellingen in versie Excel 2016 kun je wijzigen onder Options, Advanced. Vink "Use system seperators" uit en kies als "Decimal separator" de punt en voor de "Thousands seperator" de komma. Zie de tweede onderstaande screendump.
 
 [[images/decimale_scheidingsteken_landinstellingen_windows10.jpg]]
