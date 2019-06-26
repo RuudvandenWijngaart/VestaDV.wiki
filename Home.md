@@ -2,7 +2,7 @@ Welkom op de home pagina van dé Wiki van het **Vesta model** van het Planbureau
 
 De Vesta model Wiki bestaat uit een verzameling van verschillende pagina’s die zelfstandig leesbaar zijn. De model Wiki is echter ook thematische geordend om de modelleur te helpen snel bij zijn of haar onderwerp van interesse aan te komen. We raden de beginnende modelleur aan om de Wiki chronologisch te doorlopen middels het navigatiepaneel - zie rechterzijde - om zo goed te kunnen doorgronden hoe men het Vesta model kan gebruiken. Voor een snelle introductie tot het Vesta model kan de modelleur zelf de inschatting maken welke pagina's hij of zij in detail doorneemt en welke hij of zij als naslagwerk in ogenschouw neemt.
 
-De leercurve van het Vesta model is steil, echter, hierdoor kun je in een korte tijd al gauw aan de slag met afwegen van duurzame verwarmingsalternatieven in de gebouwde omgeving. Wij schatten in dat het 20 tot 30 werkdagen duurt voordat men 'meester wordt' in het Vesta model. Deze tijdsinschatting is echter sterk afhankelijk van je kennis op het gebied van energie, modelleren en programmeren - het kan ook sneller gaan.
+De leercurve van het Vesta model is steil wat vraagt om een geduldige leerreis. Je kunt wel al in een korte tijd aan de slag met het afwegen van duurzame verwarmingsalternatieven in de gebouwde omgeving. Wij schatten in dat het 20 tot 30 werkdagen duurt voordat men echt 'meester wordt' in het Vesta model. Deze tijdsinschatting is echter sterk afhankelijk van je kennis op het gebied van energie, modelleren en programmeren - het kan ook sneller gaan.
 
 **De Wiki is als volgt opgezet:**
 
