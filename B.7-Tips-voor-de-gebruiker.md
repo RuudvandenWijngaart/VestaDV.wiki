@@ -1,6 +1,6 @@
-Vesta is een uitgebreid model en daarom is het handig om soms enkele handigheden toe te passen. Deze handigheden maken dat het som makkelijker wordt om door het model te navigeren, of geven sommige functionaliteiten weer die anders niet bekend waren bij de gebruiker. In dit onderdeel worden deze handigheden kort beschreven.
+Vesta is een uitgebreid model en daarom is het handig om soms enkele handigheden toe te passen. Deze handigheden maken het makkelijker om door het model te navigeren, of geven sommige functionaliteiten weer die anders niet bekend waren bij de gebruiker. In dit onderdeel worden deze handigheden kort beschreven.
 
-**Zoeken in Crimson Editor**
+### Zoeken in Crimson Editor
 
 Het is mogelijk om binnen [[Crimson Editor| B.1-Installeren-van-Vesta#installatie-overige-software]] te zoeken in alle verschillende dms-files tegelijk. Dit kan makkelijk zijn wanneer een gebruiker wilt weten waar een bepaalde variabele/parameter (nog meer) in de code te vinden is. Om dit te doen moeten de volgende stappen gezet worden:
 -	Open Crimson Editor
@@ -12,14 +12,14 @@ Het is mogelijk om binnen [[Crimson Editor| B.1-Installeren-van-Vesta#installati
 -	Wanneer de gebruiker nu op een term zoekt dan wordt alleen gekeken binnen de huidige dms-file waar deze term terugkomt
 -	Wanneer de gebruiker in alle dms-files wil zoeken dan moet het vakje ‘Look in subfolders’ aangevinkt worden
 
-**Scherpe achtergrondlaag**
+### Scherpe achtergrondlaag
 
 Met de nieuwe achtergrondkaart binnen Vesta 3.2 is het detailniveau van de achtergrondkaart binnen de GeoDMS GUI hoger geworden. Deze achtergrondkaart kan nog scherper worden wanneer de gebruiker binnen de GUI een laag opent die ruimtelijk getoond kan worden. Wanneer de kaart geladen is kan met de rechtermuisknop op de kaart geklikt worden en vervolgens worden gekozen voor de optie 1:1. Wanneer hiervoor gekozen wordt, zal de kaart nog gedetailleerder worden dan hiervoor. 
 
-**CalcCache legen**
+### CalcCache legen
 
 Wanneer de gebruiker een foutmelding heeft is altijd een goede eerste optie om eerst te kijken of de Calcache niet vol zit. Wanneer de gebruiker bijvoorbeeld een aanpassing doet in het energieprijzenbestand dan moet de CalCache eerst verwijderd worden voor opnieuw gerekend kan worden met Vesta. Ook voor andere aanpassingen is het handig om de CalCache even leeg te gooien.
 
-**Reken met een grid**
+### Reken met een grid
 
 Wanneer je met een grid rekent werkt dat alleen met een lege startstate voor restwarmte en rapportageregio NL.
