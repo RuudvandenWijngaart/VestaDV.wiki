@@ -30,7 +30,7 @@ Alvorens met Vesta te kunnen werken dienen de volgende drie stappen doorlopen te
 Maak een hoofdfolder onder de root van de schijf aan genaamd "Vesta" of kies een eigen gekozen naam en bovenliggende folderstructuur. Maak in de folder Vesta de volgende folders aan: "PD" en "LD". PD staat voor Project Directory en LD staat voor Local Data.
 
 **2. Installatie VestaDV project map:**
-Ga naar https://github.com/RuudvandenWijngaart/VestaDV en klik op de groene knop "Clone or Download" en kies voor Download zip. Plaats de uitgepakte bestanden (de map VestaDV-master) in de map genaamd "PD". (Let op bij uitpakken, selecteer de PD-map).
+Ga naar https://github.com/RuudvandenWijngaart/VestaDV en klik op de groene knop "Clone or Download" en kies voor Download zip. Plaats de uitgepakte bestanden (de map VestaDV-master) in de map genaamd "PD".
 
 **3. Installatie Vesta SourceData:**
 Laadt de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V33/]] en pak deze uit in de Vesta-folder. De zip-file is password-protected en kan worden opgevraagd bij het Vesta-team van PBL. 
@@ -38,11 +38,7 @@ Na deze installatiestappen dient de gehele folderstructuur er als volgt uit te z
 [[images/mapsstructuur_vesta.jpg]]
 
 # Installatie GeoDMS software:  
-Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups  
-en kies
-GeoDms Version 7.182 for x64  
-Klik in het volgende scherm op x64  
-Kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
+Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups en kies GeoDms Version 7.182 for x64. Klik vervolgens in het volgende scherm op x64. Kies tijdens de installatie van GeoDMS voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
 [[images/installatieschermen_setup_geodms7182.jpg]]
 [[images/installatieschermen_setup_geodms7182_2.jpg]]  
