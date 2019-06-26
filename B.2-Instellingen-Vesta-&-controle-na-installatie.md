@@ -5,11 +5,11 @@ Na installatie van Vesta dienen de juiste instellingen gekozen te worden. Uitera
 
 [[images/startscherm_na_installatie_vesta_stap1.jpg]]  
 
-* Vervogens dient er model file geopent te worden waarin de modelinstellingen zijn opgeslagen. Kies voor de menu-optie "File" en vervolgens in het uitklapmenu voor "Open Configuration File".
+* Vervogens dient er model file geopent te worden waarin de model configuratie waarden zijn opgeslagen. Kies voor de menu-optie "File" en vervolgens in het uitklapmenu voor "Open Configuration File".
     
 [[images/startscherm_na_installatie_vesta_stap2.jpg]]    
 
-* Browse in het opgepopte window naar het bestand "Referentie.dms", dit is te vinden onder C:\Vesta\PD\VestaDV-master\Runs (indien gekozen is voor de geadviseerde padnamen bij installatie). Het deze file open we het model met "refentieinstelingen".
+* Browse in het opgepopte window naar het bestand "Referentie.dms", dit is te vinden onder C:\Vesta\PD\VestaDV-master\Runs (indien gekozen is voor de geadviseerde padnamen bij installatie). Door deze file te selecteren open we het model met "refentiewaarden".
   
 [[images/startscherm_na_installatie_vesta_stap3.jpg]]    
 
