@@ -1,7 +1,5 @@
-# De doorrekening van een toekomstscenario
-Vesta maakt het mogelijk om toekomstscenario’s te verkennen voor de ontwikkeling van de energievraag in de gebouwde omgeving. Hierbij wordt inzicht verkregen in de doorwerking van bijvoorbeeld beleidsinstrumenten en andere omgevingsvariabelen op de gebouwde omgeving. Elk scenario dat met Vesta gedraaid wordt genereert een aanzienlijke hoeveelheid data. Niet al deze data wordt feitelijk gebruikt binnen de analyses van Vesta-resultaten, omdat veel data voornamelijk wordt gegenereerd als tussenresultaat om de uiteindelijke berekeningen te kunnen uitvoeren. De relevante data wordt weggeschreven tijdens het draaien van het Vesta model in de zogenaamde batch-mode. 
+In deze wiki wordt beschreven welke stappen moeten worden gezet om te komen van modeloutput met de batch procedure naar analyseerbare grafieken en tabellen. Hierbij wordt ervan uitgegaan dat een gebruiker verschillende toekomstscenario’s heeft gedraaid binnen Vesta en deze data nu wil omzetten in analyseerbare resultaten. 
 
-In deze wiki wordt beschreven welke stappen moeten worden gezet om te komen van modeloutput naar analyseerbare grafieken en tabellen. Hierbij wordt ervan uitgegaan dat een gebruiker verschillende toekomstscenario’s heeft gedraaid binnen Vesta en deze data nu wil omzetten in analyseerbare resultaten. 
 Belangrijk om hierbij te vermelden is dat de stappen die in deze wiki worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
 
 # Genereren van run-output
