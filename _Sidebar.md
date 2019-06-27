@@ -41,7 +41,7 @@
 
 [[D) Het bedienen van het model]]
 * [[D.1 Rekenen met de batch procedure]]
-* [[D.2 Crimson Editor]]
+* [[D.2 Model code wijzigen en zoeken met Crimson Editor]]
 * [[D.3 Regionaal rekenen]]
   * [[D.3.1 Selecteren van één of meerdere deelgebieden]]
   * [[D.3.2 Selectie maken uit ruimtelijke ontwikkeling]]
