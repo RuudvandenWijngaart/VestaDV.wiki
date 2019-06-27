@@ -1,12 +1,14 @@
 In de onderstaande tabel staan de extents van de 388 gemeenten (2017) in Nederland ten behoeve van knippen in de BAG-tool. Op regel 200 van MakeSnapshotVesta.dms dienen de waarden te worden ingevuld.    
-Voorbeeld voor Aa en Hunze:        
+
+_Voorbeeld voor Aa en Hunze:_        
 			parameter<eenheden/mm> x_min := **233929000**[eenheden/mm]; // minimum_x_RD maal 1000  
 			parameter<eenheden/mm> x_max := **258968000**[eenheden/mm]; // maximum_x_RD maal 1000  
 			parameter<eenheden/mm> y_min := **543154000**[eenheden/mm]; // minimum_y_RD maal 1000   
 			parameter<eenheden/mm> y_max := **568448000**[eenheden/mm]; // maximum_y_RD maal 1000    
 			parameter<string> Label      := 'Aan en Hunze';  
 			parameter<bool>   isActive   := True;    
-Tevens dient de parameter isActive van "False" naar "True" te worden gezet om te kunnen knippen (True is geheel Nederland, geen knip).  Tevens kan een logische naam worden gegeven aan de knip onder Label, in dit geval kan dat de gemeentenaam zijn.    
+
+Tevens dient de parameter isActive van "False" naar "True" te worden gezet om te kunnen knippen (True is geheel Nederland, geen knip). Tevens kan een logische naam worden gegeven aan de knip onder Label, in dit geval kan dat de gemeentenaam zijn.    
   
 GEMNAAM	GEMNR2017	**minimum_x_RD	minimum_y_RD	maximum_x_RD	maximum_y_RD**
   
