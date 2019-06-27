@@ -40,7 +40,7 @@
 * [[C.10 Desktops]]
 
 [[D) Het bedienen van het model]]
-* [[D.2 Doorrekening van een toekomstscenario]]
+* [[D.1 Doorrekening van een toekomstscenario]]
 * [[D.2 Rekenen met de batch procedure]]
 * [[D.3 Model code wijzigen en zoeken met Crimson Editor]]
 * [[D.4 Regionaal rekenen]]
