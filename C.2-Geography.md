@@ -1,1 +1,5 @@
-Tekst
+* **Beschrijving:** In de container Geography staat de geografische data die het Vesta Model gebruikt voor de ruimtelijke berekeningen en visualisatie.
+
+* **Locatie:** De Geography container is te vinden onder het volgende pad:/Geography/
+
+* **Hoe werkt het?:** De bestanden in de contrainer Geography defineren ten eerste de geografische basis eenheden en grid domeinen voor de brondata. De bestanden vormen de basis van de ruimtelijke berekeningen. In de sub-folder rdc_grids zijn tevens kaarten opgenomen die gebruikt kunnen worden om ruimtelijke berekeningen te visualiseren. Daaraast defineert de container Geography ook regioindelingen, deze zijn opgenomen in de sub-folder RegioIndelingen. Deze gegevens kunnen aangeroepen worden om ruimtelijke berekeningen te specificeren op bijvoorbeeld gemeente of provincie niveau. 
