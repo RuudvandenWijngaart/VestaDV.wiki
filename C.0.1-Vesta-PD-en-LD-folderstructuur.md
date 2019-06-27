@@ -11,19 +11,19 @@ Hierboven is de startpagina van de VestaDV-github te zien. Om de clone binnen te
 
 De opzet van de mappen in de clone is hetzelfde als binnen de master versie en essentieel voor het functioneren van het model. Wanneer de clone geopend wordt (../PD/VestaDV-master) dan moeten de volgende mappen zichtbaar zijn:
 
-**batch**: De folder bevat bestanden om Vesta in batch mode te runnen 
+1. **batch**: De folder bevat bestanden om Vesta in batch mode te runnen 
 
 **data**: Een deel van de invoerbestanden voor Vesta is te vinden in deze map, met name de invoerbestanden van energiekentallen voor de bebouwingstypes en de prijsscenario’s voor energiedragers. De energiekentallen worden opgegeven voor woningen en utiliteit, de kentallen voor glastuinbouw zijn opgenomen in het kentallenbestand voor utiliteit. De energiedragers die worden meegenomen zijn gas, biomassa, kolen en elektriciteit en de huidige uitgangspunten zijn gebaseerd op de [[WLO (2015)|http://www.wlo2015.nl/]].
 
-**doc**: documenten aangaande het functioneel ontwerp
+2. **doc**: documenten aangaande het functioneel ontwerp
 
-**html**: metadata behorende bij bestanden - containeritems
+3. **html**: metadata behorende bij bestanden - containeritems
 
-**model**: Deze folder bevat de model configuratie, de kern van het model. De code is geschreven in de GeoDMS syntax en opgeslagen in .dms bestanden (Data Model Server bestanden), de file extensie die wordt gebruikt binnen GeoDMS. Meer informatie over de GeoDMS syntax is te vinden op: http://www.objectvision.nl/geodms
+4. **model**: Deze folder bevat de model configuratie, de kern van het model. De code is geschreven in de GeoDMS syntax en opgeslagen in .dms bestanden (Data Model Server bestanden), de file extensie die wordt gebruikt binnen GeoDMS. Meer informatie over de GeoDMS syntax is te vinden op: http://www.objectvision.nl/geodms
 
-**py**: code om Vesta-resultaten samen te voegen ten behoeve van bijvoorbeeld verdere verwerking in Excel.
+5. **py**: code om Vesta-resultaten samen te voegen ten behoeve van bijvoorbeeld verdere verwerking in Excel.
 
-**Runs**: De rekenregels voor het model staan binnen de model map, de run-specifieke instellingen worden vastgesteld in aparte .dms bestanden. Deze .dms bestanden staan in de map ‘Runs’, waarbij een run wordt vastgesteld op basis van drie verschillende bestanden. Dit zijn de volgende bestanden:
+6. **Runs**: De rekenregels voor het model staan binnen de model map, de run-specifieke instellingen worden vastgesteld in aparte .dms bestanden. Deze .dms bestanden staan in de map ‘Runs’, waarbij een run wordt vastgesteld op basis van drie verschillende bestanden. Dit zijn de volgende bestanden:
 * Runfile, bijvoorbeeld "Referentie.dms"
 * De basisinstellingen, standaard te vinden in "Basis.dms" in de map 'DefaultSettings'
 * De basisinstellingen voor toekomstige jaren, standaard te vinden in "Toekomst.dms" in de map 'DefaultSettings'
