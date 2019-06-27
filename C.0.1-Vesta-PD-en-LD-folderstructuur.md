@@ -33,5 +33,4 @@ Gecombineerd bepalen deze dms-bestanden de belangrijkste instellingen voor een s
 # LocalData Directory (%localDataDir%)
 Bij Vesta doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta een folder nodig om de tussenresultaten op te slaan, LD (**L**ocal **D**ata) dir genoemd. Deze tussenresultaten worden, afhankelijk van de instellingen in de code, wel of niet bewaard.
 
-
 Ook de logfile van de runs wordt opgeslagen binnen deze mapstructuur (..\LD\VestaDV-master\log). De logfile is van belang om eventuele problemen tijdens het runnen te kunnen opsporen (zoek op term error of/en warning). Aan de logfile wordt alleen tekst toegevoegd, verwijder deze logfile eventueel om met een schone lei verder te gaan.
