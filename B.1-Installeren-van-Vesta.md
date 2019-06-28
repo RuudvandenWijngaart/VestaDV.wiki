@@ -69,9 +69,6 @@ Het is mogelijk dat na gehele installatie van Vesta er zich problemen voordoen b
 Naast Python wordt bij de verwerking van de resultaten ook gebruik gemaakt van Microsoft Excel (Versie 2010 of hoger).
 Dit is het programma dat default gebruikt wordt. Het is ook mogelijk om de resultaten met andere spreadsheet-software te verwerken.
 
-# Controle
-Om te controleren of de installatie goed is gegaan kunt u de instructies op  [[B.2 Check werking Vesta na installatie]] volgen.
-
 # Updaten van Geodms
 
 Bij de instalatie van een nieuwe Geodms-versie is het niet noodzakelijk om de oude Geodms-versie te verwijderen. Verwijderen dient bij voorkeur niet te worden gedaan indien men oude modelresultaten opnieuw zou willen berekenen. Een nieuwe versie van de Geodms wordt op het systeem gezet naast de oude versie (een aparte folder).
