@@ -4,7 +4,6 @@ De genoemde data invoerbestanden kunnen op twee verschillende plekken terugkomen
 
 De verschillende invoerbestanden worden op eenzelfde manier beschreven, waarbij de volgende opzet is gehanteerd:
 -	Opzet bestand(en): Hier wordt een algemene beschrijving gegeven van hoe de gebruiker het bestand moet lezen. Dus wat wordt bijvoorbeeld bedoeld met de verschillende sheets en wat wordt er beschreven in elke sheet. 
--	Onderbouwing Vesta data: Naast de opzet is het natuurlijk ook belangrijk om te weten welke databronnen worden gebruikt binnen Vesta en hoe is gekomen tot bepaalde data. 
 -	GeoDMS containers: Hier wordt gepresenteerd waar de desbetreffende de data kan worden gevonden binnen de GeoDMS GUI. De GUI is reeds uitgebreider besproken in [[C.0.3 Vesta configuratiestructuur en de GUI]]. 
 -	Bronnen: Referenties voor de gebruikte bronnen binnen de onderbouwing van Vesta data
 
