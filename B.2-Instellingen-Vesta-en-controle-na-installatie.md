@@ -24,9 +24,9 @@ Na installatie van Vesta dienen de juiste instellingen gekozen te worden. Uitera
 
 Check in het oppopmenu onder het tabblad "General Settings" dat de volgende paden/instellingen goed staan:
 * Er dient een een vink te staan voor de opties: Administrator mode, Parallel Processing 1 (tile based), Show State Colors in TreeView, Suspend View Updates to favour GUI en PP2 (multiple calculation steps simultaneously).  
-* De LocalDataDir dient te staan op: "C:\Vesta\LD" (of het pad naar LD indien is afgeweken van de geadviseerde paden). 
-* De SourceDataDir dient te staan op: "C:\Vesta\SourceData". (of het pad naar SourceData indien is afgeweken van de geadviseerde paden). 
-* Kopje External programs, DMS Editor: Het pad naar de executable van in dit geval de Crimson Editor. Dit zou bijvoorbeeld kunnen zijn: C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"   
+* De LocalDataDir dient te staan op: `C:\Vesta\LD` (of het pad naar LD indien is afgeweken van de geadviseerde paden). 
+* De SourceDataDir dient te staan op: `C:\Vesta\SourceData`. (of het pad naar SourceData indien is afgeweken van de geadviseerde paden). 
+* Kopje External programs, DMS Editor: Het pad naar de executable van in dit geval de Crimson Editor. Dit zou bijvoorbeeld kunnen zijn: `C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"`
     
 [[images/Vesta_nieuwe_versie_options_menu.jpg]]
 
@@ -35,12 +35,12 @@ Check in het oppopmenu onder het tabblad "General Settings" dat de volgende pade
  
 [[images/startscherm_na_installatie_vesta_stap7.jpg]]    
 
-*Nota bene: Controleer ook of de verwijzing naar de SourceData op het tabblad **'ConfigSettings'** in het dialoogvenster **'Tools/Options'** overeenkomt met de mapstructuur op uw schijf. De term **'%sourceDataDir%/Vesta'** wijst aan dat achter het gedefineerde SourceData pad op het tabblad **'General settings'** er ook nog een map genaamd **'Vesta'** te vinden is vóórdat de verscheidene submappen van de SourceData aan bod komen. Zie hiervoor ook onderstaande figuur:*
+*Nota bene: Controleer ook of de verwijzing naar de SourceData op het tabblad **'ConfigSettings'** in het dialoogvenster **'Tools/Options'** overeenkomt met de mapstructuur op uw schijf. De term **`%sourceDataDir%/Vesta`** wijst aan dat achter het gedefineerde SourceData pad op het tabblad **'General settings'** er ook nog een map genaamd **'Vesta'** te vinden is vóórdat de verscheidene submappen van de SourceData aan bod komen. Zie hiervoor ook onderstaande figuur:*
 
 [[images/mapsstructuur_vesta.jpg]]
 
 # Testen of alles werkt
-* Browse in de containterstructuur naar (bijvoorbeeld): VestaRun/Vesta/BronData/WarmteBronnen/RestWarmte/bron/P (dubbelklik of CTRL+M).
+* Browse in de containterstructuur naar (bijvoorbeeld): `VestaRun/Vesta/BronData/WarmteBronnen/RestWarmte/bron/P` (dubbelklik of CTRL+M).
 
 Als het goed is verschijnt de kaart zoals in de onderstaande screendump. Indien dit niet het geval is, het betreffende containeritem is dan rood, is dat een teken dat er iets niet goed is gegaan. Een veel voorkomend probleem is bijvoorbeeld dat het pad naar de SourceData niet goed staat. Er verschijnen dan meldingen bij het openen van containteritems zoals "Error reading geographic reference info from" of "Cannot read data from .... because DBF Error: Cannot open .... for read (2: No such file or directory)". Voor andere issues zie [[B.3 Bekende issues]].
   

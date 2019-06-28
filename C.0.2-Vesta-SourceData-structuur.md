@@ -3,7 +3,7 @@ De SoureData folder wordt gebruikt voor (grote) (GIS-) bronbestanden die meestal
 
 1. **aanbod**: de ruimtelijke data aangaande de gebiedsmaatregelen betreffende het aanbod van energie: de puntbronnen, WKO en de geothermie in het shp-bestandsformaat (een veel gebruikt en open GIS-formaat). Ook de ligging van de gasleidingen van Stedin (Utrecht, Zuid-Holland, deel Friesland) is in deze folder opgenomen en dient enkel ter referentie.
 
-2. **BAG**: BAG-bestanden in intern fss-formaat. vbo.fss, pand.fss en nummeraanduiding.fss zijn de bestanden die feitelijk worden gebruikt en tevens grootste bestanden, waarbij vbo staat voor VerblijfsObject. De BAG kan worden geupdate, zie hiervoor: [[F.3.5 UseCase Importeren van nieuwe BAG data en het gebruik van de BAG import tool]]
+2. **BAG**: BAG-bestanden in intern fss-formaat. vbo.fss, pand.fss en nummeraanduiding.fss zijn de bestanden die feitelijk worden gebruikt en tevens grootste bestanden, waarbij vbo staat voor VerblijfsObject. De BAG kan worden geupdate, zie hiervoor: [[F.2.5 UseCase Importeren en knippen van nieuwe BAG data]]
 
 3. **CBS**: Data aangaande Kerncijfers Wijken en Buurten 2013-2018 van het CBS.
 

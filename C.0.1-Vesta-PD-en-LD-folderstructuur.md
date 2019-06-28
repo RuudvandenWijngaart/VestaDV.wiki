@@ -28,7 +28,7 @@ De opzet van de mappen in de clone is hetzelfde als binnen de master versie en e
 * De basisinstellingen, standaard te vinden in "Basis.dms" in de map 'DefaultSettings'
 * De basisinstellingen voor toekomstige jaren, standaard te vinden in "Toekomst.dms" in de map 'DefaultSettings'
 
-Gecombineerd bepalen deze dms-bestanden de belangrijkste instellingen voor een scenario, deze worden verder beschreven in [[C.2.4 DefaultInstellingen]] en [[C.2.5 SpecifiekeInstellingen]].
+Gecombineerd bepalen deze dms-bestanden de belangrijkste instellingen voor een scenario, deze worden verder beschreven in [[C.4.4 DefaultInstellingen]] en [[C.4.5 SpecifiekeInstellingen]].
 
 # LocalData Directory (%localDataDir%)
 Bij Vesta doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta een folder nodig om de tussenresultaten op te slaan, LD (**L**ocal **D**ata) dir genoemd. Deze tussenresultaten worden, afhankelijk van de instellingen in de code, wel of niet bewaard.
