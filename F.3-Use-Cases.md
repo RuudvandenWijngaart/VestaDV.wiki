@@ -1,4 +1,4 @@
-De volgende use cases zijn/worden beschreven. Rode links verwijzen naar nog ontbrekende pagina's.
+De volgende use cases zijn/worden beschreven. De use cases kunnen gebruikt worden als oefeningen, om de modelleur in aanraking te brengen met de vele verschillende opties van het Vesta model. Rode links verwijzen naar nog ontbrekende pagina's.
 
 # Eenvoudige taken
 * [[F.2 Wijzigingen van Gebruikerschil parameters]]
