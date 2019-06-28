@@ -38,13 +38,11 @@ Alle XML bestanden zijn nu verwerkt tot een set van FSS bestanden per BAG Object
 
 9. Op regel 27 wordt vervolgens aangegeven van welk moment een snapshot gemaakt dient te worden. Door het aanpassen van de parameter "SnapShotDate    := 20190101[eenheden/datum];" kunt u aangeven welk moment moet worden gekozen. De parameter "SnapshotBaseDir" op regel 29 bepaalt waar het resultaat zal worden opgeslagen. Bewaar het bestand na het aanpassen van de nodige instellingen.
 
-10. Het is ook mogelijk een momentopname te maken voor een geografische selectie. Op deze manier worden alleen panden meegenomen die binnen de aangegeven gebiedsgrenzen vallen. Op regel 82 in hetzelfde bestand MakeSnapshot.dms vindt u de volgende of soortgelijke invoer: `StorageName     = "%SourceDataDir%/hulpbestanden/buurt/20190430_CBS_buurt_2019.shp"`. Op deze regel kan naar een bestand met gebiedsgrenzen worden verwezen (in shape formaat). Bij het maken van de snapshot zal dit bestand worden aangehouden om te bepalen welke panden wel en niet worden meegenomen.
+10. Voor een volledige Vesta snapshot is ook het PHN (Pand Hoogte Nederland) bestand nodig. Dit bestand is te downloaden via http://www.objectvision.nl/outgoing/PHN/PHN_20181001_fss.zip. Binnen de BAG-toolkit vindt u in de map model/MakeSnapshot/MakeSnapshot/ het bestand "afleidingen.dms". Binnen "afleidingen.dms" vidnt u op regel 25 een verwijzing naar de locatie van het hoogtebestand dat is gedownload. Standaard staat dit ingesteld op `%SourceDataDir%/PHN/PHN_20181001.fss`. Controleer hiermee of het bestand op de juiste locatie staat.
 
-11. Voor een volledige Vesta snapshot is ook het PHN (Pand Hoogte Nederland) bestand nodig. Dit bestand is te downloaden via http://www.objectvision.nl/outgoing/PHN/PHN_20181001_fss.zip. Binnen de BAG-toolkit vindt u in de map model/MakeSnapshot/MakeSnapshot/ het bestand "afleidingen.dms". Binnen "afleidingen.dms" vidnt u op regel 25 een verwijzing naar de locatie van het hoogtebestand dat is gedownload. Standaard staat dit ingesteld op `%SourceDataDir%/PHN/PHN_20181001.fss`. Controleer hiermee of het bestand op de juiste locatie staat.
+11. Open het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_/MaakVolledigeSnapshot voor een volledige snapshot. Dit proces kan even duren. 
 
-12. Open het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_/MaakVolledigeSnapshot voor een volledige snapshot. Dit proces kan even duren. 
-
-13. De momentopname uit de BAG is nu weggeschreven in de folder:
+12. De momentopname uit de BAG is nu weggeschreven in de folder:
 %SourceDataDir%/BAG/snapshots.ext/_date_.new folder. 
 Hernoem de `date.new` subfolder naar date.
 
@@ -63,3 +61,9 @@ o type_woonpand_rel: een attribuut coderingen voor woonpandtypes, te weten:
 Dit attribuut is volledig afgeleid van de pand geometrie en de vbo - pand relatie uit de BAG. Zie voor een [voorbeeld] (http://maps.objectvision.nl/gallery/?layers=BRT,PANDTYPERING_OBJECTVISION_PAND_TYPE,&zoom=12&lat=455152.3&lon=138916.52&language=nl)  
 
 o nr_bouwlagen: Dit attribuut is bepaald door de panden te relateren aan het Pbject Hoogte Bestand Nederland (PHN). De veronderstelde verdiepingshoogte hierbij is 2.8 meter (dit is inclusief de vloerdikte).
+
+## Knippen van de BAG
+
+Het is ook mogelijk een momentopname te maken voor een geografische selectie. Op deze manier worden alleen panden meegenomen die binnen de aangegeven gebiedsgrenzen vallen. Dit kan handig zijn als je slechts geïntreseerd bent in een specifiek gebied en niet alle resultaten van heel Nederland nodig hebt. Dit scheelt aanzienlijke tijd in de rekentijd door het model maar ook in de verwerking van de resultaten door de modelleur. Tussen stap **9** en **10** van het stappenplan dient de volgende handeling worden gedaan:
+
+* Op regel 82 in hetzelfde bestand MakeSnapshot.dms vindt u de volgende of soortgelijke invoer: `StorageName     = "%SourceDataDir%/hulpbestanden/buurt/20190430_CBS_buurt_2019.shp"`. Op deze regel kan naar een bestand met gebiedsgrenzen worden verwezen (in shape formaat). Bij het maken van de snapshot zal dit bestand worden aangehouden om te bepalen welke panden wel en niet worden meegenomen.
