@@ -10,7 +10,7 @@ https://www.basisregistratiesienm.nl/basisregistraties/adressen-en-gebouwen
 
 https://www.kadaster.nl/bag
 
-###Opzet bestand(en)
+### Opzet bestand(en)
 
 De BAG wordt elke werkdag ge-update door de gemeenten en om deze reden kan de inhoud van de BAG elke dag iets wijzigen. In Vesta wordt gebruik gemaakt van de BAG gegevens van één bepaalde datum. Op dit moment is dit bijvoorbeeld 1 januari 2018. Op deze datum is er met behulp van de BAG-tool een zogenaamd ‘snapshot’ aangemaakt van de BAG voor dat moment. Deze snapshot is een vastlegging van de BAG op een bepaald moment, waarbij deze snapshot voor een langere tijd gebruikt kan worden voor de berekeningen. Deze snapshot neemt niet de dagelijkse veranderingen mee, maar deze dagelijkse veranderingen hebben, over het algemeen, niet direct grote invloed op de resultaten. De snapshots worden opgeslagen op de volgende locatie: SourceData/Vesta/BAG. Waarbij ze worden aangeduid met de datum waarop deze gemaakt zijn (zie figuur hieronder) volgens het datumformat: yyyymmdd.
 
@@ -29,7 +29,7 @@ Voor panden is extra informatie gekoppeld die niet standaard in de BAG zit. Het 
 
 https://www.kadaster.nl/documents/20838/87954/BAG+Verstrekkingen+producten-+en+dienstencatalogus  (figuur 4)
 
-###GeoDMS containers
+### GeoDMS containers
 
 De GeoDMS GUI geeft de opbouw van het Vesta model weer. De structuur, met daarin de volgorde van inlezen en rekenregels, worden beschreven in het onderdeel [[B.4 Run samenstelling]]. De GeoDMS is een manier om deze volgorde en rekenregels makkelijk weer te geven, en deze GUI wordt verder uitgelegd in het onderdeel [[C.2 Rekenen met de GUI procedure]]. 
 Wanneer de gebruiker vertrouwder is met het model, is het makkelijk om te weten waar bovenstaande data wordt aangevraagd binnen Vesta. Om deze reden wordt hierbij het pad gegeven waar bovenstaand data wordt ingelezen binnen de GeoDMS GUI, zodat duidelijk is wanneer het model deze data opvraagt binnen Vesta. Het pad voor bovenstaande data is de volgende:
@@ -38,7 +38,7 @@ Wanneer de gebruiker vertrouwder is met het model, is het makkelijk om te weten 
 
 [[images/BAG_GeoDMS locatie.jpg]]
 
-###Bronnen
+### Bronnen
 
 Op dit moment wordt de BAG van 1 januari 2019 meegeleverd met het Vesta model. U kunt in de SourceData uw versie van de BAG nagaan alsook de nadere bronbeschrijving. Zie hiervoor het volgende pad: `\Vesta\SourceData33\Vesta\BAG`
 
@@ -46,7 +46,7 @@ Op dit moment wordt de BAG van 1 januari 2019 meegeleverd met het Vesta model. U
 
 Zoals al beschreven in [[A.3 Toepassingsgebied en beperkingen van Vesta]] wordt de ruimtelijke ontwikkeling voor de gebouwde omgeving binnen Vesta gebaseerd op de WLO (referentie WLO). Hierbij wordt op basis van economische en demografische uitgangspunten de regionale ontwikkeling van sloop en nieuwbouw van woningen en utiliteit opgesteld. Deze ruimtelijke ontwikkeling kan afwijken van de verwachte ontwikkeling op lokaal of regionaal niveau en deze is daarom ook niet bedoeld voor een analyse op dit niveau. Het toevoegen van een geheel nieuwe ruimtelijke ontwikkeling (op lokale schaal) is op dit moment nog een arbeidsintensief proces, omdat er goed moet worden gekeken wat de plannen precies inhouden en daarna moeten deze nog worden vertaald naar geografische bestanden die gebruikt kunnen worden binnen Vesta.
 
-###Opzet bestand(en)
+### Opzet bestand(en)
 
 De bestanden die de ruimtelijke ontwikkeling beschrijven zijn te vinden op de volgende locatie:
 SourceData/Vesta/WLO2Energy/Run1/_NotBBGa_loc_
@@ -90,7 +90,7 @@ Let erop dat de resterende factor in een zichtjaar nooit kleiner mag/kan zijn da
 **Glastuinbouw**:
 
 
-###GeoDMS containers
+### GeoDMS containers
 
 De GeoDMS GUI geeft de opbouw van het Vesta model weer. De structuur, met daarin de volgorde van inlezen en rekenregels, worden beschreven in het onderdeel [[B.4 Run samenstelling]]. De GeoDMS is een manier om deze volgorde en rekenregels makkelijk weer te geven, en deze GUI wordt verder uitgelegd in het onderdeel [[C.2 Rekenen met de GUI procedure]]. 
 Wanneer de gebruiker vertrouwder is met het model, is het makkelijk om te weten waar bovenstaande data wordt aangevraagd binnen Vesta. Om deze reden wordt hierbij het pad gegeven waar bovenstaand data wordt ingelezen binnen de GeoDMS GUI, zodat duidelijk is wanneer het model deze data opvraagt binnen Vesta. Het pad voor bovenstaande data is de volgende:
@@ -102,7 +102,8 @@ Vesta/BronData/Uitleg
 Het klimaat verschilt binnen Nederland, zo zitten er temperatuurverschillen tussen het Zuidwesten van Nederland en het Noordoosten. Vanwege de ruimtelijke opzet van Vesta is het mogelijk om deze verschillen in temperatuur mee te nemen in de afwegingen van de verschillende energie gerelateerde opties. Hieronder wordt de kaart gegeven van Nederland zoals deze er op dit moment in zit, waarbij deze effecten in de toekomst veranderen.
 
 [[images/Klimaateffect_GeoDMS locatie.jpg]]
-###GeoDMS containers
+
+### GeoDMS containers
 
 De GeoDMS GUI geeft de opbouw van het Vesta model weer. De structuur, met daarin de volgorde van inlezen en rekenregels, worden beschreven in het onderdeel [[B.4 Run samenstelling]]. De GeoDMS is een manier om deze volgorde en rekenregels makkelijk weer te geven, en deze GUI wordt verder uitgelegd in het onderdeel [[C.2 Rekenen met de GUI procedure]]. 
 Wanneer de gebruiker vertrouwder is met het model, is het makkelijk om te weten waar bovenstaande data wordt aangevraagd binnen Vesta. Om deze reden wordt hierbij het pad gegeven waar bovenstaand data wordt ingelezen binnen de GeoDMS GUI, zodat duidelijk is wanneer het model deze data opvraagt binnen Vesta. Het pad voor bovenstaande data is de volgende:
