@@ -61,7 +61,7 @@
   * [[F.3.2 UseCase Precario]]
   * [[F.3.3 UseCase Distributiekosten WKO]]
   * [[F.3.4 UseCase Aanpassen van energieprijzen en commodity prijs van bio fuel]]
-  * [[F.3.5 UseCase Importeren van nieuwe BAG data en het gebruik van de BAG import tool]]
+  * [[F.3.5 UseCase Importeren en knippen van nieuwe BAG data]]
 
 [[G) Documentatie Vesta wiki versies]]
 
