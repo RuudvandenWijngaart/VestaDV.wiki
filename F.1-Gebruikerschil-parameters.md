@@ -1,6 +1,6 @@
 Gebruikerschil parameters zijn model parameters die gedefinieerd worden in de in te lezen runfile (en niet in een door verschillende run files geincludeerde model component scripts). Hiermee kan de modelleur gemakkelijk model parameters aanpassen en berekenen wat de effecten zijn voor de warmtevoorziening. Alle Gebruikerschil parameters zijn te vinden in de `container DefaultInstellingen`. De gebruikerschil parameters zijn op te slaan en in te laden via runfiles. 
 
-Standaard wordt de runfile 'Referentie.dms' geopend. Deze runfile roepen 'basis.dms' en 'toekomst.dms' aan. Deze twee bestanden kunnen parameters aangepast worden met de Crimson Editor. In 'basis' staan de uitgangswaarden gedefineerd die in het startjaar van de modelrun worden aangeroepen. In 'toekomst' kunnen toekomstige veranderingen worden gedefineerd (voor de jaren 2020, 2030, 2040 of 2050) die de waarden tenopzichte van het start jaar overschijven. 
+Standaard wordt de runfile 'Referentie.dms' geopend. Deze runfile roepen 'basis.dms' en 'toekomst.dms' aan. Met deze twee bestanden kunnen parameters aangepast worden via de Crimson Editor. In 'basis' staan de uitgangswaarden gedefineerd die in het startjaar van de modelrun worden aangeroepen. In 'toekomst' kunnen toekomstige veranderingen worden gedefineerd (voor de jaren 2020, 2030, 2040 of 2050) die de waarden tenopzichte van het start jaar overschijven. 
 
 In de figuur hieronder wordt bijvoorbeeld labelsprongen gedefineerd in de toekomst.
 [[images/Defaultinstellingen.jpg]]
