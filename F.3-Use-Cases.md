@@ -21,4 +21,4 @@ De volgende use cases zijn/worden beschreven. Rode links verwijzen naar nog ontb
 * [[UseCase Onderzoeken van de gevoeligheid van de resultaten voor het aanpassen van de diverse min-max schuiven]]
 
 # Beheer externe databronnen
-* [[F.3.5 UseCase Importeren van nieuwe BAG data en het gebruik van de BAG import tool]]
+* [[F.3.5 UseCase Importeren en knippen van nieuwe BAG data]]
