@@ -10,8 +10,6 @@ Om de warmtetransitie voor een gebied door te rekenen maakt het model gebruik va
 * Energieprijzen: varianten in de opbouw van toekomstige energieprijzen en differentiatie van fossiele en duurzame energieprijzen (subsidie).
 * Warmtevoorzieningsopties: Bepaalde opties “uit zetten” om te onderzoeken wat er gebeurd als een optie niet meer mogelijk blijkt te zijn.
 
-//Enkele project voorbeelden, TBC//
-
 ### Wat kan ik niet met het model?
 Net als elk ander model kent Vesta beperkingen. Bij de toepassing van Vesta is het belangrijk om te beseffen dat de nadruk van het model ligt op de warmtevoorziening van de Gebouwde Omgeving (GO). Vanwege een gelijksoortige warmtevraag als binnen de GO wordt de glastuinbouw ook meegenomen vanwege mogelijke synergie en/of concurrentie voor warmte- en koudenetten. De focus binnen Vesta ligt op de warmtevraag, al wordt de elektriciteitsvraag wel degelijk meegenomen. De elektriciteitsvraag gerelateerd aan apparaten en verlichting wordt standaard als constant verondersteld per gebouw. De gebruiker kan deze elektriciteitsvraag echter beïnvloeden door een besparingsfactor per zichtjaar op te geven. De elektriciteitsvraag gerelateerd aan warmtepompen wordt wel apart meegenomen in het model, evenals de elektriciteitsproductie door micro-wkk en zon-PV.
 
