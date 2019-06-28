@@ -55,13 +55,12 @@
 
 [[F) Voorbeelden van scenarioberekeningen]]
 * [[F.1 Gebruikerschil parameters]]
-* [[F.2 Wijzigingen van Gebruikerschil parameters]]
-* [[F.3 Use Cases]]
-  * [[F.3.1 UseCase Onderhoudskosten]]
-  * [[F.3.2 UseCase Precario]]
-  * [[F.3.3 UseCase Distributiekosten WKO]]
-  * [[F.3.4 UseCase Aanpassen van energieprijzen en commodity prijs van bio fuel]]
-  * [[F.3.5 UseCase Importeren en knippen van nieuwe BAG data]]
+* [[F.2 Use Cases]]
+  * [[F.2.1 UseCase Onderhoudskosten]]
+  * [[F.2.2 UseCase Precario]]
+  * [[F.2.3 UseCase Distributiekosten WKO]]
+  * [[F.2.4 UseCase Aanpassen van energieprijzen en commodity prijs van bio fuel]]
+  * [[F.2.5 UseCase Importeren en knippen van nieuwe BAG data]]
 
 [[G) Documentatie Vesta wiki versies]]
 
