@@ -1,7 +1,7 @@
 Om verschillende redenen kan het relevant zijn om met andere energieprijzen dan standaard in het model aangegeven te rekenen. Zo kan er gevarieerd worden met de elektriciteit en gasprijzen voor afnemers, de commodity prijzen voor warmteopwek en de kosten gerelateerd aan het uitkoppelen van restwarmte. Hieronder vind je in welke bestanden wat te vinden is en hoe je deze bestanden kunt aanpassen.
 
 ## Welke bestanden heb ik nodig?
-* Invoer data: _C:\Vesta\PD\VestaDV-master\data_
+* Invoer data: `C:\Vesta\PD\VestaDV-master\data`
   * Vesta leest .csv bestanden, de .xls bestanden kunnen gebruik worden ter intrepetatie voor de gebruiker.
 * Het gaat om de .csv bestanden…
   * **####_elek.csv** voor de elektriciteitsprijzen voor afnemers.
@@ -16,9 +16,9 @@ Om verschillende redenen kan het relevant zijn om met andere energieprijzen dan 
 2. Voer je gewenste wijzigingen door (sla op onder een nieuwe naam, ‘####.xls’)
 3. Maak nieuwe .csv bestanden voor de gewenste wijzigingen, geef deze de namen ‘####_elek.csv’ en ‘####_gas.csv’ 
 4. Pas de naamgeving aan in de Basis.dms file naar de desbetreffende .csv bestanden
-    * '####' wordt gedefinieerd in de parameter ‘prijzenbron’, zie hiervoor de scriptfile ‘Basis.dms’ in de folder _Vesta\PD\VestaDV-master\Runs\DefaultSettings_
+    * '####' wordt gedefinieerd in de parameter ‘prijzenbron’, zie hiervoor de scriptfile ‘Basis.dms’ in de folder `Vesta\PD\VestaDV-master\Runs\DefaultSettings`
 5. Controleer of de aanpassingen gelukt zijn door te navigeren in de GUI naar…
-    * _VestaRun\Invoer\energieprijzen\Elektriciteit\Table_
+    * `VestaRun\Invoer\energieprijzen\Elektriciteit\Table`
 
 **Uitkoppelingskosten restwarmte en commodityprijzen biomassa en kolen**
 * Open de bestanden **TypeInfo.csv** en **OverigeKosten.csv**
