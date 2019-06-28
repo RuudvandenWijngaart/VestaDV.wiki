@@ -1,4 +1,3 @@
-## BAG Inleiding
 De bron voor de vastgoed informatie voor woningen en utiliteit in Vesta is de [BAG](https://www.kadaster.nl/bag).
 
 De [BAG](https://www.kadaster.nl/bag) is een historische database waarin voor meerdere tijdsperioden informatie over panden en verblijfsobjecten is opgenomen. In Vesta wordt gebruik gemaakt van een momentopname (een zogenaamd snapshot) uit de BAG, voor de deskundige versie betreft dit: 1 januari 2019.  
@@ -8,7 +7,7 @@ Wel dient hiervoor de door Object Vision beschikbaar gestelde BAG_Toolkit gedown
 
 http://www.objectvision.nl/geodms/projects/bag-toolkit, sectie: Download en download the Vesta versie.
 
-## BAG ToolKit
+## Welke bestanden heb ik nodig?
 De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor meerdere toepassingen, waaronder Vesta. De Toolkit bestaat uit 3 configuraties, waarvan voor Vesta de eerste twee relevant zijn:
 * Xml2FSS: Om de BAG te converteren van xml-formaat naar het interne fss-formaat van de GeoDMS
 * MakeSnapshot: Om een momentopname van de BAG te maken en een aantal relevante afleidingen te doen
@@ -28,17 +27,16 @@ Maak de bronfolder: %SourceDataDir%/BAG/_date_/NGR aan voor deze XML bestanden, 
 
 6. De resulterende FSS bestanden zijn weggeschreven naar een folder: `%SourceDataDir%/BAG/_date_/FSS.new` folder. Hernoem de FSS.new subfolder naar FSS.
 
-
 Alle XML bestanden zijn nu verwerkt tot een set van FSS bestanden per BAG ObjectType. Hieruit kunnen momentopnames van de BAG gemaakt worden.
 
 7. Open het bestand MakeSnapshot.dms met een text editor (bijvoorbeeld Crimson Editor).
 
-8. Pas in dit bestand op regel 26 de code aan: `parameter<string> FSSDir := '%SourceDataDir%/BAG/20190101/fss'`
+8. Pas in dit bestand de code aan: `parameter<string> FSSDir := '%SourceDataDir%/BAG/20190101/fss'`
 , door de datum te vervangen door de datum subfolder waarin de FSS bestanden zijn verwerkt (zie 3).
 
-9. Op regel 27 wordt vervolgens aangegeven van welk moment een snapshot gemaakt dient te worden. Door het aanpassen van de parameter "SnapShotDate    := 20190101[eenheden/datum];" kunt u aangeven welk moment moet worden gekozen. De parameter "SnapshotBaseDir" op regel 29 bepaalt waar het resultaat zal worden opgeslagen. Bewaar het bestand na het aanpassen van de nodige instellingen.
+9. Op regel 27 wordt vervolgens aangegeven van welk moment een snapshot gemaakt dient te worden. Door het aanpassen van de parameter "SnapShotDate    := 20190101[eenheden/datum];" kan je aangeven welk moment moet worden gekozen. De parameter "SnapshotBaseDir" bepaalt waar het resultaat zal worden opgeslagen. Bewaar het bestand na het aanpassen van de nodige instellingen.
 
-10. Voor een volledige Vesta snapshot is ook het PHN (Pand Hoogte Nederland) bestand nodig. Dit bestand is te downloaden via http://www.objectvision.nl/outgoing/PHN/PHN_20181001_fss.zip. Binnen de BAG-toolkit vindt u in de map model/MakeSnapshot/MakeSnapshot/ het bestand "afleidingen.dms". Binnen "afleidingen.dms" vidnt u op regel 25 een verwijzing naar de locatie van het hoogtebestand dat is gedownload. Standaard staat dit ingesteld op `%SourceDataDir%/PHN/PHN_20181001.fss`. Controleer hiermee of het bestand op de juiste locatie staat.
+10. Voor een volledige Vesta snapshot is ook het PHN (Pand Hoogte Nederland) bestand nodig. Dit bestand is te downloaden via http://www.objectvision.nl/outgoing/PHN/PHN_20181001_fss.zip. Binnen de BAG-toolkit vindt u in de map model/MakeSnapshot/MakeSnapshot/ het bestand "afleidingen.dms". Binnen "afleidingen.dms" vind je een verwijzing naar de locatie van het hoogtebestand dat is gedownload. Standaard staat dit ingesteld op `%SourceDataDir%/PHN/PHN_20181001.fss`. Controleer hiermee of het bestand op de juiste locatie staat.
 
 11. Open het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_/MaakVolledigeSnapshot voor een volledige snapshot. Dit proces kan even duren. 
 
@@ -62,8 +60,8 @@ Dit attribuut is volledig afgeleid van de pand geometrie en de vbo - pand relati
 
 o nr_bouwlagen: Dit attribuut is bepaald door de panden te relateren aan het Pbject Hoogte Bestand Nederland (PHN). De veronderstelde verdiepingshoogte hierbij is 2.8 meter (dit is inclusief de vloerdikte).
 
-## Knippen van de BAG
+## Knippen van de BAG, Stappenplan
 
 Het is ook mogelijk een momentopname te maken voor een geografische selectie. Op deze manier worden alleen panden meegenomen die binnen de aangegeven gebiedsgrenzen vallen. Dit kan handig zijn als je slechts geïntreseerd bent in een specifiek gebied en niet alle resultaten van heel Nederland nodig hebt. Dit scheelt aanzienlijke tijd in de rekentijd door het model maar ook in de verwerking van de resultaten door de modelleur. Tussen stap **9** en **10** van het stappenplan dient de volgende handeling worden gedaan:
 
-* Op regel 82 in het bestand MakeSnapshot.dms vindt u de volgende of soortgelijke invoer: `StorageName     = "%SourceDataDir%/hulpbestanden/buurt/20190430_CBS_buurt_2019.shp"`. Op deze regel kan naar een bestand met gebiedsgrenzen worden verwezen (in shape formaat). Bij het maken van de snapshot zal dit bestand worden aangehouden om te bepalen welke panden wel en niet worden meegenomen.
+* In het bestand MakeSnapshot.dms vindt u de volgende of soortgelijke invoer: `StorageName     = "%SourceDataDir%/hulpbestanden/buurt/20190430_CBS_buurt_2019.shp"`. Op deze regel kan naar een bestand met gebiedsgrenzen worden verwezen (in shape formaat). Bij het maken van de snapshot zal dit bestand worden aangehouden om te bepalen welke panden wel en niet worden meegenomen.
