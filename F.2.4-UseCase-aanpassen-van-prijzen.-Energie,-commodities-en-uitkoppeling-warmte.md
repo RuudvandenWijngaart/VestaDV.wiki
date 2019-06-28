@@ -20,6 +20,6 @@ Om verschillende redenen kan het relevant zijn om met andere energieprijzen dan 
 5. Controleer of de aanpassingen gelukt zijn door te navigeren in de GUI naar…
     * _VestaRun\Invoer\energieprijzen\Elektriciteit\Table_
 
-**Uitkoppelingskosten restwarmte en commodityprijzen biomassa en kolen
+**Uitkoppelingskosten restwarmte en commodityprijzen biomassa en kolen**
 * Open de bestanden **TypeInfo.csv** en **OverigeKosten.csv**
 * Voor een uitvoerige beschrijving wat deze bestanden precies aansturen raadpleeg het Functioneel Ontwerp.
