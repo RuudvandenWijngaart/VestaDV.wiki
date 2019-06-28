@@ -23,7 +23,7 @@ Er kunnen ook meerdere toekomstige veranderingen worden gedefineerd per jaar. Hi
 
 7. Sluit de GUI af. De volgende stappen betreffende doorrekening met de batch-variant van Vesta.
 
-8. Pas `%projdir%\Runs\RunList.bat` aan door deze met een tekst editor te openen en de lijst van uit te voeren run files te wijzigen. Zie ook [[D.1 Rekenen met de batch procedure]]
+8. Pas `%projdir%\Runs\RunList.bat` aan door deze met een tekst editor te openen en de lijst van uit te voeren run files te wijzigen.
 
 9. Voor het genereren van alle resultaten van een run, kan vanuit de File Explorer de batch file `%projdir%\Runs\RunAll.bat` gestart worden. Zie [[D.2 Rekenen met de batch procedure]]. Deze batch file roept de RunList.bat aan die voor meerdere run files mbv GeoDmsRun.bat alle resultaten in run file specifieke folders laat genereren. Het uitrekenen van de resultaten voor alle zichtjaren (2010, 2020, 2030, 2040, 2050) van een run duurt ongeveer een half uur. 
 
