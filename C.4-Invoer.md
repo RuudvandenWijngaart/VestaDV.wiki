@@ -1,4 +1,4 @@
-Vesta maakt gebruik van verschillende input bestanden, waarbij het gaat om zowel [[ruimtelijke data|C.4.1 RuimtelijkeData]], zoals bijvoorbeeld de [[BAG|B.2.3 BAG]] en de ruimtelijke ontwikkeling van de gebouwde omgeving, als niet-ruimtelijke data, zoals [[(energie) kengetallen|C.4.2 Kengetallen]] en [[energieprijzen|C.4.3 Energieprijzen]]. 
+Vesta maakt gebruik van verschillende input bestanden, waarbij het gaat om zowel [[ruimtelijke data|C.4.1 RuimtelijkeData]], zoals bijvoorbeeld de [[BAG|C.4.1 RuimtelijkeData#BAG]] en de ruimtelijke ontwikkeling van de gebouwde omgeving, als niet-ruimtelijke data, zoals [[(energie) kengetallen|C.4.2 Kengetallen]] en [[energieprijzen|C.4.3 Energieprijzen]]. 
 
 De genoemde data invoerbestanden kunnen op twee verschillende plekken terugkomen binnen de Vesta directory structuur. Zoals beschreven in [[Vesta directories|B.1 Vesta directories]] zijn een aantal kengetallenbestanden terug te vinden in de Project directory (`Vesta\PD\VestaDV-master\data`) en het grootste gedeelte van de data invoerbestanden, waaronder de ruimtelijke bestanden, in de SourceData directory (`\Vesta\SourceData33`).
 
