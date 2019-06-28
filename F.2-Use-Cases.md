@@ -1,6 +1,6 @@
 De volgende use cases zijn/worden beschreven. De use cases kunnen gebruikt worden als oefeningen, om de modelleur in aanraking te brengen met de vele verschillende opties van het Vesta model. Rode links verwijzen naar nog ontbrekende pagina's.
 
-# Eenvoudige taken
+## Eenvoudige taken
 * [[F.2.1 UseCase Onderhoudskosten]]. Pas de onderhoudskosten aan van sommige gebouwinstallaties, warmtebronnen en warmtedistributie.
 * [[F.2.2 UseCase Precario]]. Verdubbel de precariokosten.
 * [[UseCase Administratiekosten]]. Verhoog de administratiekosten van warmtelevering.
@@ -11,7 +11,7 @@ De volgende use cases zijn/worden beschreven. De use cases kunnen gebruikt worde
 * [[UseCase Lokale opwekking door zonneboiler en zon-PV]]. Maak de investeringskosten 30% lager dan de standaardwaarde en zorg er voor dat de energie-efficiency 20%-punt beter wordt.
 * [[UseCase Performance elektrische warmtepomp]]. Maak de investeringskosten van de elektrische warmtepomp 10% lager en de COP 15%-punt beter.
 
-# Complexe taken
+## Complexe taken
 * [[UseCase Deelname gebouwen aan gebiedsopties]]. Standaard wordt de rentabiliteitberekening van een gebiedsoptie uitgevoerd voor alle gebouwen in het gebied. Indien gewenst kan een selectie van gebouwen worden gemaakt waarvoor de rentabiliteitsberekening wordt gemaakt. Opdracht: zorg ervoor dat in ieder geval een deel van de gebouwen niet wordt aangesloten op het warmtenet. Bijvoorbeeld de vrijstaande en eengezinswoningen; en utiliteitsgebouwen met een vloeroppervlakte kleiner dan 500 m2 bvo.
 * [[UseCase Leercurves]]. Pas de waarden van de leercurves voor schilverbetering en installaties aan en zorg er voor dat de investeringskosten nog lager worden dan het minimum dat in Vesta staat.
 * [[UseCase Bestaande Warmtegebieden niet opnemen]]
@@ -19,5 +19,5 @@ De volgende use cases zijn/worden beschreven. De use cases kunnen gebruikt worde
 * [[UseCase Instellen van een subsidie op gebouwverbetering]]
 * [[UseCase Onderzoeken van de gevoeligheid van de resultaten voor het aanpassen van de diverse min-max schuiven]]
 
-# Beheer externe databronnen
+## Beheer externe databronnen
 * [[F.2.5 UseCase Importeren en knippen van nieuwe BAG data]]
