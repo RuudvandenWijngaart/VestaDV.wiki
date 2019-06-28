@@ -9,7 +9,9 @@ Deze labelsprongen worden aangeroepen in 2020 via de runfile
 
 Er kunnen ook meerdere toekomstige veranderingen worden gedefineerd per jaar. Hiervoor moeten meeredere toekomst files worden aangemaakt (bijvoorbeeld toekomst_2030.dms en toekomst_2040.dms). Bij meerdere toekomstige veranderingen gelden het overervings principe: veranderingen in toekomstige jaren overschijven de waarden van de jaren ervoor. Indien er gebruik gemaakt wordt van meerdere toekomsten zullen deze wel aangeroepen moeten worden in de runfile (standaard 'referentie'.dms
 
-## Stappenplan: voorbeeld 'Wijzingen Aansluitbijdrage en vastrecht in startjaar'
+## Stappenplan: veranderen gebruikerschil parameters.
+
+Hieronder volgt een stappenplan voor het veranderen van gebruikerschil parameter. Als voorbeeld wordt het wijzingen van de aansluitbijdrage en vastrecht in het startjaar gepresenteerd. Deze stappenplan is een uitgebreide versie die dient als basis voor de usecases in [[F.2 Use Cases]].
 
 1. Maak in de file-explorer een kopie van `%projdir%\Runs\Referentie.dms`, bijvoorbeeld naar `%projdir%\Runs\Run-x.dms`
 
