@@ -1,7 +1,7 @@
 Na installatie van Vesta dienen de juiste instellingen gekozen te worden. Uiteraard moet ook gecheckt worden of Vesta daadwerkelijk gebruikt kan worden na de installatie. Open hiervoor de shortcut GeoDms Gui 7182 x64 onder het startmenu (of onder de groep GeoDMS) of browse naar het bestand "GeoDmsGui.exe" (in sommige browsers: GeoDmsGui.Application) onder de map waar de geodms-sofware is geïnstalleerd (Bij default gekozen bestandslocatie installatie "../Program Files/ObjectVision/GeoDms7182").
 
 # Instellingen aanpassen
-* De onderstaande screendumps laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand "GeoDmsGui.exe" verschijnt de volgende vrijwel lege GUI-interface van Vesta met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder). Voor verdere uitleg zie [[C.1.3 Vesta configuratiestructuur en de GUI]].
+* De onderstaande screendumps laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand "GeoDmsGui.exe" verschijnt de volgende vrijwel lege GUI-interface van Vesta met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder). Voor verdere uitleg zie [[C.0.3 Vesta configuratiestructuur en de GUI]].
 
 [[images/startscherm_na_installatie_vesta_stap1.jpg]]  
 
