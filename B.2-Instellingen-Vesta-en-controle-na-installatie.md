@@ -1,4 +1,4 @@
-Na installatie van Vesta dienen de juiste instellingen gekozen te worden. Uiteraard moet ook gecheckt worden of Vesta daadwerkelijk gebruikt kan worden na de installatie. Open hiervoor de shortcut GeoDms Gui 7182 x64 onder het startmenu (of onder de groep GeoDMS) of browse naar het bestand "GeoDmsGui.exe" (in sommige browsers: GeoDmsGui.Application) onder de map waar de geodms-sofware is geïnstalleerd (Bij default gekozen bestandslocatie installatie "../Program Files/ObjectVision/GeoDms7182").
+Na installatie van Vesta dienen de juiste instellingen gekozen te worden. Uiteraard moet ook gecheckt worden of Vesta daadwerkelijk gebruikt kan worden na de installatie. Open hiervoor de shortcut GeoDms Gui 7182 x64 onder het startmenu (of onder de groep GeoDMS) of browse naar het bestand "GeoDmsGui.exe" (in sommige browsers: GeoDmsGui.Application) onder de map waar de geodms-sofware is geïnstalleerd (Bij default gekozen bestandslocatie installatie `../Program Files/ObjectVision/GeoDms7182`).
 
 # Instellingen aanpassen
 * De onderstaande screendumps laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand "GeoDmsGui.exe" verschijnt de volgende vrijwel lege GUI-interface van Vesta met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder). Voor verdere uitleg zie [[C.0.3 Vesta configuratiestructuur en de GUI]].
@@ -35,7 +35,7 @@ Check in het oppopmenu onder het tabblad "General Settings" dat de volgende pade
  
 [[images/startscherm_na_installatie_vesta_stap7.jpg]]    
 
-*Nota bene: Controleer ook of de verwijzing naar de SourceData op het tabblad **'ConfigSettings'** in het dialoogvenster **'Tools/Options'** overeenkomt met de mapstructuur op uw schijf. De term **`%sourceDataDir%/Vesta`** wijst aan dat achter het gedefineerde SourceData pad op het tabblad **'General settings'** er ook nog een map genaamd **'Vesta'** te vinden is vóórdat de verscheidene submappen van de SourceData aan bod komen. Zie hiervoor ook onderstaande figuur:*
+*Nota bene: Controleer ook of de verwijzing naar de SourceData op het tabblad **'ConfigSettings'** in het dialoogvenster **'Tools/Options'** overeenkomt met de mapstructuur op uw schijf. De term `%sourceDataDir%/Vesta` wijst aan dat achter het gedefineerde SourceData pad op het tabblad **'General settings'** er ook nog een map genaamd **'Vesta'** te vinden is vóórdat de verscheidene submappen van de SourceData aan bod komen. Zie hiervoor ook onderstaande figuur:*
 
 [[images/mapsstructuur_vesta.jpg]]
 
