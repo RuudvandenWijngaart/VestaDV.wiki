@@ -76,15 +76,13 @@ De energievraag per woning wordt bepaald aan de hand van kengetallen voor versch
 
 [[images/table2_GUI.jpg]]
  
-De twee voorbeelden hierboven geven aan op welke plekken verschillende invoerdata te vinden is. In onderstaand voorbeeld wordt een berekening weergegeven, in dit geval de ontwikkeling van geothermie-installaties in 2020 onder het referentiescenario. Het plaatje laat de ruim 12000 CBS-buurten van Nederland zien waar in de berekening Geothermie gealloceerd wordt. Buurt is op dit moment de basis voor de ruimtelijke opdeling van Vesta ten aanzien van de gebiedsopties (behalve WKO). Dit kan aangepast worden zodat op een ander ruimtelijk schaalniveau gerekend wordt (bijvoorbeeld Postcode4-niveau ruim 4000 gebieden). Het grootste deel van de kaart is wit (een andere gebiedsoptie is hier actief of er wordt teruggevallen op de gas-optie), geothermie wordt dus nog niet heel veel ingezet in dit voorbeeld. In de legenda is te zien dat geothermie in 71 buurten wordt toegepast, dit 0.6% van de buurten in Nederland. 
+De twee voorbeelden hierboven geven aan op welke plekken verschillende invoerdata te vinden is. In onderstaand voorbeeld wordt een berekening weergegeven (oude kaart), in dit geval de ontwikkeling van geothermie-installaties in 2020 onder het referentiescenario. Het plaatje laat de ruim 12000 CBS-buurten van Nederland zien waar in de berekening Geothermie gealloceerd wordt. Buurt is op dit moment de basis voor de ruimtelijke opdeling van Vesta ten aanzien van de gebiedsopties (behalve WKO). Dit kan aangepast worden zodat op een ander ruimtelijk schaalniveau gerekend wordt (bijvoorbeeld Postcode4-niveau ruim 4000 gebieden). Het grootste deel van de kaart is wit (een andere gebiedsoptie is hier actief of er wordt teruggevallen op de gas-optie), geothermie wordt dus nog niet heel veel ingezet in dit voorbeeld. In de legenda is te zien dat geothermie in 71 buurten wordt toegepast, dit 0.6% van de buurten in Nederland. 
 
 [[images/buurten_GUI.jpg]]
  
 Binnen Vesta wordt onderscheid gemaakt tussen de verschillende actoren in de energieketen. Transacties tussen de verschillende actoren worden geaggregeerd in een ‘grootboek’, naar analogie van een boekhouding. Dit grootboek wordt uitgelegd in [[E) Presentatie van resultaten
 ]]. Binnen de Vesta configuratie zijn de resultaten van deze berekeningen op te vragen gedaan onder de containers: 'TussenResultaten' en 'Resultaten', voor alle verschillende zichtjaren.
  
-[[images/table3_GUI.jpg]]
-
 Andere belangrijke container-items zijn (voorbeelden voor het zichtjaar 2020):
 
 Energielabel in het betreffende zichtjaar:
