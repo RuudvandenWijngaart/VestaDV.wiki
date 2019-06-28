@@ -1,10 +1,7 @@
-Onderdeel C beslaat de Technische Beschrijving van het Vesta model, of in andere woorden, de modeltechnische handleiding voor modelleurs. Onderdeel C is verder onderverdeeld in vijf hoofdstukken:
-* In het onderdeel [[C.1 Vesta structuren]] wordt allereerst uitgelegd middels welke 'structuren' het Vesta model is ingedeeld. 
-* Vervolgens wordt in het onderdeel [[C.2 Invoer]] aan de hand van de 'configuratiestructuur' van het Vesta model de modelinvoer van het model besproken. In dit onderdeel wordt zowel invoerdata besproken als het concept van een 'modelrun'.
-* In het onderdeel [[C.3 Model]] worden, eveneens aan de hand van de configuratiestructuur, de rekenregels van het Vesta model nader bekeken.
-* In het onderdeel [[C.4 TussenResultaten]] wordt de 'tussentijdse uitvoer' van het model beschreven. Het Vesta rekent met 'zichtjaren' waarvoor een groot aantal tussenresultaten toegankelijk is via de grafische userinterface van het model (de GeoDMS GUI).
-* Het laatste onderdeel betreft [[C.5 Resultaten]]. In dit onderdeel wordt de uitvoer voor het laatste zichtjaar van het model beschreven. Dit onderdeel bevindt zich aan de onderkant van de configuratiestructuur, met andere woorden, het betreft het einde van een modeldoorrekening met het Vesta model.
+Onderdeel C beslaat de Technische Beschrijving van het Vesta model, of in andere woorden, de modeltechnische handleiding voor modelleurs. Onderdeel C is verder onderverdeeld in tien hoofdstukken:
 
-Onderdeel C is bedoeld als naslagwerk voor modelleurs. Het is een 'levend' document dat wordt uitgebreid en ge-update naar gelang er updates zijn aan het Vesta model. Goed om te vermelden is dat de structuur van onderdeel C overeen komt met de [[configuratiestructuur | C.1.3 Vesta configuratiestructuur en de GUI ]] van het model. Deze keuze is bewust omdat het hiermee gemakkelijk wordt om te navigeren van de Wiki naar de GUI. 
+* In het onderdeel [[C.0 Vesta structuren]] wordt allereerst uitgelegd middels welke 'structuren' het Vesta model is ingedeeld.
+* Vervolgens worden in het onderdelen C.1 t/m C.10 aan de hand van de 'configuratiestructuur' van het Vesta model de modelstructuur besproken.
 
-*Nota bene: Op termijn is het ook mogelijk om te navigeren van de GUI naar de overeenkomstige Wiki pagina via het 'metadata tabblad' van een specifieke container in de GUI.*
+Onderdeel C is bedoeld als naslagwerk voor modelleurs. Het is een 'levend' document dat wordt uitgebreid en ge-update naar gelang er updates zijn aan het Vesta model. Goed om te vermelden is dat de structuur van onderdeel C overeen komt met de structuur van het model. Deze keuze is bewust omdat het hiermee gemakkelijk wordt om te navigeren van de Wiki naar de GUI. 
+
