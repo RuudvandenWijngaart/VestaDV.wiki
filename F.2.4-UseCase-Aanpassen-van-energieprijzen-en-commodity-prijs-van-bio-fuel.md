@@ -1,5 +1,5 @@
 * Invoer data: C:\Vesta\PD\VestaDV-master\data
-  * Vesta leest .csv bestanden, de .xls bestanden kunnen gebruik worden ter intrepetatie voor de gebruiker.
+ * Vesta leest .csv bestanden, de .xls bestanden kunnen gebruik worden ter intrepetatie voor de gebruiker.
 Het gaat om de .csv bestanden…
 ####_elek.csv
 ####_gas.csv
