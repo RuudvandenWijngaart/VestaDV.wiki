@@ -44,9 +44,6 @@
 * [[D.2 Rekenen met de batch procedure]]
 * [[D.3 Model code wijzigen en zoeken met Crimson Editor]]
 * [[D.4 Regionaal rekenen]]
-  * [[D.4.1 Selecteren van één of meerdere deelgebieden]]
-  * [[D.4.2 Selectie maken uit ruimtelijke ontwikkeling]]
-  * [[D.4.3 Toevoegen puntbronnen en warmtenetten]]
 
 [[E) Presentatie van resultaten]]
 * [[E.1 Samenvoegen Resultaten]]
