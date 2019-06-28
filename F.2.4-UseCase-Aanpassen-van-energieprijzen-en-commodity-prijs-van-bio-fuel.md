@@ -11,6 +11,6 @@ Stappenplan:
 2. Voer je gewenste wijzigingen door (sla op onder een nieuwe naam, ‘####.xls’)
 3. Maak nieuwe .csv bestanden voor de gewenste wijzigingen, geef deze de namen ‘####_elek.csv’ en ‘####_gas.csv’ 
 4. Pas de naamgeving aan in de Basis.dms file naar de desbetreffende .csv bestanden
-  * '####' wordt gedefinieerd in de parameter ‘prijzenbron’, zie hiervoor de scriptfile ‘Basis.dms’ in de folder _Vesta\PD\VestaDV-master\Runs\DefaultSettings_
+    * '####' wordt gedefinieerd in de parameter ‘prijzenbron’, zie hiervoor de scriptfile ‘Basis.dms’ in de folder _Vesta\PD\VestaDV-master\Runs\DefaultSettings_
 5. Controleer of de aanpassingen gelukt zijn door te navigeren in de GUI naar…
-  * _VestaRun\Invoer\energieprijzen\Elektriciteit\Table_
+    * _VestaRun\Invoer\energieprijzen\Elektriciteit\Table_
