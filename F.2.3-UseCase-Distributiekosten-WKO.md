@@ -1,7 +1,7 @@
 De distributiekosten per vierkante meter gebied van WKO zijn gebaseerd op de case: gemiddeld 6000 euro/woning; 187 woningen en gebiedsoppervlakte 15741 m2. Verander de distributiekosten zodanig dat dit overeenkomt met een andere praktijkwaarde (naar eigen inzicht).
 
 ## Welke bestanden heb ik nodig?
-* WKO.dms, locatie: \Vesta\PD\VestaDV-master\model\stam\CalculationSchemes\AanbodOpties\WKO.dms
+* WKO.dms, te vinden in:  _C:\Vesta\PD\VestaDV-master\model\stam\CalculationSchemes\AanbodOpties\WKO.dms_
 
 ## Stappenplan:
 
