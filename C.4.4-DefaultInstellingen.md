@@ -1,36 +1,57 @@
-* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van uw modelrun instellingen. In het onderdeel [[D.1 Doorrekening van een toekomstscenario]] wordt nader context gegeven bij het concept van een modelrun. In dit onderdeel worden de **Basis** en Toekomst instellingen van het Vesta model nader toegelicht. instellingen 
+* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van uw modelrun instellingen. In het onderdeel [[D.1 Doorrekening van een toekomstscenario]] wordt nader context gegeven bij het concept van een modelrun. In dit onderdeel worden de **Basis** en **Toekomst** instellingen van het Vesta model nader toegelicht. instellingen 
 
 * **Locatie:** `/Invoer/DefaultInstellingen`
 
 * **Hoe werkt het?**
 
-#De basisinstellingen
+## De basisinstellingen
 
-Zoals net aangegeven in [[Runfile|B.3.1 Runfile]] beschrijft UserInput1 de instellingen voor het zichtjaar 2010. Waarbij dit bestand ook wordt gebruikt als basis voor de overige instellingen per zichtjaar, wat wordt weergegeven in regel 41 van [[UserInput4|B.3.3 UserInput4]]. Hier wordt namelijk aangegeven dat de basis voor het bestand [[UserInput4|B.3.3 UserInput4]] het bestand [[UserInput1|B.3.2 UserInput1]] is. In [[UserInput4|B.3.3 UserInput4]] worden dan de verschillen ten opzichte van [[UserInput1|B.3.2 UserInput1]] opgegeven.
+De basis instellingen vermelden de instellingen voor het startjaar van de doorrekening. Dit bestand wordt bovendien tevens gebruikt als basis voor de overige instellingen per zichtjaar, zie voor een uitleg van de overervingsstructuur [[deze pagina|D.1 Doorrekening van een toekomstscenario]]. 
+
+Pad in de GUI: `/Invoer/DefaultInstellingen/Basis`
+Pad op uw computer: `C:\Vesta\PD\VestaDV-master_maart2019\Runs\DefaultSettings\Basis.dms`
 
 ***Beschrijving van de instellingen***
 
-Er is een grote diversiteit aan instellingen mogelijk binnen dit bestand, welke variëren van subsidies tot de mee te nemen gebiedsopties binnen het scenario. Hieronder wordt elk van de mogelijke instellingen kort toegelicht zodat de gebruiker weet wat er wordt bedoeld met de verschillende instellingen.
-
-**Energievraag Ontwikkeling**
-
-Hierbij gaat het om de verwachtingen in de algemene vraag naar verschillende onderdelen van de energievraag binnen de gebouwde omgeving. Dus als er in het algemeen wordt verwacht dat de elektriciteitsvraag gerelateerd aan apparatuur nog gaat stijgen dan moet in onderstaand figuur de factor ‘ElektrischeApparatuur’ aangepast worden van 1.0 naar bijvoorbeeld 1.05. Hiermee zou de elektriciteitsvraag voor alle gebouwen stijgen met 5% ten opzichte van de originele getallen beschreven in het [[Energiekentallenbestand| B.2.2 Energiekentallen]]. Hetzelfde zou gelden voor warmwatervraag, als in het algemeen wordt verwacht dat deze met 5% daalt dan moet de factor 1.0 voor ‘WarmWater’ aangepast worden naar 0.95. Op deze manier is het mogelijk om algemene trends in de energievraag binnen de gebouwde omgeving mee te nemen binnen Vesta.  
+Er is een grote diversiteit aan instellingen mogelijk binnen dit bestand, welke variëren van subsidies tot de mee te nemen gebiedsopties binnen het scenario. Hieronder wordt om u op weg te helpen van een selectie van de mogelijke instellingen nader toegelicht wat het precies is en wat u er mee kan.
  
-[[images/UserInput1_Autonome vraag ontwikkeling.jpg]]
+**Container Beleid, container EIA (investeringssubsidies) - regel 46/50**
 
-**Lokale opwekking**
+In het Vesta model kan gerekend worden met investeringssubsidies voor verschillende onderdelen in de warmteketen. Hierbij kan het percentage van het investeringsbedrag opgegeven worden. Deze verschillende onderdelen in de keten zijn weergegeven met de volgende termen:
+-	Rs_LokaleOpwekking: Een subsidie op gebouwgebonden installaties zoals zon-PV of een elektrische warmtepomp
+-	Rs_Gebouwverbetering: Hierbij gaat het om een subsidie op de schilverbeteringen, zoals beschreven in het kopje “Energiebesparing”
+-	Rs_Ongeriefsvergoeding: Binnen Vesta wordt een ongeriefsvergoeding meegenomen voor wanneer bewoners hun woning uit moeten vanwege een verbouwing. 
+-	Rs_ProjectManagement: Daarnaast worden ook de project managements kosten meegenomen.
+-	id: Inpandige distributie, hierbij gaat het om bijvoorbeeld de kosten voor het vervangen van de radiatoren door een LT-afgiftesysteem in een gebouw
+-	wd: Wijkdistributie, de netten die aangelegd moeten worden in de wijk zelf
+-	pt: Primair Tansport, de pijpleiding om de warmte te transporteren van de primaire warmtebron naar de desbetreffende wijk
+-	WKO: De investeringskosten van het WKO systeem
+Door middel van het aanpassen van de factor achter deze verschillende onderdelen is het mogelijk om het percentage investeringssubsidie te bepalen. Hierbij is 0.1 een investeringssubsidie van 10% van de investeringskosten voor het desbetreffende onderdeel.
 
-Binnen Vesta is het mogelijk om verschillende gebouwgebonden-installaties mee te nemen in de berekening. Hierbij is het nog niet mogelijk om deze mee te nemen op basis van een doorrekening van een businesscase, maar moet door de gebruiker worden opgegeven met welk percentage deze technologie ingroeit. Als bijvoorbeeld wordt verwacht dat 25% van de gebouwen een zon-PV installatie in het basisjaar, dan wordt bij ‘Zon-PV’ een factor van 0.25 opgegeven. Hetzelfde geldt voor de zonneboiler, Micro-WKK (mWK) en de hybride warmtepomp (hWP). Deze laatste factor kan nog niet worden meegenomen in het basisjaar, deze moet nog uitstaan in 2020. 
+Bovenaan is hier ook nog de instelling ‘R_SplitIncentiveFactor’ opgenomen. Dit is het aandeel van de vermeden kosten dat de eigenaar krijgt in het geval van een investering in energiebesparing of lokale opwekking. Om de investering terug te verdienen ontvangt de investeerder (de verhuurder) een gedeelte van de uitgespaarde energiekosten over de rest van de levensduur van de maatregel. In het geval van de figuur hieronder gaat 80% van de uitgespaarde energiekosten naar de verhuurder en 20% van de uitgespaarde energiekosten komen ten goede aan de huurder.
  
-[[images/UserInput1_LokaleOpwekking.jpg]] 
+**Container EEA (Exploitatiesubsidies) - regel 78**
 
-De instellingen zoals hierboven beschreven gelden voor alle gebouwen, maar het is ook mogelijk om deze alleen voor woningen of utiliteit aan te zetten. De instellingen zelf blijven dan dezelfde methodiek volgen, alleen moeten deze worden geplakt in onderstaande containers. Dus wanneer bovenstaande instellingen worden gekopieerd naar het kopje ‘Woning’, waarbij dan wederom de factor ‘zon-PV’ wordt aangepast. Dan wordt op 25% van de woningen een zon-PV installatie geïnstalleerd.
+De exploitatiesubsidies zijn onderverdeeld in twee categorieën, namelijk de exploitatiekosten gerelateerd aan energiekosten en aan de totale jaarlijkse kosten (O&M + kapitaallasten). De opzet van een subsidie op de totale jaarlijkse kosten volgt dezelfde opzet als de investeringssubsidies. Het is dus mogelijk om een bepaalde subsidie te geven op de totale jaarlijkse kosten voor bepaalde actoren in de keten. De meeste van de actoren zijn hetzelfde als voor de investeringssubsidies, additionele actoren die hier onderscheiden worden zijn:
+-	S_Leverancier: De warmteleverancier, de actor waar de businesscase berekening voor warmtenetten wordt gedaan. 
+-	S_Onderhoud: Onderhoud en beheerkosten
+-	S_Admin: Administratiekosten
+-	Ge: Gebouw Eigenaar, dit kan de eigenaar zijn van een woning, een utiliteitsgebouw of een kas.
+
+Daarnaast is het mogelijk om een exploitatiesubsidie te introduceren die lijkt op de SDE+ subsidie. Hierbij gaat het dus om een subsidie op de hoeveelheid GJ geleverde duurzame energie. Hierbij kan er onderscheid worden gemaakt naar de verschillende gebiedsopties die warmte zouden kunnen leveren. De SDE subsidie voor WKO wordt opgegeven bij de parameter ‘SDE_WKO’, de SDE subsidie voor de overige gebiedsopties wordt bepaald in de parameter ‘SDE’ waarbij het dus mogelijk is om te variëren in de warmtebronnen. 
+**Container 'RuimtelijkeVraag' - regel 377**
+
+Onder de container RuimtelijkeVraag vind u de container Drager. In deze container kunt u de verwachtingen in de algemene vraag naar verschillende onderdelen van de energievraag binnen de gebouwde omgeving definiëren. Dus als er in het algemeen wordt verwacht dat de elektriciteitsvraag gerelateerd aan apparatuur nog gaat stijgen dan moet in onderstaand figuur de factor ‘ElektrischeApparatuur’ aangepast worden van 1.0 naar bijvoorbeeld 1.05. Hiermee zou de elektriciteitsvraag voor alle gebouwen stijgen met 5% ten opzichte van de originele getallen beschreven in het [[Energiekentallenbestand| C.4.2 Kengetallen]]. Hetzelfde zou gelden voor warmwatervraag, als in het algemeen wordt verwacht dat deze met 5% daalt dan moet de factor 1.0 voor ‘WarmWater’ aangepast worden naar 0.95. Op deze manier is het mogelijk om algemene trends in de energievraag binnen de gebouwde omgeving mee te nemen binnen Vesta.  
  
-[[images/UserInput1_LokaleOpwekking2.jpg]] 
+**Container 'Lokaal' - regel 386**
 
-**Energiebesparing**
+Binnen Vesta is het mogelijk om verschillende gebouwgebonden-installaties mee te nemen in de berekening. Hierbij is het nog niet mogelijk om deze mee te nemen op basis van een doorrekening van een businesscase, maar moet door de gebruiker worden opgegeven met welk percentage deze technologie ingroeit. Als bijvoorbeeld wordt verwacht dat 25% van de gebouwen een zon-PV installatie in het basisjaar, dan wordt bij ‘Zon-PV’ een factor van 0.25 opgegeven. Hetzelfde geldt voor de zonneboiler, Micro-WKK (mWK) en de hybride warmtepomp (hWP). Deze laatste factor kan nog niet worden meegenomen in het basisjaar, maar wel in de opvolgende zichtjaren (zie hiervoor Toekomst.dms)
+ 
+De instellingen zoals hierboven beschreven gelden voor alle gebouwen, maar het is ook mogelijk om deze alleen voor woningen of utiliteit aan te zetten. De instellingen zelf blijven dan dezelfde methodiek volgen, alleen moeten deze worden geplakt onder de containers van regel 445 tot en met 450. Wanneer bovenstaande instellingen worden gekopieerd onder het kopje ‘BestaandeWoning’, waarbij dan wederom de factor ‘zon-PV’ wordt aangepast. Dan wordt op 25% van de bestaande woningen een zon-PV installatie geïnstalleerd.
+ 
+**Container Verbeteringen (energiebesparing) - regel 398**
 
-Binnen Vesta zijn er twee manieren waarop energiebesparing meegenomen kan worden, namelijk door deze op te leggen of op basis van rentabiliteit. Daarnaast is het natuurlijk mogelijk om energiebesparing uit te zetten zodat gebouweigenaren geen maatregelen nemen. Om te begrijpen hoe energiebesparing meegenomen wordt, is het belangrijk om de gebruikte afkortingen te begrijpen die hiervoor gebruikt worden (zie figuur hieronder). Deze afkortingen zijn opgebouwd uit verschillende letters:
+Binnen Vesta zijn er twee manieren waarop energiebesparing meegenomen kan worden, namelijk door deze op te leggen of op basis van rentabiliteit. Daarnaast is het mogelijk om energiebesparing uit te zetten zodat gebouweigenaren geen maatregelen nemen. Om te begrijpen hoe energiebesparing meegenomen wordt, is het belangrijk om de gebruikte afkortingen te begrijpen die hiervoor gebruikt worden (zie figuur hieronder). Deze afkortingen zijn opgebouwd uit verschillende letters:
 -	S: Dit geeft aan dat het om het Schillabel gaat
 -	H: Huidig, dit geeft aan dat het om een gebouw gaat met een schillabel G, F of E
 -	T: Tussenlabel, dit geeft aan dat het om een gebouw gaat met een schillabel D of C
@@ -54,53 +75,17 @@ Binnen Vesta wordt per gebouwobject naar de volgende schilovergang (met eventuee
 -	S_B_EWV: Voor gebouwen met het label ‘Label B’ wordt de mogelijkheid meegenomen om over te gaan naar een ‘Aplus’ gebouw met een elektrische weerstandsverwarming installatie
 -	S_AP_EWV: Voor gebouwen met het label ‘Aplus’ wordt de mogelijkheid meegenomen om over te gaan naar een ‘Aplus’ gebouw met een elektrische weerstandsverwarming installatie
 
-Dit zijn de verschillende mogelijkheden voor energiebesparing die meegenomen worden binnen Vesta. Hierbij kunnen deze verschillende labels worden opgelegd of de beslissing kan worden genomen o.b.v. rentabiliteit. Essentieel hierin zijn de instellingen onderaan de figuur, ‘SpringMeestRendabel’ en ‘SpringMaatschappelijk’. Het verschil tussen deze twee instellingen is het rentepercentage waar mee gerekend wordt, bij ‘SpringMaatschappelijk’ is dit 4% en bij ‘SpringMeestRendabel’ het ingestelde percentage voor de gebouweigenaar. Hoe deze instellingen verder doorwerken wordt verder uitgelegd in[[B.4 Run samenstelling]]. 
+Dit zijn de verschillende mogelijkheden voor energiebesparing die meegenomen worden binnen Vesta. Hierbij kunnen deze verschillende labels worden opgelegd of de beslissing kan worden genomen o.b.v. rentabiliteit. Essentieel hierin zijn de instellingen onderaan de figuur, ‘SpringMeestRendabel’ en ‘SpringMaatschappelijk’. Het verschil tussen deze twee instellingen is het rentepercentage waar mee gerekend wordt, bij ‘SpringMaatschappelijk’ is dit 4% en bij ‘SpringMeestRendabel’ het ingestelde percentage voor de gebouweigenaar. Hoe deze instellingen verder doorwerken komt aan bod in onderdeel [[C.5.1 CalculationSchemes]].
 
-[[images/UserInput1_Energiebesparing.jpg]]  
+**Container Kosten (kostenontwikkelingen en leercurves) - regel 426**
 
-**Kostenontwikkelingen en leercurves**
-
-Binnen Vesta zijn er verschillende schuiven die de kosten en opbrengsten van Vesta beïnvloeden. In het figuur hieronder worden de belangrijkste schuiven weergegeven. In Vesta is voor elke kosteninschatting een maximum en een minimum opgenomen, de schuif ‘VerbeterMinMaxSchuif’ bepaald of wordt uitgegaan van de maximale of minimale kosteninschattingen. In de default situatie staat deze op 0.5 en wordt dus uitgegaan van de gemiddelde kosteninschatting. De kosteninschattingen zelf zitten ergens anders in het model, zoals in het [[Energiekentallenbestand| B.2.2 Energiekentallen]], de [[BronData|B.3.4 BronData]], de [[InfraParams|B.3.5 InfraParams]], de [[ScenarioSpecs|B.3.6 ScenarioSpecs]], de [[KostenBatenSchema|B.3.7 KostenBatenSchema]] en de [[VestaRun|B.3.8 VestaRun]]. 
-
-Naast de kosteninschattingen zelf is het ook mogelijk om verschillende leercurves te doorlopen. De leercurves zelf zitten verwerkt in de bestanden [[VestaRun|B.3.4 Brondata]] en [[VestaRun|B.3.8 VestaRun]], waarbij met de schuif ‘LeercurveMinMaxSchuif’ ingesteld kan worden of wordt uitgegaan van de optimistische of pessimistische leercurve. In de uitgangssituatie wordt van de gemiddelde leercurve uitgegaan. Daarnaast is het mogelijk om de leercurve in zijn geheel mee te nemen of niet, dit wordt aangegeven met de ‘LeercurveGebruikSchuif’.
-De laatste schuif onder het kopje ‘Kosten’ is de ‘IndividueleVerwarmingSchuif’, hiermee wordt aangegeven welk percentage van de meergezinswoningen blokverwarming hebben. Dit heeft invloed op de businesscase van warmtenetten, omdat wanneer er blokverwarming aanwezig is de kosten voor de koppeling aan het warmtenet lager zijn. 
+Binnen Vesta zijn er verschillende schuiven die de kosten en opbrengsten van Vesta beïnvloeden. In het figuur hieronder worden de belangrijkste schuiven weergegeven. In Vesta is voor elke kosteninschatting een maximum en een minimum opgenomen, de schuif ‘VerbeterMinMaxSchuif’ bepaald of wordt uitgegaan van de maximale of minimale kosteninschattingen. In de default situatie staat deze op 0.5 en wordt dus uitgegaan van de gemiddelde kosteninschatting. De kosteninschattingen zelf zitten ergens anders in het model, namelijk in de [[Container Kengetallen| C.4.2 Kengetallen]]. In deze container worden de kostenontwikkelingen middels leercurves gedefinieerd en ingelezen. Ook deze leercurves kunnen desgewenst worden aangepast.
+Met de schuif ‘LeercurveMinMaxSchuif’ kan worden ingesteld of wordt uitgegaan van de optimistische of pessimistische leercurve. In de uitgangssituatie wordt van de gemiddelde leercurve uitgegaan. Daarnaast is het mogelijk om de leercurve in zijn geheel mee te nemen of niet, dit wordt aangegeven met de ‘LeercurveGebruikSchuif’. Tenslotte geeft de laatste schuif onder de container Kosten, de ‘IndividueleVerwarmingSchuif’,  aan welk percentage van de meergezinswoningen blokverwarming hebben. Dit heeft invloed op de businesscase van warmtenetten, omdat wanneer er blokverwarming aanwezig is de kosten voor de koppeling aan het warmtenet lager zijn.
  
-[[images/UserInput1_Kostenontwikkelingen en leercurves.jpg]]
+**Container Voorkeuren, container Aanbodopties, regel 454/456**
 
-**Gebiedsopties**
-
-In dit onderdeel worden de instellingen voor de warmtenetten beschreven. Hierj staat deze voor UserInput1 nog op 0, omdat er voor 2010 geen nieuwe warmtebronnen en dergelijke worden doorgerekend. Maar in [[UserInput4|B.3.3 UserInput4]] worden de instellingen beschreven voor 2020, waarbij wel verschillende gebiedsopties worden meegenomen. Hier wordt ook uitgelegd hoe deze instellingen werken.
+In dit onderdeel worden de instellingen voor de warmtenetten beschreven. In het basis bestand, oftewel de instellingen voor het startjaar, zijn er nog geen collectieve aanbodopties om uit te kiezen. In het startjaar worden de gebouwde omgeving ingelezen maar wordt er nog niet gerekend aan en geïnvesteerd in verduurzaming van de gebouwde omgeving. Vanaf 2020, zie hiervoor het bestand Toekomst.dms alsook de sectie Toekomst (onder), is het wel mogelijk om verschillende gebiedsopties mee te nemen. Hier wordt ook uitgelegd hoe deze instellingen werken.
  
-[[images/UserInput1_Gebiedsopties.jpg]]
-
-**Investeringssubsidies**
-
-Deze subsidies kunnen op verschillende onderdelen in de keten gegeven worden, waarbij het percentage van het investeringsbedrag opgegeven kan worden. Deze verschillende onderdelen in de keten zijn weergegeven met de volgende termen:
--	S_LokaleOpwekking: Een subsidie op gebouwgebonden installaties zoals zon-PV of een elektrische warmtepomp
--	S_Gebouwverbetering: Hierbij gaat het om een subsidie op de schilverbeteringen, zoals beschreven in het kopje “Energiebesparing”
--	S_Ongeriefsvergoeding: Binnen Vesta wordt een ongeriefsvergoeding meegenomen voor wanneer bewoners hun woning uit moeten vanwege een verbouwing. 
--	S_ProjectManagement: Daarnaast worden ook de project managements kosten meegenomen.
--	Id: Inpandige distributie, hierbij gaat het om bijvoorbeeld de kosten voor het vervangen van de radiatoren door een LT-afgiftesysteem in een gebouw
--	Wd: Wijkdistributie, de netten die aangelegd moeten worden in de wijk zelf
--	Pt: Primair Tansport, de pijpleiding om de warmte te transporteren van de primaire warmtebron naar de desbetreffende wijk
--	WKO: De gehele kosten van het WKO systeem
-Door middel van het aanpassen van de factor achter deze verschillende onderdelen is het mogelijk om het percentage investeringssubsidie te bepalen. Hierbij is 0.1 een investeringssubsidie van 10% van de investeringskosten voor het desbetreffende onderdeel.
-Als laatste is hier ook nog de instelling ‘R_SplitIncentiveFactor’ opgenomen. Dit is het aandeel van de vermeden kosten dat de eigenaar krijgt in het geval van een investering in energiebesparing of lokale opwekking. Om de investering terug te verdienen ontvangt de investeerder (de verhuurder) een gedeelte van de uitgespaarde energiekosten over de rest van de levensduur van de maatregel. In het geval van de figuur hieronder gaat 80% van de uitgespaarde energiekosten naar de verhuurder en 20% van de uitgespaarde energiekosten komen ten goede aan de huurder.
- 
-[[images/UserInput1_Investeringssubsidies.jpg]] 
-
-**Exploitatiesubsidies**
-
-De exploitatiesubsidies zijn onderverdeeld in twee categorieën, namelijk de exploitatiekosten gerelateerd aan energiekosten en aan de totale jaarlijkse kosten (O&M + kapitaallasten). De opzet van een subsidie op de totale jaarlijkse kosten volgt dezelfde opzet als de investeringssubsidies. Het is dus mogelijk om een bepaalde subsidie te geven op de totale jaarlijkse kosten voor bepaalde actoren in de keten. De meeste van de actoren zijn hetzelfde als voor de investeringssubsidies, additionele actoren die hier onderscheiden worden zijn:
--	S_Leverancier: De warmteleverancier, de actor waar de businesscase berekening voor warmtenetten wordt gedaan. 
--	S_Onderhoud: Onderhoud en beheerkosten
--	S_Admin: Administratiekosten
--	Ge: Gebouw Eigenaar, dit kan de eigenaar zijn van een woning, een utiliteitsgebouw of een kas.
-
-Daarnaast is het mogelijk om een exploitatiesubsidie te introduceren die lijkt op de SDE+ subsidie. Hierbij gaat het dus om een subsidie op de hoeveelheid GJ geleverde duurzame energie. Hierbij kan er onderscheid worden gemaakt naar de verschillende gebiedsopties die warmte zouden kunnen leveren. De SDE subsidie voor WKO wordt opgegeven bij de parameter ‘SDE_WKO’, de SDE subsidie voor de overige gebiedsopties wordt bepaald in de parameter ‘SDE’ waarbij het dus mogelijk is om te variëren in de warmtebronnen. 
- 
-[[images/UserInput1_Exploitatiesubsidies.jpg]]  
-
 **Niveau van doorrekenen gebiedsopties**
 
 Het is mogelijk om de rentabiliteit van gebiedsopties op verschillende ruimtelijke niveaus door te rekenen. Hierbij worden er op dit moment vijf verschillende ruimtelijke niveaus onderscheiden:
