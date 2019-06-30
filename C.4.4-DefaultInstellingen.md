@@ -1,4 +1,4 @@
-* **Beschrijving:** 
+* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van uw modelrun instellingen. In het onderdeel [[D.1 Doorrekening van een toekomstscenario]] wordt nader context gegeven bij het concept van een modelrun. In dit onderdeel worden de **Basis** en Toekomst instellingen van het Vesta model nader toegelicht. instellingen 
 
 * **Locatie:** `/Invoer/DefaultInstellingen`
 
