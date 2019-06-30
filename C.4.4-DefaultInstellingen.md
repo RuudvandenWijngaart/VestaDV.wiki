@@ -6,7 +6,7 @@
 
 ## De basisinstellingen
 
-De basis instellingen vermelden de instellingen voor het startjaar van de doorrekening. Dit bestand wordt bovendien tevens gebruikt als basis voor de overige instellingen per zichtjaar, zie voor een uitleg van de overervingsstructuur [[deze pagina|D.1 Doorrekening van een toekomstscenario]]. 
+De basis instellingen vermelden de instellingen voor het startjaar van de doorrekening. Dit bestand wordt bovendien tevens gebruikt als basis voor de overige instellingen per zichtjaar, zie voor een uitleg van de overervingsstructuur [[deze pagina|D.1 Doorrekening van een toekomstscenario#Runfile]]. 
 
 Pad in de GUI: `/Invoer/DefaultInstellingen/Basis`
 
@@ -113,7 +113,7 @@ De laatste instelling is de GroenGasFactor, deze factor geeft aan welk aandeel v
 
 ## De toekomstigeinstellingen
 
-De toekomst instellingen vermelden de instellingen komend ná het startjaar van de doorrekening. Standaard is er één bestand beschikbaar om de instellingen vanaf 2020 in te stellen, maar u kunt ook zelf meer van deze bestanden aanmaken om te variëren in de instellingen vanaf 2030, 2040 en 2050. Zie hiervoor ook de uitleg van de overervingsstructuur op [[deze pagina|D.1 Doorrekening van een toekomstscenario#de-runfile]].
+De toekomst instellingen vermelden de instellingen komend ná het startjaar van de doorrekening. Standaard is er één bestand beschikbaar om de instellingen vanaf 2020 in te stellen, maar u kunt ook zelf meer van deze bestanden aanmaken om te variëren in de instellingen vanaf 2030, 2040 en 2050. Zie hiervoor ook de uitleg van de overervingsstructuur op [[deze pagina|D.1 Doorrekening van een toekomstscenario#Runfile]].
 
 Pad in de GUI: `/Invoer/DefaultInstellingen/Toekomst`
 
@@ -121,7 +121,7 @@ Pad op uw computer: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\Toekomst.dm
 
 ***Beschrijving van de instellingen***
 
-De toekomstige instellingen geven aan waar de modelleur wilt afwijken van de basisinstellingen zoals deze zijn opgesteld voor het startjaar. Hierbij geldt het principe dat wanneer er niks wordt opgegeven in Toekomst.dms er uit wordt gegaan van de instellingen in Basis.dms. In het voorbeeld dat hieronder verder toegelicht wordt zijn er twee aanpassingen ten opzichte van de basis instellingen,  namelijk de instellingen voor energiebesparing en gebiedsopties. Hierbij geldt dat deze instellingen in Toekomst alleen worden beschreven voor 2020, maar in de [[runfile|D.1 Doorrekening van een toekomstscenario#De runfile]] wordt aangegeven dat de instellingen voor 2020 worden overgenomen voor 2030, 2040 en 2050. Het is mogelijk dit aan te passen, maar daarvoor moeten dan wel aanvullende Toekomst files worden aangemaakt.
+De toekomstige instellingen geven aan waar de modelleur wilt afwijken van de basisinstellingen zoals deze zijn opgesteld voor het startjaar. Hierbij geldt het principe dat wanneer er niks wordt opgegeven in Toekomst.dms er uit wordt gegaan van de instellingen in Basis.dms. In het voorbeeld dat hieronder verder toegelicht wordt zijn er twee aanpassingen ten opzichte van de basis instellingen,  namelijk de instellingen voor energiebesparing en gebiedsopties. Hierbij geldt dat deze instellingen in Toekomst alleen worden beschreven voor 2020, maar in de [[runfile|D.1 Doorrekening van een toekomstscenario#Runfile]] wordt aangegeven dat de instellingen voor 2020 worden overgenomen voor 2030, 2040 en 2050. Het is mogelijk dit aan te passen, maar daarvoor moeten dan wel aanvullende Toekomst files worden aangemaakt.
 
 In het voorbeeld hieronder wordt energiebesparing toegepast wanneer dit rendabel is. Dit wordt ingesteld doordat de instelling “SpringMeestRendabel” op ‘True’ staat. Deze rentabiliteitsafweging wordt uitgevoerd voor alle besparingsopties waar ‘Always’ is ingevuld, dus wanneer er staat ‘Criteria/Always’ dan wordt deze overgang meegenomen in de rentabiliteitsafweging. In het onderstaand voorbeeld worden dus alle overgangen meegenomen in de rentabiliteitsafweging. De schilsprong wordt alleen gedaan wanneer deze rendabel is, waarbij het natuurlijk ook kan zijn dat er meerdere schilsprongen rendabel zijn. Hierbij wordt de meest rendabele optie voor de eigenaar dan geselecteerd. 
  

@@ -13,7 +13,7 @@ Middels methode 1 kan specifieke data worden opgevraagd en direct worden bekeken
 
 Van de bovenaan genoemde 3 bestanden wordt de Runfile hieronder kort beschreven. Voor de basisinstellingen en toekomstige keuzen verwijzen we u naar onderdeel [[C.4.4 DefaultInstellingen]].
 
-# De runfile
+# Runfile
 
 De runfile is hét bestand dat een doorrekening aanstuurt. Wanneer u de code van de runfile (`C:\Vesta\PD\VestaDV-master\Runs\Referentie.dms`) leest zult u de configuratiestructuur van het Vesta model herkennen zoals deze wordt weergegeven in de [[GUI |C.0.3 Vesta configuratiestructuur en de GUI]]. In de runfile worden onder andere de [[basisinstellingen|C.4.4 DefaultInstellingen]] ingelezen voor een modelrun. Hierbij gaat het om het aanroepen van bepaalde omgevingsvariabelen, zoals de energieprijzen of de ruimtelijke ontwikkeling, maar ook keuzen in beleidsinstrumenten zoals subsidies en verplichtingen.
 
