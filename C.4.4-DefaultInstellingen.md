@@ -10,7 +10,7 @@ De basis instellingen vermelden de instellingen voor het startjaar van de doorre
 
 Pad in de GUI: `/Invoer/DefaultInstellingen/Basis`
 
-Pad op uw computer: `C:\Vesta\PD\VestaDV-master_maart2019\Runs\DefaultSettings\Basis.dms`
+Pad op uw computer: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\Basis.dms`
 
 ***Beschrijving van de instellingen***
 
@@ -117,7 +117,7 @@ De toekomst instellingen vermelden de instellingen komend ná het startjaar van 
 
 Pad in de GUI: `/Invoer/DefaultInstellingen/Toekomst`
 
-Pad op uw computer: `C:\Vesta\PD\VestaDV-master_maart2019\Runs\DefaultSettings\Toekomst.dms`
+Pad op uw computer: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\Toekomst.dms`
 
 ***Beschrijving van de instellingen***
 
