@@ -113,7 +113,7 @@ De laatste instelling is de GroenGasFactor, deze factor geeft aan welk aandeel v
 
 ## De toekomstigeinstellingen
 
-De toekomst instellingen vermelden de instellingen komend ná het startjaar van de doorrekening. Standaard is er één bestand beschikbaar om de instellingen vanaf 2020 in te stellen, maar u kunt ook zelf meer van deze bestanden aanmaken om te variëren in de instellingen vanaf 2030, 2040 en 2050. Zie hiervoor ook de uitleg van de overervingsstructuur op [[deze pagina|D.1 Doorrekening van een toekomstscenario]].
+De toekomst instellingen vermelden de instellingen komend ná het startjaar van de doorrekening. Standaard is er één bestand beschikbaar om de instellingen vanaf 2020 in te stellen, maar u kunt ook zelf meer van deze bestanden aanmaken om te variëren in de instellingen vanaf 2030, 2040 en 2050. Zie hiervoor ook de uitleg van de overervingsstructuur op [[deze pagina|D.1 Doorrekening van een toekomstscenario#de-runfile]].
 
 Pad in de GUI: `/Invoer/DefaultInstellingen/Toekomst`
 
