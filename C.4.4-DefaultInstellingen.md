@@ -9,6 +9,7 @@
 De basis instellingen vermelden de instellingen voor het startjaar van de doorrekening. Dit bestand wordt bovendien tevens gebruikt als basis voor de overige instellingen per zichtjaar, zie voor een uitleg van de overervingsstructuur [[deze pagina|D.1 Doorrekening van een toekomstscenario]]. 
 
 Pad in de GUI: `/Invoer/DefaultInstellingen/Basis`
+
 Pad op uw computer: `C:\Vesta\PD\VestaDV-master_maart2019\Runs\DefaultSettings\Basis.dms`
 
 ***Beschrijving van de instellingen***
