@@ -1,3 +1,9 @@
+* **Beschrijving:** 
+
+* **Locatie:** `/model/CalculationSchemes`
+
+* **Hoe werkt het?**
+
 # Voormalig KostenBatenSchema
 Een groot deel van de rekenregels binnen het Vesta model zijn opgenomen in CalculationSchemes.dms. Dit bestand is op de volgende directory te vinden: \PD\VestaDV-master\model\stam. Binnen dit dms-bestand worden weer andere dms-bestanden aangeroepen, daarom is er binnen de modelstructuur ook een map ‘CalculationSchemes’. Deze is te vinden op de volgende directory: \ PD\VestaDV-master\model\stam\CalculationSchemes. In deze map zijn verschillende dms-bestanden te vinden, maar enkele van deze dms-bestanden bevatten parameters ter ondersteuning van deze berekeningen. KostenBatenSchema.dms is één van deze bestanden, een ander bestand is [[VestaRun|B.3.8 VestaRun]].
 

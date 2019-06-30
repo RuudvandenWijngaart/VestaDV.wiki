@@ -1,3 +1,10 @@
+* **Beschrijving:** 
+
+* **Locatie:** `/model`
+
+* **Hoe werkt het?**
+
+
 # Voormalig BronData
 Net als [[Runfile|B.3.1 Runfile]], [[UserInput1|B.3.2 UserInput1]] en [[UserInput4|B.3.3 UserInput4]] is BronData een .dms-bestand. Alleen waar de bovenstaande bestanden zijn te vinden binnen de map ‘Runs’, is dit bestand te vinden op de volgende directory: \PD\VestaDV-master\model\stam. In deze map staat een groot aantal dms-bestanden, welke samen de modelcode vormen voor het Vesta model. In deze bestanden worden de inputbestanden aangeroepen, zijn parameters opgenomen en staan de rekenregels die Vesta gebruikt om een doorrekening te maken.
 
