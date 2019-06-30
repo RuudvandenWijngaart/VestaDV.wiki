@@ -6,4 +6,4 @@
 
 Het gros van de rekenschema's zijn verzameld in de lager gelegen container [[CalculationSchemes|C.5.1 CalculationSchemes]], oftewel rekenschema's. 
 
-In de lager gelegen container [[ReportingMetaData|C.5.2 ReportingMetaData]] worden er twee rekenschema's aangeroepen, één gericht op de rapportage van financiële outputindicatoren en één gericht op modeltechnische 'transformaties'. Laatstgenoemde is voor de meeste gebruikers irrelevant.
+In de lager gelegen container [[ReportingMetaData|C.5.2 ReportingMetaData]] worden er twee rekenschema's aangeroepen, één gericht op de rapportage van financiële outputindicatoren en één gericht op modeltechnische 'transformaties'.
