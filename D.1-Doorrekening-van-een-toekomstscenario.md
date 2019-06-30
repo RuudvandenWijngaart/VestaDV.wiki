@@ -10,3 +10,13 @@ Doorrekenen kan op twee manieren:
 2. Door een batch-run uit te voeren, zie hiervoor [[deze pagina | D.2 Rekenen met de batch procedure]] voor meer informatie.
 
 Middels methode 1 kan specifieke data worden opgevraagd en direct worden bekeken. Methode 2 rekent het volledige model door en geeft de modelleur de mogelijkheid om op het gekozen aggregatieniveau de gewenste standaard, of eigen, rapportages weg te schrijven.
+
+Van de bovenaan genoemde 3 bestanden wordt de Runfile hieronder kort beschreven. Voor de basisinstellingen en toekomstige keuzen verwijzen we u naar onderdeel [[C.4.4 DefaultInstellingen]].
+
+# De runfile
+
+De runfile is hét bestand dat een doorrekening aanstuurt. Wanneer u de code van de runfile (`C:\Vesta\PD\VestaDV-master\Runs\Referentie.dms`) leest zult u de configuratiestructuur van het Vesta model herkennen zoals deze wordt weergegeven in de [[GUI |C.0.3 Vesta configuratiestructuur en de GUI]]. In de runfile worden onder andere de [[basisinstellingen|C.4.4 DefaultInstellingen]] ingelezen voor een modelrun. Hierbij gaat het om het aanroepen van bepaalde omgevingsvariabelen, zoals de energieprijzen of de ruimtelijke ontwikkeling, maar ook keuzen in beleidsinstrumenten zoals subsidies en verplichtingen.
+
+In de runfile ziet u tussen regel 27 en 48 hoe deze standaardinstellingen worden aangeroepen. Goed om te vermelden is dat Vesta werkt met een 'overervingsstructuur'. Op regel 38 wordt het model alle standaarinstellingen meegegeven voor het startjaar. Voor de opvolgende zichtjaren wordt in regel 43 meegegeven met aangepaste instellingen te werken voor zichtjaar 2020 en zichtjaar 2030 waarna zichtjaren 2040 en 2050 de instellingen van de zichtjaren voor zichzelf meenemen.
+
+[[images/Runfile_referentie.jpg]]
