@@ -15,6 +15,20 @@ Pad op uw computer: `C:\Vesta\PD\VestaDV-master_maart2019\Runs\DefaultSettings\B
 ***Beschrijving van de instellingen***
 
 Er is een grote diversiteit aan instellingen mogelijk binnen dit bestand, welke variëren van subsidies tot de mee te nemen gebiedsopties binnen het scenario. Hieronder wordt om u op weg te helpen van een selectie van de mogelijke instellingen nader toegelicht wat het precies is en wat u er mee kan.
+
+**Parameter PlanRegioNaam (Niveau van doorrekenen gebiedsopties) - regel 16**
+
+Het is mogelijk om de rentabiliteit van gebiedsopties op verschillende ruimtelijke niveaus door te rekenen. Hierbij worden er op dit moment vijf verschillende ruimtelijke niveaus onderscheiden:
+* Buurt
+* blok500m
+* blok1km
+* blok2km
+Het gekozen ruimtelijk niveau wordt binnen Vesta aangeduid met PlanRegio. Hierbij is de Planregio buurt gebaseerd op het CBS-buurten bestand, waarbij Nederland wordt ingedeeld in ongeveer 13.000 buurten. Daarnaast is het mogelijk om Nederland op te delen in gridcellen, dus vierkanten met een bepaalde grootte.  Binnen Vesta is het mogelijk om te kijken voor gridcellen met een grootte van 500 meter, 1 kilometer of 2 kilometer. 
+
+**container Rapportage - regel 26**
+
+Dit geeft de mogelijkheden voor rapportage weer. Het is mogelijk om de resultaten te laten zien voor verschillende institutionele niveaus in Nederland, dus gemeentes, provincies of Nederland als geheel. In het geval gekozen wordt voor ‘Provincie’, dan worden de resultaten weergegeven voor alle provincies van Nederland. 
+Daarnaast is het mogelijk om een additionele onderverdeling te kiezen, onderscheid makend naar bijvoorbeeld woningtype of bouwjaarklasse. Deze onderverdelingen kunnen worden gekozen door een cijfer te kiezen bij de parameter ‘WoningBestaandRapGroep’.
  
 **Container Beleid, container EIA (investeringssubsidies) - regel 46/50**
 
@@ -40,6 +54,7 @@ De exploitatiesubsidies zijn onderverdeeld in twee categorieën, namelijk de exp
 -	Ge: Gebouw Eigenaar, dit kan de eigenaar zijn van een woning, een utiliteitsgebouw of een kas.
 
 Daarnaast is het mogelijk om een exploitatiesubsidie te introduceren die lijkt op de SDE+ subsidie. Hierbij gaat het dus om een subsidie op de hoeveelheid GJ geleverde duurzame energie. Hierbij kan er onderscheid worden gemaakt naar de verschillende gebiedsopties die warmte zouden kunnen leveren. De SDE subsidie voor WKO wordt opgegeven bij de parameter ‘SDE_WKO’, de SDE subsidie voor de overige gebiedsopties wordt bepaald in de parameter ‘SDE’ waarbij het dus mogelijk is om te variëren in de warmtebronnen. 
+
 **Container 'RuimtelijkeVraag' - regel 377**
 
 Onder de container RuimtelijkeVraag vind u de container Drager. In deze container kunt u de verwachtingen in de algemene vraag naar verschillende onderdelen van de energievraag binnen de gebouwde omgeving definiëren. Dus als er in het algemeen wordt verwacht dat de elektriciteitsvraag gerelateerd aan apparatuur nog gaat stijgen dan moet in onderstaand figuur de factor ‘ElektrischeApparatuur’ aangepast worden van 1.0 naar bijvoorbeeld 1.05. Hiermee zou de elektriciteitsvraag voor alle gebouwen stijgen met 5% ten opzichte van de originele getallen beschreven in het [[Energiekentallenbestand| C.4.2 Kengetallen]]. Hetzelfde zou gelden voor warmwatervraag, als in het algemeen wordt verwacht dat deze met 5% daalt dan moet de factor 1.0 voor ‘WarmWater’ aangepast worden naar 0.95. Op deze manier is het mogelijk om algemene trends in de energievraag binnen de gebouwde omgeving mee te nemen binnen Vesta.  
@@ -87,25 +102,6 @@ Met de schuif ‘LeercurveMinMaxSchuif’ kan worden ingesteld of wordt uitgegaa
 
 In dit onderdeel worden de instellingen voor de warmtenetten beschreven. In het basis bestand, oftewel de instellingen voor het startjaar, zijn er nog geen collectieve aanbodopties om uit te kiezen. In het startjaar worden de gebouwde omgeving ingelezen maar wordt er nog niet gerekend aan en geïnvesteerd in verduurzaming van de gebouwde omgeving. Vanaf 2020, zie hiervoor het bestand Toekomst.dms alsook de sectie Toekomst (onder), is het wel mogelijk om verschillende gebiedsopties mee te nemen. Hier wordt ook uitgelegd hoe deze instellingen werken.
  
-**Niveau van doorrekenen gebiedsopties**
-
-Het is mogelijk om de rentabiliteit van gebiedsopties op verschillende ruimtelijke niveaus door te rekenen. Hierbij worden er op dit moment vijf verschillende ruimtelijke niveaus onderscheiden:
--	Buurt
--	PC4
--	grid500m
--	grid1km
--	grid2km
-Het gekozen ruimtelijk niveau wordt binnen Vesta aangeduid met PlanRegio. Hierbij is de Planregio buurt gebaseerd op het CBS-buurten bestand, waarbij Nederland wordt ingedeeld in ongeveer 12.000 buurten. PC4 staat voor Postcode 4, wat inhoudt dat de doorrekening van gebiedsopties wordt gedaan op basis van gebieden met dezelfde eerste 4 cijfers in de postcode. Als laatste is het mogelijk om Nederland op te delen in gridcellen, dus vierkanten met een bepaalde grootte.  Binnen Vesta is het mogelijk om te kijken voor gridcellen met een grootte van 500 meter, 1 kilometer of 2 kilometer. 
- 
-[[images/UserInput1_Niveau doorrekenen gebiedsopties.jpg]] 
-
-**Reportopties**
-
-Dit geeft de mogelijkheden voor rapportage weer. Het is mogelijk om de resultaten te laten zien voor verschillende institutionele niveaus in Nederland, dus gemeentes, provincies of Nederland als geheel. In het geval gekozen wordt voor ‘Provincie’, dan worden de resultaten weergegeven voor alle provincies van Nederland. 
-Daarnaast is het mogelijk om een additionele onderverdeling te kiezen, onderscheid makend naar bijvoorbeeld woningtype of bouwjaarklasse. Deze onderverdelingen kunnen worden gekozen door een cijfer te kiezen bij de parameter ‘BestaandeWoningRapGroep’.
- 
-[[images/UserInput1_Reportopties.jpg]]
-
 **Overige instellingen**
 
 Dan zijn er nog enkele instellingen die niet duidelijk onder één noemer vallen en deze worden hier kort toegelicht. Het gaat hierbij om de MinderDanAndersFactor, de vaste warmteprijs en de groengasfactor.
@@ -114,11 +110,18 @@ Binnen Vesta wordt bij de berekening van de businesscase voor warmtenetten uitge
 Daarnaast is het ook mogelijk om een vaste warmteprijs op te geven, hierbij wordt het NMDA-principe dan niet meer gehanteerd maar gerekend met een vaste warmteprijs. Hiervoor moet worden opgegeven dat er met een vaste warmteprijs gerekend wordt bij de instelling ‘IsVasteWarmtePrijs’, bij “true” wordt deze meegenomen en bij “False” niet. Daarbij moet de warmteprijs zelf ingesteld worden bij de instelling “VasteWarmtePrijs”.
 
 De laatste instelling is de GroenGasFactor, deze factor geeft aan welk aandeel van het geleverde gas wordt geleverd door groen gas. Op dit moment wordt er binnen Vesta vanuit gegaan dat dit voor eenzelfde prijs gebeurd als gewoon aardgas. Er vindt dus niet een aparte berekening gemaakt voor de prijs van groen gas per m3 met een afweging per gebouweigenaar. De GroenGasFactor heeft daarom nu nog voornamelijk effect op de CO2-emissies gerelateerd aan gas. Het is natuurlijk wel mogelijk om deze in de toekomst aan te passen, zodat doorgerekend kan worden hoeveel CO2-emissies worden uitgestoten in bepaalde zichtjaren.
- 
-[[images/UserInput1_Overige instellingen.jpg]]
 
-# Voormalig UserInput4
-Zoals in [[UserInput1|B.3.2 UserInput1]] al is uitgelegd is het mogelijk om elke instelling uit [[UserInput1|B.3.2 UserInput1]] ook op te nemen in UserInput4. Hierbij geldt het principe dat wanneer er niks wordt opgegeven in UserInput4 uit wordt gegaan van de instellingen in [[UserInput1|B.3.2 UserInput1]]. In het voorbeeld dat hieronder verder toegelicht wordt zijn er twee aanpassingen ten opzichte van [[UserInput1|B.3.2 UserInput1]], namelijk de instellingen voor energiebesparing en gebiedsopties. Hierbij geldt dat deze instellingen in UserInput4 alleen worden beschreven voor 2020, maar in de [[Runfile|B.3.1 Runfile]] wordt aangegeven dat de instellingen voor 2020 worden overgenomen voor 2030, 2040 en 2050. Het is mogelijk dit aan te passen, maar daarvoor kunnen andere UserInput files worden aangemaakt.
+## De toekomstigeinstellingen
+
+De toekomst instellingen vermelden de instellingen komend ná het startjaar van de doorrekening. Standaard is er één bestand beschikbaar om de instellingen vanaf 2020 in te stellen, maar u kunt ook zelf meer van deze bestanden aanmaken om te variëren in de instellingen vanaf 2030, 2040 en 2050. Zie hiervoor ook de uitleg van de overervingsstructuur op [[deze pagina|D.1 Doorrekening van een toekomstscenario]].
+
+Pad in de GUI: `/Invoer/DefaultInstellingen/Toekomst`
+
+Pad op uw computer: `C:\Vesta\PD\VestaDV-master_maart2019\Runs\DefaultSettings\Toekomst.dms`
+
+***Beschrijving van de instellingen***
+
+De toekomstige instellingen geven aan waar de modelleur wilt afwijken van de basisinstellingen zoals deze zijn opgesteld voor het startjaar. Hierbij geldt het principe dat wanneer er niks wordt opgegeven in Toekomst.dms er uit wordt gegaan van de instellingen in Basis.dms. In het voorbeeld dat hieronder verder toegelicht wordt zijn er twee aanpassingen ten opzichte van de basis instellingen,  namelijk de instellingen voor energiebesparing en gebiedsopties. Hierbij geldt dat deze instellingen in Toekomst alleen worden beschreven voor 2020, maar in de [[runfile|D.1 Doorrekening van een toekomstscenario#De-runfile]] wordt aangegeven dat de instellingen voor 2020 worden overgenomen voor 2030, 2040 en 2050. Het is mogelijk dit aan te passen, maar daarvoor moeten dan wel aanvullende Toekomst files worden aangemaakt.
 
 In het voorbeeld hieronder wordt energiebesparing toegepast wanneer dit rendabel is. Dit wordt ingesteld doordat de instelling “SpringMeestRendabel” op ‘True’ staat. Deze rentabiliteitsafweging wordt uitgevoerd voor alle besparingsopties waar ‘Always’ is ingevuld, dus wanneer er staat ‘Criteria/Always’ dan wordt deze overgang meegenomen in de rentabiliteitsafweging. In het onderstaand voorbeeld worden dus alle overgangen meegenomen in de rentabiliteitsafweging. De schilsprong wordt alleen gedaan wanneer deze rendabel is, waarbij het natuurlijk ook kan zijn dat er meerdere schilsprongen rendabel zijn. Hierbij wordt de meest rendabele optie voor de eigenaar dan geselecteerd. 
  
