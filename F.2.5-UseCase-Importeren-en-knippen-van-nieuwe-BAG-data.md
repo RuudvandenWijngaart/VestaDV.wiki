@@ -14,14 +14,14 @@ De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor mee
 * Geocode: Om te geocoderen op basis van de adressen van de BAG
 
 ## Update de BAG, Stappenplan:
-1. Download de BAG van [inspireadressen](http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadressen.xml). Hier vindt u een zip file met meer dan 3.000 xml files.
-Maak de bronfolder: %SourceDataDir%/BAG/_date_/NGR aan voor deze XML bestanden, waarbij _date_ wordt vervangen door de datum genoemd in de zip file met als formaat: yyyymmdd.
+1. Download de BAG van [inspireadressen](http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadressen.xml)(gebruik Internet Explorer). Hier vindt u een zip file met meer dan 3.000 xml files. Bij het (2 keer) unzippen van het bestand wordt een map NGR en een leveringsdocument aangemaakt.
+Maak de bronfolder: `_%SourceDataDir%/BAG/_date_/` aan, waarbij _date_ wordt vervangen door de datum die u waarop de BAG-update wordt uitgevoerd, met als formaat: yyyymmdd. Plaats de NGR map en leveringsdocument in de aangemaakte bronfolder.
 
-2. Unzip de BAG_Toolkit bestanden (dubbele unzip).
+2. Unzip de BAG_Toolkit.
 
 3. Open het bestand Xml2FSS.dms met een text editor (bijvoorbeeld Crimson Editor).
 
-4. Configueer in dit bestand de datum waar de xml bestanden zijn uitgepakt (_date_) op regel 27: `parameter<string> date = 'date'`, met als formaat: yyyymmdd. Bewaar het bestand.
+4. Configueer in dit bestand de datum waar de xml bestanden zijn uitgepakt (_date_) op regel 28: `parameter<string> date = 'date'`, met als formaat: yyyymmdd. Bewaar het bestand.
 
 5. Open het Xml2FSS.dms in de GeoDMSGUI en update het item: MaakFSSBestanden, door te dubbelklikken op het item in de TreeView. Het verwerken van de XML bestanden kan even duren.
 
@@ -48,17 +48,17 @@ Hernoem de `date.new` subfolder naar date.
 
 Er is nu een momentopname gemaakt van de BAG, waarbij tevens 2 extra attributen voor panden zijn aangemaakt:
 
-o type_woonpand_rel: een attribuut coderingen voor woonpandtypes, te weten:
-* 0: geen wooonpand
+1. type_woonpand_rel: een attribuut coderingen voor woonpandtypes, te weten:
+* 0: geen woonpand
 * 1: vrijstaand 
 * 2: twee onder 1 kap 
 * 3: hoekwoning 
 * 4: tussenwoning 
 * 5: meergezinspand 
 
-Dit attribuut is volledig afgeleid van de pand geometrie en de vbo - pand relatie uit de BAG. Zie voor een [voorbeeld] (http://maps.objectvision.nl/gallery/?layers=BRT,PANDTYPERING_OBJECTVISION_PAND_TYPE,&zoom=12&lat=455152.3&lon=138916.52&language=nl)  
+Dit attribuut is volledig afgeleid van de pand geometrie en de vbo - pand relatie uit de BAG. Zie voor een [voorbeeld](http://maps.objectvision.nl/gallery/?layers=BRT,PANDTYPERING_OBJECTVISION_PAND_TYPE,&zoom=12&lat=455152.3&lon=138916.52&language=nl)  
 
-o nr_bouwlagen: Dit attribuut is bepaald door de panden te relateren aan het Pbject Hoogte Bestand Nederland (PHN). De veronderstelde verdiepingshoogte hierbij is 2.8 meter (dit is inclusief de vloerdikte).
+2. nr_bouwlagen: Dit attribuut is bepaald door de panden te relateren aan het Pbject Hoogte Bestand Nederland (PHN). De veronderstelde verdiepingshoogte hierbij is 2.8 meter (dit is inclusief de vloerdikte).
 
 ## Knippen van de BAG, Stappenplan
 
