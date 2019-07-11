@@ -3,10 +3,11 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 *Nota bene: Het overzicht is op dit moment nog niet volledig en daarom nog in ontwikkeling.*
 
 ## Algemeen
-* K: kosten
+* Ki_: eenmalige investering
+* Kj_: jaarlijkse kosten
 * O: opbrengsten
-* P: prijs
-* V: vraag
+* P: Vermogen
+* V: energievraag (in Gj, kWh of m^3 gas)
 * R: ratio
 * L: lengte
 * E: eigenaar
@@ -16,24 +17,26 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * m: maatschappelijk
 * _tr: transport (gas/electriciteit)
 * _di: distributie (gas/electriciteit)
-* pt: primair transport
-* id: inpandinge distributie
 * R_: relatieve fractie
 * Rj_: groeifactor (eenheid is yr^-1)
 * Rs_: ratio subsidie
 * _pm: per meter
-* _lv: leverancier
-* _id: inpandige distributie 
-* _wd: wijk distributie
-* _gv: gebouwverbetering
-* mr: maatschappelijk rendement
-* ow: opwekking energieproducenten
+* _lv_: leverancier
+* _id_: inpandige distributie 
+* _wd_: wijk distributie
+* _pt_: primair transport
+* _gv_: gebouwverbetering
+* _ow_: opwekking energieproducenten
 * _lo: lokale opwekking
-* wd: wijkdistributie
 * _hv: huurverlaging
 * PR: planregio
 * ASW: aansluitwaarde
+* GTF: gelijktijdigheidsfactor
 * T: Temperatuur
+* _l: per lengte
+* _opp: gegeven per oppervlakte-eenheid (bijvoorbeeld functionele vraag of investeringskosten), gerelateerde eenheid: per m2
+* _asl: gegeven per aansluiting (bijvoorbeeld functionele vraag of investeringskosten), gerelateerde eenheid: per aansluiting, unit Woning wordt merendeels vervangen door unit Aansluiting.
+* _p: gegeven per capaciteits-eenheid (bijvoorbeeld investeringskosten voor een eEP), gerelateerde eenheid: per kW of per MW
 
 ## Bebouwingscomponenten:
 * BC: bebouwings component
