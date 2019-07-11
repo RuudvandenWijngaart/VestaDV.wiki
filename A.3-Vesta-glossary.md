@@ -33,10 +33,12 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * ASW: aansluitwaarde
 * GTF: gelijktijdigheidsfactor
 * T: Temperatuur
-* _l: per lengte
+## suffixen ter eenheidsaanduiding van kentallen
+* _len: gegeven per lengte
 * _opp: gegeven per oppervlakte-eenheid (bijvoorbeeld functionele vraag of investeringskosten), gerelateerde eenheid: per m2
 * _asl: gegeven per aansluiting (bijvoorbeeld functionele vraag of investeringskosten), gerelateerde eenheid: per aansluiting, unit Woning wordt merendeels vervangen door unit Aansluiting.
 * _p: gegeven per capaciteits-eenheid (bijvoorbeeld investeringskosten voor een eEP), gerelateerde eenheid: per kW of per MW
+* _msr: gegeven per MiddenSpanningsRuimte
 
 ## Bebouwingscomponenten:
 * BC: bebouwings component
@@ -62,9 +64,7 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * _e: elektricteit
 
 ## Financieel
-* Ki_: investering
-* Ko_: eenmalige kosten van vervanging ter grootschalig onderhoud
-* Kv_: eenmalige kosten van verwijdering
+* Ki_: incidentele uitgave, tbv een eenmalige of periodieke (>10 jaar) investering, grootschalig onderhoud, of verwijdering.
 * Kji_: annualisering investering tegen rentevoet actor
 * Kmi_: annualisering investering tegen maatschappelijk rendement
 * Kj_: jaarlijkse kosten
@@ -82,6 +82,9 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * AP: A+
 * H: Huidig
 * T: Tussenlabel
+* EWV: A+ met Elektrische Weerstandsverwarming
+* BeWV: label B met elektrische WarmtePomp
+* AeWV: A+ met elektrische WarmtePomp
 * S_x_y: Labelsprong van x naar y.
 
 ## Emissies
