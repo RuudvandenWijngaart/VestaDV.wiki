@@ -20,19 +20,28 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * R_: relatieve fractie
 * Rj_: groeifactor (eenheid is yr^-1)
 * Rs_: ratio subsidie
-* _pm: per meter
+* _lo: lokale opwekking
+* PR: planregio
+* ASW: aansluitwaarde
+* GTF: gelijktijdigheidsfactor
+* T: Temperatuur
+
+## Kostensoorten
+* _adm: administratiekosten
+* _oh: onderhoudskosten
+* _pm: projectmanagement
+* _ov: ongeriefsvergoeding
+* _hv: huurverlaging
+
+
+## Kostenplaatsen
 * _lv_: leverancier
 * _id_: inpandige distributie 
 * _wd_: wijk distributie
 * _pt_: primair transport
 * _gv_: gebouwverbetering
 * _ow_: opwekking energieproducenten
-* _lo: lokale opwekking
-* _hv: huurverlaging
-* PR: planregio
-* ASW: aansluitwaarde
-* GTF: gelijktijdigheidsfactor
-* T: Temperatuur
+
 ## suffixen ter eenheidsaanduiding van kentallen
 * _len: gegeven per lengte
 * _opp: gegeven per oppervlakte-eenheid (bijvoorbeeld functionele vraag of investeringskosten), gerelateerde eenheid: per m2
@@ -42,12 +51,13 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 
 ## Bebouwingscomponenten:
 * BC: bebouwings component
-* _w: woningen
+* _w : woningen
 * _bw : bestaande woningen
-* _u: utiliteit
 * _nw : nieuwe woningen
+* _w : woningen
 * _bu : bestaande utiliteit
 * _nu : nieuwe utiliteit
+* _t: glastuinbouw
 * _bt : bestaande glastuinbouw
 * _nt : nieuwe glastuinbouw
 
@@ -103,6 +113,14 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 
 ## Leercurves
 * Cx: Curve x
+
+## Obsolete
+* _a -> _adm
+* _vast -> _asl
+* _var -> _opp of _p
+* _won -> _w
+* _util -> _u
+* _gltb -> _t
 
 ## PlanRegio
 De in Vesta onderscheiden clustering tbv. toewijzing van de meeste gebiedsopties. Default is PlanRegio gedefinieerd als  CBS buurten. PlanRegio is ook in te stellen op: PC4, 2km blok en 500m blok.
