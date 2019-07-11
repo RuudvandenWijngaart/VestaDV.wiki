@@ -3,8 +3,8 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 *Nota bene: Het overzicht is op dit moment nog niet volledig en daarom nog in ontwikkeling.*
 
 ## Algemeen
-* Ki_: eenmalige investering
-* Kj_: jaarlijkse kosten
+* Ki_: incidentele uitgave
+* Kj_: jaarlijkse uitgave.
 * O: opbrengsten
 * P: Vermogen
 * V: energievraag (in Gj, kWh of m^3 gas)
