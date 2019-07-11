@@ -60,11 +60,13 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 
 ## Financieel
 * Ki_: investering
-* Kj_: annualisering investering tegen rentevoet actor
-* Km_: annualisering investering tegen maatchappelijk rendement
-* Ko_: kosten onderhoud per jaar
-* Kt_: kosten totaal per jaar
-* Ka_: kosten administratie per jaar
+* Ko_: eenmalige kosten van vervanging ter grootschalig onderhoud
+* Kv_: eenmalige kosten van verwijdering
+* Kji_: annualisering investering tegen rentevoet actor
+* Kmi_: annualisering investering tegen maatschappelijk rendement
+* Kj_: jaarlijkse kosten
+* Kj_xx_oh: jaarlijkse kosten onderhoud tbv xx
+* Kj_xx_adm: jaarlijkse administratiekosten tbv xx
 * _excl: exclusief BTW
 * _incl: inclusief BTW
 * O_net: netto opbrengsten
