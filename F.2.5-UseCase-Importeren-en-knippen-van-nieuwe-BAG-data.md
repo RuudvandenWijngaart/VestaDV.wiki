@@ -41,8 +41,9 @@ Alle XML bestanden zijn nu verwerkt tot een set van FSS bestanden per BAG Object
 11. Open het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_/MaakVolledigeSnapshot voor een volledige snapshot. Dit proces kan even duren. 
 
 12. De momentopname uit de BAG is nu weggeschreven in de folder:
-%SourceDataDir%/BAG/snapshots.ext/_date_.new folder. 
-Hernoem de `date.new` subfolder naar date.
+`%SourceDataDir%/BAG/snapshots.ext/_date_.new folder`. Hernoem de `date.new` subfolder naar 'date'.
+
+13. Verplaats de gemaakt 'date' subfolder  naar `%SourceDataDir%/BAG/`. Defineer vervolgens in Bag.dms de nieuw aangemaakte knip door te verwijzen naar de nieuwe 'date' op regel 19. Bag.dms is te vinden via de gui: `/Invoer/RuimtelijkeData/Bag/`
 
 ## Extra Attributen
 
@@ -64,6 +65,6 @@ Dit attribuut is volledig afgeleid van de pand geometrie en de vbo - pand relati
 
 Het is ook mogelijk een momentopname te maken voor een geografische selectie. Op deze manier worden alleen panden meegenomen die binnen de aangegeven gebiedsgrenzen vallen. Dit kan handig zijn als je slechts geïntreseerd bent in een specifiek gebied en niet alle resultaten van heel Nederland nodig hebt. Dit scheelt aanzienlijke tijd in de rekentijd door het model maar ook in de verwerking van de resultaten door de modelleur. Er zijn 2 manieren om een knip uit te voeren (let in het bestand MakeShapshot.dms op welke mehtode commented is om te zien welke actief is). Tussen stap **9** en **10** van het stappenplan dient een van de volgende handeling uitgevoerd te worden:
 
-* **Shape file methode**: In het bestand MakeSnapshot.dms op regel 82 vindt u de volgende of soortgelijke invoer: `StorageName     = "%SourceDataDir%/hulpbestanden/buurt/20190430_CBS_buurt_2019.shp"`. Op deze regel kan naar een bestand met gebiedsgrenzen worden verwezen (in shape formaat .shp). Bij het maken van de snapshot zal dit bestand worden aangehouden om te bepalen welke panden wel en niet worden meegenomen. Zorg ervoor dat deze methode geactiveerd is door de comments weg te halen en deze te plaatsen bij de _'coördinaten methode'_. Open vervolgens het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_geo_selectie om de knip uit te voeren.
+* **Shape file methode**: In het bestand MakeSnapshot.dms op regel 82 vindt u de volgende of soortgelijke invoer: `StorageName     = "%SourceDataDir%/hulpbestanden/buurt/20190430_CBS_buurt_2019.shp"`. Op deze regel kan naar een bestand met gebiedsgrenzen worden verwezen, een bestand in shape formaat (.shp). Let op, de bijbehorende .dbf en .shx bestanden (die nodig zijn om een .shp te lezen) dienen in dezelfde folder geplaatst te worden als het .shp bestand. Bij het maken van de snapshot zal dit bestand worden aangehouden om te bepalen welke panden wel en niet worden meegenomen. Zorg ervoor dat deze methode geactiveerd is door de comments weg te halen en deze te plaatsen bij de _'coördinaten methode'_. Open vervolgens het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_geo_selectie om de knip uit te voeren.
 
 * **Coördinaten methode**: In het bestand MakeSnapshot.dms op regel 63 kan een selectie gedefineerd worden met Rijksdriehoekcoördinaten. Deze coördinaten dienen ingevuld te worden in regel 68 t/m 71. De coördinaten van de gemeentegrenzen is te vinden in onderdeel [[Opzoek tabel extent gemeenten 2017]]. Zorg ervoor dat deze methode geactiveerd is door de comments weg te halen en deze te plaatsen bij de _'Shape file methode'_. Open vervolgens het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_geo_selectie om de knip uit te voeren.
