@@ -69,30 +69,27 @@ Vervolgens moeten de resultaatbestanden van de extra run gedefineerd worden, zoa
 * call python linenumbers.py %Run3_pad% %tmpcsv%/mut_bebouwing_allflow_%Run3%.csv mut_bebouwing_allflow
 * call python linenumbers.py %Run3_pad% %tmpcsv%/mut_bebouwing_allstock_%Run3%.csv mut_bebouwing_allstock
 
+**5.** Wanneer de goede runnamen zijn opgenomen in het merge_all.bat bestand dan moet deze opgeslagen worden om effect te hebben bij het runnen van de merge-batch files.
+
 Samenvattend, om de resultaten samen te voegen van 3 runs dient de code in merge_all.bat eruit te zien als in het figuur:
 [[images/inhoud_merge_all_bat_v5.jpg]]
 
-**5.** Wanneer de goede runnamen zijn opgenomen in het merge_all.bat bestand dan moet deze opgeslagen worden om effect te hebben bij het runnen van de merge-batch files.
-
 ### Starten van de batch-bestand, merge_all.bat
-Nu de runs goed staan kan het bestand zelf geactiveerd worden, wat gedaan wordt door te dubbelklikken (met linkermuisknop) op het bestand **merge_all.bat**. Op windows 10 systemen kan bij het activeren de popup-melding komen "Windows protected your PC", klik in dat geval op "More info" en kies vervolgens Run anyway. Met dit bestand worden de resultaten van de afzonderlijke variabelen per zichtjaar samengevoegd, vervolgens worden ook de scenario's samengevoegd (let op: op alfabetische volgorde, niet de volgorde in de mergefile zelf Run1, Run2 enzz.). Vervolgens worden ook de scenario's samengevoegd. Het runnen van de merge-all-batch duurt in de meeste gevallen enkele tientallen seconden. Het geactiveerde scherm (command window) dat te zien is ziet er uit zoals in de onderstaande screendump, hierbij kunnen eventuele meldingen van missing files genegeerd worden. Het cmd-window blijft openstaan, kies "press any key to continue..." om dit scherm af te sluiten.
-
-[[images/merge_all_bat_v2.jpg]]
-Voorbeeld van het cmd-window indien merge_all.bat is uitgevoerd
+Nu de runs goed staan kan het bestand zelf geactiveerd worden, wat gedaan wordt door te dubbelklikken (met linkermuisknop) op het bestand **merge_all.bat**. Op windows 10 systemen kan bij het activeren de popup-melding komen "Windows protected your PC", klik in dat geval op "More info" en kies vervolgens Run anyway. Met dit bestand worden de resultaten van de afzonderlijke variabelen per zichtjaar samengevoegd, vervolgens worden ook de scenario's samengevoegd (let op: op alfabetische volgorde, niet de volgorde in de mergefile zelf Run1, Run2 enz.). Het runnen van de merge-all-batch duurt in de meeste gevallen enkele tientallen seconden.
 
 ### Eindresultaat van de batch file
 Het eindresultaat bestaat alfabetisch gesorteerd  uit de volgende 11 aangemaakte csv-bestanden in de Runs map:
 
 * **flow.csv**: dit bestand wordt gebruikt in het Flowtabel-Excel bestand.
 * **Gebiedsmaatregelen.csv**: dit bestand wordt gebruikt in het AansluitingenBoek-Excel bestand
-* matrix_allflow.csv 
-* matrix_allstock.csv
+* **matrix_allflow.csv** 
+* **matrix_allstock.csv**
 * **mut_allflow.csv**: dit bestand wordt gebruikt in het Grootboek-Excel bestand.
-* mut_allstock.csv
+* **mut_allstock.csv**
 * **mut_bebouwing_allflow.csv**: dit bestand wordt gebruikt in het Grootboek-Excel bestand.
-* mut_bebouwing_allstock.csv
+* **mut_bebouwing_allstock.csv**
 * **NL_emission.csv**: tabel met emissies voor NOx (stikstofoxiden), SO2 (Zwaveldioxide), TS en VOS.
-* Opwekking.csv
+* **Opwekking.csv**
 * **Verbetering.csv**: dit bestand wordt gebruikt in het Labelsprongen-Excel bestand
 
-Deze csv-bestanden bevatten verschillende vormen van Vesta output, nu georderd naar jaar & run. Deze data kan gemakkelijk worden gebruikt in de Excel files 'Flowtabel' en 'Grootboek'. Twee bestanden die gebruikt worden voor de analyse van Vesta resultaten en welke verder worden beschreven in [[Excel|D.2-Verwerking-Resultaten-in-Excel]].
+Deze csv-bestanden bevatten verschillende vormen van Vesta output, nu georderd naar jaar & run. Deze data kan gemakkelijk worden gebruikt in de Excel files 'Flowtabel' en 'Grootboek'. Twee bestanden die gebruikt worden voor de analyse van Vesta resultaten en welke verder worden beschreven in onderdeel [[E.2 Verwerking Resultaten in Excel]].
