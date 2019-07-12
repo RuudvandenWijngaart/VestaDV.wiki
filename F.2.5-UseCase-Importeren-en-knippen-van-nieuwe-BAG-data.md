@@ -35,7 +35,7 @@ Alle XML bestanden zijn nu verwerkt tot een set van FSS bestanden per BAG Object
 
 9. Op regel 27 wordt vervolgens aangegeven van welk moment een snapshot gemaakt dient te worden. Door het aanpassen van de parameter "SnapShotDate    := 20190101[eenheden/datum];" kan je aangeven welk moment moet worden gekozen. De parameter "SnapshotBaseDir" bepaalt waar het resultaat zal worden opgeslagen. Bewaar het bestand na het aanpassen van de nodige instellingen.
 
-10. Voor een volledige Vesta snapshot is ook het PHN (Pand Hoogte Nederland) bestand nodig. Dit bestand is te downloaden via http://www.objectvision.nl/outgoing/PHN/PHN_20181001_fss.zip. Binnen de BAG-toolkit vindt u in de map model/MakeSnapshot/MakeSnapshot/ het bestand "afleidingen.dms". Binnen "afleidingen.dms" vind je een verwijzing naar de locatie van het hoogtebestand dat is gedownload. Standaard staat dit ingesteld op `%SourceDataDir%/PHN/PHN_20181001.fss`. Controleer hiermee of het bestand op de juiste locatie staat.
+10. Voor een volledige Vesta snapshot, die rekening met gestapelde woningbouw, is ook het PHN (Pand Hoogte Nederland) bestand nodig. Dit bestand is te downloaden via de volgende [link](http://www.objectvision.nl/outgoing/PHN/PHN_20181001_fss.zip). Binnen de BAG-toolkit vindt u in de map `cfg/MakeSnapshot/MakeSnapshot/` het bestand "afleidingen.dms". Binnen "afleidingen.dms" vind je een verwijzing naar de locatie waar het hoogtebestand moet staan. Standaard staat dit ingesteld op `%SourceDataDir%/PHN/PHN_20181001.fss`. Controleer hiermee of het bestand op de juiste locatie staat.
 
 11. Open het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : snapshot__date_/MaakVolledigeSnapshot voor een volledige snapshot. Dit proces kan even duren. 
 
