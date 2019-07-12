@@ -1,4 +1,4 @@
-Voor welke verzameling gebouwen wordt gerekend wordt bepaald in de bestanden bag.dms en bebouwing.dms. De eerste verwijst naar een bestand met woningen en utiliteitsgebouwen, de tweede naar de glastuinbouw. Beide .dms bestanden zijn te vinden in de GUI op het pad: `Invoer/RuimtelijkeData`.
+Voor welke verzameling gebouwen wordt gerekend wordt bepaald in de bestanden bag.dms en GlasTuinBouw.dms. De eerste verwijst naar een bestand met woningen en utiliteitsgebouwen, de tweede uiteraard naar de glastuinbouw. Beide .dms bestanden zijn te vinden in de GUI op het pad: `Invoer/RuimtelijkeData`.
 
 Bebouwing.dms refereert naar een .dbf en een .shp bestand met daar in de bestaande glastuinbouw. Deze bestanden zijn te vinden onder `%SourceDataProjDir%/vraag/glastuinbouw`. In een GIS programma kunnen de .shp, .dbf, .prj en .shx worden aangepast door een selectie te maken in het dataframe. De nieuwe .shp, .dbf, .prj en .shx bestanden die zo ontstaan moeten naar verwezen worden via de GUI onder de container GlasTuinBouw.dms in `Invoer/RuimtelijkeData`.
 
