@@ -78,7 +78,7 @@ Samenvattend, om de resultaten samen te voegen van 3 runs dient de code in merge
 Nu de runs goed staan kan het bestand zelf geactiveerd worden, wat gedaan wordt door te dubbelklikken (met linkermuisknop) op het bestand **merge_all.bat**. Op windows 10 systemen kan bij het activeren de popup-melding komen "Windows protected your PC", klik in dat geval op "More info" en kies vervolgens Run anyway. Met dit bestand worden de resultaten van de afzonderlijke variabelen per zichtjaar samengevoegd, vervolgens worden ook de scenario's samengevoegd (let op: op alfabetische volgorde, niet de volgorde in de mergefile zelf Run1, Run2 enz.). Het runnen van de merge-all-batch duurt in de meeste gevallen enkele tientallen seconden.
 
 ### Eindresultaat van de batch file
-Het eindresultaat bestaat alfabetisch gesorteerd  uit de volgende 11 aangemaakte csv-bestanden in de Runs map:
+Het eindresultaat bestaat alfabetisch gesorteerd  uit de volgende 11 aangemaakte csv-bestanden in de folder van de merga_all.bat file (locatie: `C:\Vesta\%ProjDataDir%\doc\EerderebestandenmergePY\py`):
 
 * **flow.csv**: dit bestand wordt gebruikt in het Flowtabel-Excel bestand.
 * **Gebiedsmaatregelen.csv**: dit bestand wordt gebruikt in het AansluitingenBoek-Excel bestand
