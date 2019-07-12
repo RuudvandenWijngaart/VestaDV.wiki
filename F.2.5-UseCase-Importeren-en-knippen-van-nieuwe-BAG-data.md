@@ -3,9 +3,8 @@ De bron voor de vastgoed informatie voor woningen en utiliteit in Vesta is de [B
 De [BAG](https://www.kadaster.nl/bag) is een historische database waarin voor meerdere tijdsperioden informatie over panden en verblijfsobjecten is opgenomen. In Vesta wordt gebruik gemaakt van een momentopname (een zogenaamd snapshot) uit de BAG, voor de deskundige versie betreft dit: 1 januari 2019.  
 
 De BAG wordt vrijwel dagelijks geupdate en beschikbaar gesteld. Het is mogelijk om de in Vesta gebruikte BAG te updaten (bijvoorbeeld om vergelijkingen te maken tussen verschillende jaren). Hiervoor kan gebruikt gemaakt worden van dezelfde GeoDMS software als gebruikt in Vesta.
-Wel dient hiervoor de door Object Vision beschikbaar gestelde BAG_Toolkit gedownload te worden, zie: 
-
-http://www.objectvision.nl/geodms/projects/bag-toolkit, sectie: Download en download the Vesta versie.
+Wel dient hiervoor de door Object Vision beschikbaar gestelde BAG_Toolkit gedownload te worden, zie:
+http://www.objectvision.nl/geodms/projects/bag-toolkit, sectie: Download.
 
 ## Welke bestanden heb ik nodig?
 De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor meerdere toepassingen, waaronder Vesta. De Toolkit bestaat uit 3 configuraties, waarvan voor Vesta de eerste twee relevant zijn:
@@ -14,14 +13,14 @@ De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor mee
 * Geocode: Om te geocoderen op basis van de adressen van de BAG
 
 ## Update de BAG, Stappenplan:
-1. Download de BAG van [inspireadressen](http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadressen.xml)(gebruik Internet Explorer). Hier vindt u een zip file met meer dan 3.000 xml files. Bij het (2 keer) unzippen van het bestand wordt een map NGR en een leveringsdocument aangemaakt.
-Maak de bronfolder: `_%SourceDataDir%/BAG/_date_/` aan, waarbij _date_ wordt vervangen door de datum die u waarop de BAG-update wordt uitgevoerd, met als formaat: yyyymmdd. Plaats de NGR map en leveringsdocument in de aangemaakte bronfolder.
+1. Download de BAG van [inspireadressen](http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadressen.xml) (gebruik Internet Explorer). Hier vindt u een zip file met meer dan 3.000 xml files. Bij het (2 keer) unzippen van het bestand wordt een map NGR en een leveringsdocument aangemaakt.
+Maak de bronfolder: `_%SourceDataDir%/BAG/_date_/` aan, waarbij _date_ wordt vervangen door de datum waarop u de BAG-update uitvoert, met als formaat: yyyymmdd. Plaats de NGR map en leveringsdocument in de aangemaakte bronfolder.
 
 2. Unzip de BAG_Toolkit.
 
 3. Open het bestand Xml2FSS.dms met een text editor (bijvoorbeeld Crimson Editor).
 
-4. Configueer in dit bestand de datum waar de xml bestanden zijn uitgepakt (_date_) op regel 28: `parameter<string> date = 'date'`, met als formaat: yyyymmdd. Bewaar het bestand.
+4. Configueer in dit bestand de datum (_date_), gelijk aan die van stap 1, op regel 28: `parameter<string> date = 'date'`, met als formaat: yyyymmdd. Bewaar het bestand.
 
 5. Open het Xml2FSS.dms in de GeoDMSGUI en update het item: MaakFSSBestanden, door te dubbelklikken op het item in de TreeView. Het verwerken van de XML bestanden kan even duren.
 
@@ -32,7 +31,7 @@ Alle XML bestanden zijn nu verwerkt tot een set van FSS bestanden per BAG Object
 7. Open het bestand MakeSnapshot.dms met een text editor (bijvoorbeeld Crimson Editor).
 
 8. Pas in dit bestand de code aan: `parameter<string> FSSDir := '%SourceDataDir%/BAG/20190101/fss'`
-, door de datum te vervangen door de datum subfolder waarin de FSS bestanden zijn verwerkt (zie 3).
+, door de datum te vervangen door de datum subfolder waarin de FSS bestanden zijn verwerkt (zie stap 1&3).
 
 9. Op regel 27 wordt vervolgens aangegeven van welk moment een snapshot gemaakt dient te worden. Door het aanpassen van de parameter "SnapShotDate    := 20190101[eenheden/datum];" kan je aangeven welk moment moet worden gekozen. De parameter "SnapshotBaseDir" bepaalt waar het resultaat zal worden opgeslagen. Bewaar het bestand na het aanpassen van de nodige instellingen.
 
@@ -57,9 +56,9 @@ Er is nu een momentopname gemaakt van de BAG, waarbij tevens 2 extra attributen 
 * 4: tussenwoning 
 * 5: meergezinspand 
 
-Dit attribuut is volledig afgeleid van de pand geometrie en de vbo - pand relatie uit de BAG. Zie voor een [voorbeeld](http://maps.objectvision.nl/gallery/?layers=BRT,PANDTYPERING_OBJECTVISION_PAND_TYPE,&zoom=12&lat=455152.3&lon=138916.52&language=nl)  
+Dit attribuut is volledig afgeleid van de pand geometrie en de vbo - pand relatie uit de BAG. Zie voor een [voorbeeld](http://maps.objectvision.nl/gallery/?layers=BRT,PANDTYPERING_OBJECTVISION_PAND_TYPE,&zoom=12&lat=455152.3&lon=138916.52&language=nl).  
 
-2. nr_bouwlagen: Dit attribuut is bepaald door de panden te relateren aan het Pbject Hoogte Bestand Nederland (PHN). De veronderstelde verdiepingshoogte hierbij is 2.8 meter (dit is inclusief de vloerdikte).
+2. nr_bouwlagen: Dit attribuut is bepaald door de panden te relateren aan het Pand Hoogte Bestand Nederland (PHN). De veronderstelde verdiepingshoogte hierbij is 2.8 meter (dit is inclusief de vloerdikte).
 
 ## Knippen van de BAG, Stappenplan
 
