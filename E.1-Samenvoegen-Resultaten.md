@@ -34,18 +34,23 @@ Met python geïnstalleerd is het mogelijk om de merge-batch files te gaan gebrui
   
 
 ### Aanpassen van merge_all.bat
-Voordat het samenvoegen daadwerkelijk kan plaatsvinden dient het bestand merge_all.bat (eventueel) aangepast te worden.
-In dit bestand wordt opgegeven welke runfiles (lees scenario's) worden samengevoegd met behulp van dit merge-batch file. Hieronder is een voorbeeld te zien van deze file met twee actieve runs, waarbij de runs nu de volgende namen hebben:   Run4Combi_2016_Referentie  
-Run4Combi_2016_Referentie_Verhoging50cent  
-Deze namen zijn alleen gebruikt voor dit (op zich werkende) voorbeeld in deze clone. Voor het daadwerkelijk gebruik van de merge_all.bat voor scenario's met een andere naam moeten de namen van de runs (de naam van het dms-scenariobestand zelf) hier worden aangepast. Voor extra scenario's moeten de namen van de runs (de naam van het dms-scenariobestand zelf) hier worden toegevoegd (2e en 3e rode vierkant) en het bestand worden uitgebreid (twee onderste rode vierkanten).
+Het merge_all.bat bestand is te vinden in `C:\Vesta\%ProjDataDir%\doc\EerderebestandenmergePY\py`. Voordat het samenvoegen daadwerkelijk kan plaatsvinden dient het bestand merge_all.bat (eventueel) aangepast te worden. In het merge bestand wordt opgegeven welke runfiles (lees scenario's) worden samengevoegd. Hieronder is een voorbeeld te zien van deze file met twee actieve runs, waarbij de runs nu de volgende namen hebben: 
+  
+* Run4Combi_2016_Referentie  
+* Verhoging50cent
+  
+Deze namen zijn alleen gebruikt voor dit (op zich werkende) voorbeeld. Voor het daadwerkelijk gebruik van de merge_all.bat voor scenario's met een andere naam moeten de namen van de runs (de naam van de .dms runfiles) hier worden aangepast. Voor extra scenario's (meer dan twee) moeten de namen van de extra runs hier worden toegevoegd en het bestand worden uitgebreid.
 
 Om het bestand merge_all.bat eventueel aan te passen dienen de volgende stappen te worden doorlopen:
-* Klik met de rechtermuisknop op het bestand 'merge_all.bat' en selecteer dan 'Edit'
-* Pas eventueel de reeds bestaande actieve scenarionamen aan (zie als voorbeeld het bovenste groene blok de in screendump waar dit gewijzigd dient te worden)
-* Voeg eventueel extra scenario's toe tot een maximum van vijf. Hiervoor dienen twee zaken doorgevoerd te worden:
-Pas het woord NaamExtraScenario1 aan naar de naam van het daadwerkelijke gebruikte scenario en verwijder het woord "REM" (tweede bovenste rode blok). Dit kan eventueel ook worden gedaan voor NaamExtraScenario1 en NaamExtraScenario2.
-Daarnaast dient het woord "REM" verwijdert te worden in het rood aangegeven onderste blok in de onderstaande screendump.  
-REM staat voor overigens voor "Remark" (commentaar/opmerking), het zorgt ervoor dat de code niet daadwerkelijk uitgevoerd wordt.
+**1.** Klik met de rechtermuisknop op het bestand 'merge_all.bat' en selecteer dan 'Edit'.
+**2.** Pas eventueel de reeds bestaande actieve scenarionamen aan.
+**3.** Voeg eventueel extra scenario's toe tot een maximum van vijf. Hiervoor dienen twee zaken doorgevoerd te worden:
+Roep ten eerste de extra scenario aan zoals bijvoorbeeld run 1 op regel 13 en 14. Voor run 3 betekent dat de volgende code moet worden toegevoegd (onder regel 18):
+ 
+* set "Run3=_naamrun3"
+* set "Run3_pad=%padtoresults%%Run3%"
+
+Vervolgens moeten de resultaatbestanden van de extra run gedefineerd worden, zoals bijvoorbeeld run 1 op regel 20 t/m 30. Dit kan gemakkelijk gedaan worden door deze code te kopieren en de run te vervangen met de betreffende nummer. Voor run 3 zou betekenen dat de volgende code moet worden toegevoegd (onder regel 43):
 
 De blauwe blokken dienen ongewijzigd te blijven.
 
