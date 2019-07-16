@@ -11,7 +11,7 @@ Doorrekenen kan op twee manieren:
 
 Middels methode 1 kan specifieke data worden opgevraagd en direct worden bekeken, door te navigeren met de GUI naar de [[TussenResultaten | C.6 TussenResultaten]] en [[Resultaten | C.7 Resultaten]] containers. Methode 2 rekent het volledige model door en geeft de modelleur de mogelijkheid om op het gekozen aggregatieniveau de gewenste standaard, of eigen, rapportages weg te schrijven.
 
-Van de bovenaan genoemde 3 bestanden wordt de Runfile hieronder kort beschreven. De basisinstellingen en toekomstige keuzen worden aangeroepen met deze Runfile. Een beschrijven over hoe de basisinstellingen en toekomstige keuzen werken verwijzen we u naar onderdeel [[C.4.4 DefaultInstellingen]].
+Van de bovenaan genoemde 3 bestanden wordt de Runfile hieronder kort beschreven. De basisinstellingen en toekomstige keuzen worden aangeroepen met deze Runfile. Een beschrijven over hoe de basisinstellingen en toekomstige keuzen werken verwijzen we u naar onderdeel [[C.4.4 DefaultInstellingen]]. Deze instellingen kunnen gewijzigd worden om verschillende scenario's te genereren.
 
 # Runfile
 
