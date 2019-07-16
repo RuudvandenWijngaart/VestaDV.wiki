@@ -9,9 +9,9 @@ Doorrekenen kan op twee manieren:
 1. Door data direct op te vragen vanuit de **Graphical User Interface (GUI)** van het model, zie hiervoor de [[volgende pagina | C.0.3 Vesta configuratiestructuur en de GUI]] voor meer informatie; of,
 2. Door een batch-run uit te voeren, zie hiervoor [[deze pagina | D.2 Rekenen met de batch procedure]] voor meer informatie.
 
-Middels methode 1 kan specifieke data worden opgevraagd en direct worden bekeken. Methode 2 rekent het volledige model door en geeft de modelleur de mogelijkheid om op het gekozen aggregatieniveau de gewenste standaard, of eigen, rapportages weg te schrijven.
+Middels methode 1 kan specifieke data worden opgevraagd en direct worden bekeken, door te navigeren met de GUI naar de [[TussenResultaten | C.6 TussenResultaten]] en [[Resultaten | C.7 Resultaten]] containers. Methode 2 rekent het volledige model door en geeft de modelleur de mogelijkheid om op het gekozen aggregatieniveau de gewenste standaard, of eigen, rapportages weg te schrijven.
 
-Van de bovenaan genoemde 3 bestanden wordt de Runfile hieronder kort beschreven. Voor de basisinstellingen en toekomstige keuzen verwijzen we u naar onderdeel [[C.4.4 DefaultInstellingen]].
+Van de bovenaan genoemde 3 bestanden wordt de Runfile hieronder kort beschreven. De basisinstellingen en toekomstige keuzen worden aangeroepen met deze Runfile. Een beschrijven over hoe de basisinstellingen en toekomstige keuzen werken verwijzen we u naar onderdeel [[C.4.4 DefaultInstellingen]].
 
 # Runfile
 
