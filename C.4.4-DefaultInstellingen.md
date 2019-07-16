@@ -1,4 +1,4 @@
-* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van uw modelrun instellingen. In het onderdeel [[D.1 Doorrekening van een toekomstscenario]] wordt nader context gegeven bij het concept van een modelrun. In dit onderdeel worden de **Basis** en **Toekomst** instellingen van het Vesta model nader toegelicht. instellingen 
+* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van uw modelrun instellingen. In het onderdeel [[D.1 Doorrekening van een toekomstscenario]] wordt nader context gegeven bij het concept van een modelrun. In dit onderdeel worden de **Basis** en **Toekomst** instellingen van het Vesta model nader toegelicht.
 
 * **Locatie:** `/Invoer/DefaultInstellingen`
 
@@ -14,7 +14,7 @@ Pad op uw computer: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\Basis.dms`
 
 ***Beschrijving van de instellingen***
 
-Er is een grote diversiteit aan instellingen mogelijk binnen dit bestand, welke variëren van subsidies tot de mee te nemen gebiedsopties binnen het scenario. Hieronder wordt om u op weg te helpen van een selectie van de mogelijke instellingen nader toegelicht wat het precies is en wat u er mee kan.
+Er is een grote diversiteit aan instellingen mogelijk binnen dit bestand, welke variëren van subsidies tot de mee te nemen gebiedsopties binnen het scenario. Hieronder wordt om u op weg te helpen van een selectie van de mogelijke instellingen nader toegelicht wat het precies is en wat u er mee kan. Deze instellingen zijn aan te passen met de Crimson Editor om bijvoorbeeld scenario's te genereren.
 
 **Parameter PlanRegioNaam (Niveau van doorrekenen gebiedsopties) - regel 16**
 
