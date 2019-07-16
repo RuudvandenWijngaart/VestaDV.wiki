@@ -2,9 +2,7 @@
 
 * **Locatie:** `/TussenResultaten/`
 
-* **Hoe werkt het?:**
-
-Per zichtjaar worden hier de resultaten van alle tussenberekeningen weergegeven. Alle TussenResultaten zijn opvraagbaar om weer te geven in de GUI, of weg te schrijven in een door u gewenst format. Voor het exporteren van data klikt u met de rechtermuisknop op het gewenst item en beweegt u richting Export Primary Data om vervolgens een bestandsformaat te kiezen. Hieronder volgt een opsomming van enkele relevante TussenResultaten, inclusief GeoDMS paden, om u op weg te helpen in het wegwijs worden binnen de TussenResultaten.
+* **Hoe werkt het?:** Per zichtjaar worden hier de resultaten van alle tussenberekeningen weergegeven. Alle TussenResultaten zijn opvraagbaar om weer te geven in de GUI, of weg te schrijven in een door u gewenst format. Voor het exporteren van data klikt u met de rechtermuisknop op het gewenst item en beweegt u richting Export Primary Data om vervolgens een bestandsformaat te kiezen. Hieronder volgt een opsomming van enkele relevante TussenResultaten, inclusief GeoDMS paden, om u op weg te helpen in het wegwijs worden binnen de TussenResultaten.
 
 ## Relevante TussenResultaten
 
