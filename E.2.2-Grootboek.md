@@ -3,10 +3,10 @@ Waar de [[Flowtabel|E.2.1 Flowtabel]] een overzicht geeft van de kosten stromen 
 Net als voor de Flowtabel is er een sjabloon beschikbaar voor het ‘Grootboek’. Deze Grootboek-sjabloon is te vinden binnen de map `%ProjDataDir%\doc\Eerdere bestanden mergePY`. Voor de verdere verwerking is het ook mogelijk deze ergens anders op de computer op te slaan.
 
 ## ReadMe
-Deze heeft dezelfde opzet als het Readme tabblad van de [[Flowtabel|E.2.1 Flowtabel]]. Een verschil is wel dat er andere grafieken worden gemaakt met andere namen. Vandaar dat de namen in de kolommen L en K afwijken van de Flowtabel.
+Deze heeft dezelfde opzet als het Readme tabblad van de [[Flowtabel|E.2.1 Flowtabel]]. Een verschil met de Flowtabel is  dat er andere grafieken worden gemaakt met andere namen.
 
 ## Modeloutput
-Hier wordt de ruwe data ingeplakt welke wordt gegenereerd binnen de merge files. Het gaat hier om 2 bestanden, namelijk 'mut_allflow.csv' en 'mut_bebouwing_allflow.csv'. Deze worden afzonderlijk weggeschreven binnen de originele Vesta output en de merge files zetten dit daarom ook weer om in 2 aparte csv-files. Om deze reden wordt de data ook apart ingeplakt in het 'Grootboek'. De gegevens voor de gebouwde omgeving worden ingeplakt in kolom D, de overige gegevens worden ingeplakt in kolom A.
+Hier wordt de ruwe data ingeplakt welke wordt gegenereerd binnen de merge files. Het gaat hier om 2 bestanden, namelijk 'mut_allflow.csv' en 'mut_bebouwing_allflow.csv'. Deze worden afzonderlijk weggeschreven binnen de originele Vesta output. De merge files zetten dit weer om in 2 aparte csv-files. Om deze reden wordt de data ook apart ingeplakt in het 'Grootboek'. De gegevens voor de gebouwde omgeving worden ingeplakt in kolom D, de overige gegevens worden ingeplakt in kolom A.
 De instructies voor het inplakken van de data staan ook beschreven in het 'Readme' tabblad.
 
 ## Run sheets
