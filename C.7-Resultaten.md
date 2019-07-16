@@ -2,9 +2,7 @@
 
 * **Locatie:** `/Resultaten`
 
-* **Hoe werkt het?**
-
-Genoemde resultaten kunnen in [[rapportage vorm|E) Presentatie van resultaten]] worden verkregen door middel van het uitvoeren van een [[batch-run|D.2 Rekenen met de batch procedure]]. Ook kan de data handmatig worden weggeschreven vanuit de GUI door middel van de exportfunctie, zie [[TussenResultaten|C.6 TussenResultaten]].
+* **Hoe werkt het?:** Genoemde resultaten kunnen in [[rapportage vorm|E) Presentatie van resultaten]] worden verkregen door middel van het uitvoeren van een [[batch-run|D.2 Rekenen met de batch procedure]]. Ook kan de data handmatig worden weggeschreven vanuit de GUI door middel van de exportfunctie, zie [[TussenResultaten|C.6 TussenResultaten]].
 
 ## Relevante Resultaten
 
