@@ -16,3 +16,5 @@ Totale Metervraag:
 Toegekende gebiedsoptie per buurt: `/TussenResultaten/J2020/StateNaAllocatie/GebiedsOptie`
 
 Toegekende gebiedsoptie per object (BAG): `/TussenResultaten/J2020/Allocatie/BestaandeWoning/PlanRegioWarmteAllocatie`
+
+Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te intrepeteren waar een afkoring voor staat. Het wordt aangeraden om zo'n variabele op te zoeken in de code. Dit kan door  de resultaten in de GUI te selecteren en Ctrl+E te klikken om de Crimson Editor te openen. De code wordt geopend op de plaats waar de variabele wordt berekend. Aan de hand van de berekening is af te leiden wat de afgekorte variabele betekent en in welke eenheid het wordt gepresenteerd.
