@@ -20,7 +20,7 @@ Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 ov
 
 Meerdere variabelen kunnen in een table overview gesleept worden wanneer zij eenzelfde Domain Unit hebben. Of variabelen eenzelfde Domain Unit hebben kan controleert worden door in de GUI aan de rechterkant op ‘properties’ te klikken wanneer een variabele geselecteerd is.
 
-## Exporteren resultaten met GUI
+## Zelf samengestelde resultaten exporteren met GUI
 
 Resultaten uit de table-overview van de GUI kunnen geëxporteerd worden naar een csv. format. Dit format kan later geopend worden met Excel voor verdere verwerking. Om de resultaten te exporteren moeten de volgende stappen doorlopen worden:
 
