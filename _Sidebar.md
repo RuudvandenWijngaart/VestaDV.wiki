@@ -11,10 +11,7 @@
 * [[B.1 Installeren van Vesta]]
 * [[B.2 Instellingen Vesta en controle na installatie]]
 * [[B.3 Problemen]]
-* [[B.4 Issue pagina]]
-* [[B.5 Mantis]]
-* [[B.6 Advanced]]
-* [[B.7 Tips voor de gebruiker]]
+* [[B.4 Tips voor de gebruiker]]
 
 [[C) Technische Beschrijving]]
 * [[C.0 Vesta structuren]]
