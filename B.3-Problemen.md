@@ -38,5 +38,8 @@ Naast de bekende issues is het natuurlijk mogelijk dat een gebruiker problemen t
 
 Het idee van deze issue-pagina is om gebruikers de mogelijkheid te geven om vragen te stellen over verschillende problemen die kunnen spelen bij het rekenen met Vesta. Een PBL-medewerker en/of ander gebruikers uit de Vesta-community zal dan reageren op dit probleem, waarbij zijn/haar antwoord ook op de issue-pagina komt te staan. Op deze manier kan een volgende gebruiker met hetzelfde probleem de oplossing gelijk vinden en hoeft deze geen antwoord van het PBL of de Vesta-community af te wachten. Op deze manier kan de issue-pagina als een soort Frequently Asked Questions (FAQ) pagina fungeren. Echter, voordat je een vraag steld, controleer of de vraag niet al eerder is gesteld door een andere gebruiker. Een overzicht van alle forumregels is te vinden op de _issuepagina_.
 
+Om op de hoogte te blijven van de laaste ontwikkelingen met betrekking tot bug-fixes en model-updates kan de gebruiker Mantis gebruiken. Mantis is een bug tracker programma. Om gebruik te maken van Mantis is authorisatie noodzakelijk.
+Voor geautoriseerde gebruikers, navigeer naar: [[http://www.mantis.objectvision.nl/roadmap_page.php]]
 
+![roadmap](images/RoadMap.jpg)
  
