@@ -1,6 +1,6 @@
-Na installatie van Vesta dienen de juiste instellingen gekozen te worden. Uiteraard moet ook gecheckt worden of Vesta daadwerkelijk gebruikt kan worden na de installatie. Open hiervoor de shortcut GeoDms Gui 7182 x64 onder het startmenu (of onder de groep GeoDMS) of browse naar het bestand "GeoDmsGui.exe" (in sommige browsers: GeoDmsGui.Application) onder de map waar de geodms-sofware is geïnstalleerd (Bij default gekozen bestandslocatie installatie `../Program Files/ObjectVision/GeoDms7182`).
+Na installatie van Vesta dienen de juiste instellingen gekozen te worden. Uiteraard moet ook gecheckt worden of Vesta daadwerkelijk gebruikt kan worden na de installatie. Open hiervoor de shortcut GeoDms Gui 7182 x64 onder het startmenu (of onder de groep GeoDMS) of browse naar het bestand "GeoDmsGui.exe" (in sommige browsers: GeoDmsGui.Application) onder de map waar de geodms-sofware is geïnstalleerd (Bij default gekozen bestandslocatie installatie `C:/Program Files/ObjectVision/GeoDms7182`).
 
-# Instellingen aanpassen
+## Instellingen aanpassen
 * De onderstaande screendumps laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand "GeoDmsGui.exe" verschijnt de volgende vrijwel lege GUI-interface van Vesta met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder). Voor verdere uitleg zie [[C.0.3 Vesta configuratiestructuur en de GUI]].
 
 [[images/startscherm_na_installatie_vesta_stap1.jpg]]  
@@ -39,10 +39,10 @@ Check in het oppopmenu onder het tabblad "General Settings" dat de volgende pade
 
 [[images/mapsstructuur_vesta.jpg]]
 
-# Testen of alles werkt
+## Testen of alles werkt
 * Browse in de containterstructuur naar (bijvoorbeeld): `VestaRun/Vesta/BronData/WarmteBronnen/RestWarmte/bron/P` (dubbelklik of CTRL+M).
 
-Als het goed is verschijnt de kaart zoals in de onderstaande screendump. Indien dit niet het geval is, het betreffende containeritem is dan rood, is dat een teken dat er iets niet goed is gegaan. Een veel voorkomend probleem is bijvoorbeeld dat het pad naar de SourceData niet goed staat. Er verschijnen dan meldingen bij het openen van containteritems zoals "Error reading geographic reference info from" of "Cannot read data from .... because DBF Error: Cannot open .... for read (2: No such file or directory)". Voor andere issues zie [[B.3 Bekende issues]].
+Als het goed is verschijnt de kaart zoals in de onderstaande screendump. Indien dit niet het geval is, het betreffende containeritem is dan rood, is dat een teken dat er iets niet goed is gegaan. Een veel voorkomend probleem is bijvoorbeeld dat het pad naar de SourceData niet goed staat. Er verschijnen dan meldingen bij het openen van containteritems zoals "Error reading geographic reference info from" of "Cannot read data from .... because DBF Error: Cannot open .... for read (2: No such file or directory)". Voor andere issues zie [[B.3 Problemen]].
   
 [[images/startscherm_na_installatie_vesta_stap8.jpg]]    
 
