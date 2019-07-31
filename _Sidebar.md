@@ -10,7 +10,7 @@
 [[B) Installatie instructies]]
 * [[B.1 Installeren van Vesta]]
 * [[B.2 Instellingen Vesta en controle na installatie]]
-* [[B.3 Bekende issues]]
+* [[B.3 Issues]]
 * [[B.4 Issue pagina]]
 * [[B.5 Mantis]]
 * [[B.6 Advanced]]
