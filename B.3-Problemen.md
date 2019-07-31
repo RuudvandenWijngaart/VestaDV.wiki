@@ -1,5 +1,8 @@
-In dit onderdeel worden de handelingen uitgelgd wanneer een gebruiker problemen ondervind met het Vesta model. De gebruiker dient eerst te kijken of het probleem wordt omschreven onder het kopje _bekende issues_. Hier wordt een groot deel van de problemen die gebruikers ondervinden behandeld. Indien het ondervonden probleem niet overeen komt met het overzicht, dient de gebruiker de handelingen te volgen onder het kopje _overige issues_.
+In dit onderdeel worden de handelingen uitgelgd wanneer een gebruiker problemen ondervind met het Vesta model. De gebruiker dient eerst te kijken of het probleem wordt veroorzaakt door te veel cached data en local data. Indien dit het probleem niet oplost dient de gebruiker te kijken naar de problemen omschreven onder het kopje _bekende issues_. Hier wordt een groot deel van de problemen die gebruikers ondervinden behandeld. Indien het ondervonden probleem niet overeen komt met het overzicht, dient de gebruiker de handelingen te volgen onder het kopje _overige issues_.
 
+## CalcCache en local data legen
+
+Wanneer de gebruiker een foutmelding heeft is altijd een goede eerste optie om eerst te kijken of de Calcache en local data directory (LD) niet vol zit. Wanneer de gebruiker bijvoorbeeld een aanpassing doet in het energieprijzenbestand dan moet de CalCache eerst verwijderd worden voor opnieuw gerekend kan worden met Vesta. Ook voor andere aanpassingen is het handig om de CalCach en local data directory even leeg te gooien (locatie: `C:/Vesta/LD/`)
 
 ## Bekende issues
 
