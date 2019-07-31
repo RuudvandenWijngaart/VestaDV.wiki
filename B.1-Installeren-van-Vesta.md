@@ -1,4 +1,4 @@
-# Vraag vanuit het Vesta team
+## Vraag vanuit het Vesta team
 Voordat u aan de slag gaat met Vesta, willen we u vragen om wat eenvoudige gegevens ter informatie te versturen naar het Vesta team. De reden dat we dit vragen is dat we vanuit GitHub geen informatie krijgen wie het model allemaal downloaden. Om toch een idee te krijgen wat betreft de toepassing van Vesta vragen we u daarom de volgende gegevens door te sturen naar Info-Vesta@pbl.nl:
 -	Naam
 -	Emailadres
@@ -9,7 +9,7 @@ Voordat u aan de slag gaat met Vesta, willen we u vragen om wat eenvoudige gegev
 Dit is geheel vrijblijvend, maar u zou ons er wel mee helpen. 
 Dan volgen nu de stappen om het Vesta model te installeren.
 
-# Technische vereisten
+## Technische vereisten
 
 Ten behoeve van de installatie is het noodzakelijk om over de volledige admin-rechten op de laptop te beschikken.
 De hardware-vereisten voor het installeren en runnen van Vesta zijn:  
@@ -23,7 +23,7 @@ De software-vereisten voor het installeren en runnen van Vesta zijn:
 a.       Operating system: 64 bits versie van Windows x64  
 b.       Windows versie: Vista, 7, 8, of 10  
   
-# Installatie Vesta
+## Installatie Vesta
 Alvorens met Vesta te kunnen werken dienen de volgende drie stappen doorlopen te worden:
 
 **1. Aanmaken folderstructuur:**
@@ -35,19 +35,21 @@ Ga naar https://github.com/RuudvandenWijngaart/VestaDV en klik op de groene knop
 **3. Installatie Vesta SourceData:**
 Laadt de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V34/]] en pak deze uit in de Vesta-folder. De zip-file is password-protected en kan worden opgevraagd bij het Vesta-team van PBL. 
 Na deze installatiestappen dient de gehele folderstructuur er als volgt uit te zien in de Windows Verkenner:  
+
 [[images/mapsstructuur_vesta.jpg]]
 
-# Installatie GeoDMS software:  
+## Installatie GeoDMS software:  
 * Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups en kies GeoDms Version 7.182 for x64. 
 * Klik vervolgens in het volgende scherm op _x64_ om GeoDms te downloaden. 
 * Kies tijdens de installatie van GeoDms voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
 [[images/installatieschermen_setup_geodms7182.jpg]]
+
 [[images/installatieschermen_setup_geodms7182_2.jpg]]  
 
 Voorbeeld van installatiescherm voor versie 7.182
 
-# Installatie overige software
+## Installatie overige software
 Twee aditionele software programma's zijn nodig om het Vesta model volledig te kunnen besturen:
 
 **1. Installatie Crimson editor:**  
@@ -55,26 +57,22 @@ Twee aditionele software programma's zijn nodig om het Vesta model volledig te k
 * Klik linksboven op het kopje download  
 * Klik op: _Crimson Editor 3.70 Release (Sep. 22, 2004, 1224KB) - from this site_  
 * Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
+
 [[images/crimson_editor_setup_370.jpg]]  
 
-**2. Installatie Python: ** 
+**2. Installatie Python:** 
 * Ten behoeve van verdere verwerking van de Vesta-reken-resultaten dient nog als laatste Python geïnstalleerd te worden, ga naar: https://www.python.org/download/releases/2.7
 * Browse een stukje naar beneden en kies: _Windows X86-64 MSI Installer (2.7.0) 1 (sig)_
-* Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.  
+* Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
+  
 [[images/installatieschermen_setup_python27.jpg]] 
 
-# Overige opmerkingen
-Het is mogelijk dat na gehele installatie van Vesta er zich problemen voordoen bij het lezen van aangemaakte bestanden in de LD-folder. Dit kan te maken hebben met de aanwezigheid van een Virusscanner op uw systeem. Het beste is om dan contact op te nemen met uw ICT helpdesk.
-
-Naast Python wordt bij de verwerking van de resultaten ook gebruik gemaakt van Microsoft Excel (Versie 2010 of hoger).
-Dit is het programma dat default gebruikt wordt. Het is ook mogelijk om de resultaten met andere spreadsheet-software te verwerken.
-
-# Updaten van Geodms
+## Updaten van Geodms
 
 Bij de instalatie van een nieuwe Geodms-versie is het niet noodzakelijk om de oude Geodms-versie te verwijderen. Verwijderen dient bij voorkeur niet te worden gedaan indien men oude modelresultaten opnieuw zou willen berekenen. Een nieuwe versie van de Geodms wordt op het systeem gezet naast de oude versie (een aparte folder).
 
 
-# Updaten van Vesta
+## Updaten van Vesta
 
 Bij de instalatie van een Vesta-versie dient de folder Vesta geheel te worden verwijderd indien men niet over de oude versie inclusief eventuele resultaten wil blijven beschikken. Vervolgens kunnen de stappen onder de paragraaf "Instructie Vesta" opnieuw worden doorlopen.
 
