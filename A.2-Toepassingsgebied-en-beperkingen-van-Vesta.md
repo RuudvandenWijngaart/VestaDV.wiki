@@ -16,7 +16,6 @@ Net als elk ander model kent Vesta beperkingen. Bij de toepassing van Vesta is h
 Daarnaast zijn er nog enkele algemene aannames die een rol kunnen spelen bij de toepassing van Vesta:
 * Het model beschouwt het jaargemiddelde energiegebruik en modelleert geen korter durende tijdspatronen. Energie-opslag zoals WKO kan echter wel worden gemodelleerd en is gebaseerd op relevante jaarlijkse grootheden.
 * De CO2-emissie van elektriciteit is gebaseerd op het gemiddelde van het productiepark van Nederland. Luchtemissies zoals NOx, SO2, fijn stof en VOS zijn toegevoegd als outputs van Vesta met de publicatie van Vesta 3.2. Hierbij is het wel belangrijk om te vermelden dat de luchtemissies gerelateerd aan hout- en pelletkachels niet in Vesta zitten, dit moet buiten het model om worden ingeschat.
-* Groen gas kan worden opgegeven als aandeel van het aardgasgebruik. Er worden geen kosten van groen gas berekend, dit aandeel heeft dus voornamelijk effect op de CO2-uitstoot van het gasverbruik.  Deze kunnen buiten het model door de gebruiker worden toegevoegd.
 
 Naast deze algemene beperking gaan we dieper in op vier specifieke beperkingen die de modelleur tegen gaat komen bij het gebruik van het model.
 
