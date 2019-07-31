@@ -12,6 +12,34 @@ Het is mogelijk om binnen [[Crimson Editor| B.1-Installeren-van-Vesta#installati
 -	Wanneer de gebruiker nu op een term zoekt dan wordt alleen gekeken binnen de huidige dms-file waar deze term terugkomt
 -	Wanneer de gebruiker in alle dms-files wil zoeken dan moet het vakje ‘Look in subfolders’ aangevinkt worden
 
+## Meedere resultaten weergeven met GUI
+
+Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 overzicht via de table view. In het figuur hieronder hebben we de resultaten weergegeven m.b.t. de vraag naar warmte voor de woningen in 2020 (`/Resultaten/R1_2020/PlanRegioResults/Hoofdindicatoren/H1_vraag_warmtetotaal/`). Na het openen van deze resultaten met de table view zien we alleen de warmtevraag variabele met een ID variabele (die de woningen representeren). Indien we willen weten waar deze woningen staan kunnen we andere variabelen slepen in de table view. In het figuur hieronder hebben we vervolgens de variabele ‘I04_Wijknaam’ en ‘I06_Gemeentenaam’ in het overzicht gesleept (`/Resultaten/R1_2020/PlanRegioResults/Statistisch/%Variabele%/`. Nu zien we in welke wijk en gemeente deze woningen staan met de respectievelijke warmtevraag.
+
+[[images/dataslepengui.jpg]]
+
+Meerdere variabelen kunnen in een table overview gesleept worden wanneer zij eenzelfde Domain Unit hebben. Of variabelen eenzelfde Domain Unit hebben kan controleert worden door in de GUI aan de rechterkant op ‘properties’ te klikken wanneer een variabele geselecteerd is.
+
+## Exporteren resultaten met GUI
+
+Resultaten uit de table-overview van de GUI kunnen geëxporteerd worden naar een csv. format. Dit format kan later geopend worden met Excel voor verdere verwerking. Om de resultaten te exporteren moeten de volgende stappen doorlopen worden:
+
+* Selecteer een willekeurige datapunt in het overzicht (belangrijk: selecteer niet een gehele kolom door op de variabele naam te klikken). 
+* Vervolgens druk je linksbovenin op het ‘Select all objects in the active layer’ knop om alle data te selecteren (zie figuur). 
+
+[[images/exportknoppen.jpg]]
+
+* Alle geselecteerde data wordt nu bauw gearceerde (zie figuur hieronder). 
+
+[[images/juistexport.jpg]]
+
+* Klik linkbovenin op de ‘Save to file as semicolon delimited tekst’ om de resultaten op te slaan. De resultaten worden nu weggeschreven in ‘C:Vesta/LD/%ProjDataDir%/results/result.csv`.
+
+Indien de geselecteerde datapunten deels oranje zijn gearceerd, worden de oranje gearceerde datapunten niet geëxporteerd (zie figuur hieronder). Dit gebeurt wanneer bij het selecteren een kolom met variabele naam wordt geselecteerd in plaats van een willekeurige datapunt. Zorg ervoor dat een datapunt wordt geselecteerd en alle datapunten blauw worden gearceerd.
+
+[[images/onjuistexport.jpg]]
+
+
 ## Gebruik van GIT
 
 Ten behoeve van eventuele verdere (eigen) ontwikkeling van het Vesta-model kan het nuttig zijn GIT en Github te installeren. Hiermee kan een clone van het project als lokale repository gemaakt worden. Zo behoud je een orginele (zonder zelf gemaakte aanpassingen) versie van het Vesta model op je pc.
@@ -20,14 +48,10 @@ Zie:
 * https://git-scm.com/
 * https://tortoisegit.org/download/
 
-## Scherpe achtergrondlaag
+## Scherpe achtergrondlaag GUI
 
-Met de nieuwe achtergrondkaart binnen Vesta 3.2 is het detailniveau van de achtergrondkaart binnen de GeoDMS GUI hoger geworden. Deze achtergrondkaart kan nog scherper worden wanneer de gebruiker binnen de GUI een laag opent die ruimtelijk getoond kan worden. Wanneer de kaart geladen is kan met de rechtermuisknop op de kaart geklikt worden en vervolgens worden gekozen voor de optie 1:1. Wanneer hiervoor gekozen wordt, zal de kaart nog gedetailleerder worden dan hiervoor. 
+Met de nieuwe achtergrondkaart binnen Vesta (sinds versie 3.2) is het detailniveau van de achtergrondkaart binnen de GeoDMS GUI hoger geworden. Deze achtergrondkaart kan nog scherper worden wanneer de gebruiker binnen de GUI een laag opent die ruimtelijk getoond kan worden. Wanneer de kaart geladen is kan met de rechtermuisknop op de kaart geklikt worden en vervolgens worden gekozen voor de optie 1:1. Wanneer hiervoor gekozen wordt, zal de kaart nog gedetailleerder worden dan hiervoor. 
 
 ## CalcCache legen
 
 Wanneer de gebruiker een foutmelding heeft is altijd een goede eerste optie om eerst te kijken of de Calcache niet vol zit. Wanneer de gebruiker bijvoorbeeld een aanpassing doet in het energieprijzenbestand dan moet de CalCache eerst verwijderd worden voor opnieuw gerekend kan worden met Vesta. Ook voor andere aanpassingen is het handig om de CalCache even leeg te gooien.
-
-## Reken met een grid
-
-Wanneer je met een grid rekent werkt dat alleen met een lege startstate voor restwarmte en rapportageregio NL.
