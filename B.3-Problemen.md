@@ -32,7 +32,7 @@ Voor info over het decimale scheidingsteken in Windows 2007, zie het volgende mi
 <a href="https://support.office.com/nl-nl/article/Het-scheidingsteken-voor-duizendtallen-of-decimalen-wijzigen-c093b545-71cb-4903-b205-aebb9837bd1e" target="_blank">Het-scheidingsteken-voor-duizendtallen-of-decimalen-wijzigen</a>
 
 
-## Overige isses
+## Overige issues
 
 Naast de bekende issues is het natuurlijk mogelijk dat een gebruiker problemen tegen het lijf loopt die hier niet beschreven staan. Dit kunnen verschillende soorten type problemen zijn. Om te zorgen dat gebruikers niet altijd afhankelijk zijn van het PBL is er binnen GitHub een ‘Issue’ pagina. Deze is te vinden in het tabblad van GitHub naast “Code”. 
 
