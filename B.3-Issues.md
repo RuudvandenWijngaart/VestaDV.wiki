@@ -1,4 +1,9 @@
-Bekende issue bij het installeren van en het werken werken met Vesta en de GeoDMS software:
+In dit onderdeel worden de handelingen uitgelgd wanneer een gebruiker problemen ondervind met het Vesta model. De gebruiker dient eerst te kijken of het probleem wordt omschreven onder het kopje _bekende issues_. Hier wordt een groot deel van de problemen die gebruikers ondervinden behandeld. Indien het ondervonden probleem niet overeen komt met het overzicht, dient de gebruiker de handelingen te volgen onder het kopje _overige issues_.
+
+
+## Bekende issues
+
+Hierbij volgt een overzicht van de bekende issues bij het installeren van en het werken werken met Vesta en de GeoDMS software:
 
 * Foutmelding bij eerste keer starten van de GeoDmsGui.exe (na installatie):
 _The program can't start because api-ms-win-crt-runtime-l1-1-0.dll is missing from your computer_. Zie: http://www.objectvision.nl/geodms/known-issues/installation-error 
@@ -26,6 +31,12 @@ Het decimale scheidingsteken in de csv bestanden is altijd een punt. Dit geeft p
 Voor info over het decimale scheidingsteken in Windows 2007, zie het volgende microsoft office issue: 
 <a href="https://support.office.com/nl-nl/article/Het-scheidingsteken-voor-duizendtallen-of-decimalen-wijzigen-c093b545-71cb-4903-b205-aebb9837bd1e" target="_blank">Het-scheidingsteken-voor-duizendtallen-of-decimalen-wijzigen</a>
 
+
+## Overige isses
+
+Naast de bekende issues is het natuurlijk mogelijk dat een gebruiker problemen tegen het lijf loopt die hier niet beschreven staan. Dit kunnen verschillende soorten type problemen zijn. Om te zorgen dat gebruikers niet altijd afhankelijk zijn van het PBL is er binnen GitHub een ‘Issue’ pagina. Deze is te vinden in het tabblad van GitHub naast “Code”. 
+
+Het idee van deze issue-pagina is om gebruikers de mogelijkheid te geven om vragen te stellen over verschillende problemen die kunnen spelen bij het rekenen met Vesta. Een PBL-medewerker en/of ander gebruikers uit de Vesta-community zal dan reageren op dit probleem, waarbij zijn/haar antwoord ook op de issue-pagina komt te staan. Op deze manier kan een volgende gebruiker met hetzelfde probleem de oplossing gelijk vinden en hoeft deze geen antwoord van het PBL of de Vesta-community af te wachten. Op deze manier kan de issue-pagina als een soort Frequently Asked Questions (FAQ) pagina fungeren. Echter, voordat je een vraag steld, controleer of de vraag niet al eerder is gesteld door een andere gebruiker. Een overzicht van alle forumregels is te vinden op de _issuepagina_.
 
 
  
