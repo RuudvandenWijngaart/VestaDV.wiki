@@ -1,6 +1,6 @@
 Onderdeel C beslaat de Technische Beschrijving van het Vesta model, of in andere woorden, de modeltechnische handleiding voor modelleurs. 
 
-**Onderdeel C is verder onderverdeeld in tien hoofdstukken:**
+**Onderdeel C onderverdeeld als volgt:**
 
 * In het onderdeel [[C.0 Vesta structuren]] wordt allereerst uitgelegd middels welke 'structuren' het Vesta model is ingedeeld.
 * Vervolgens worden in de onderdelen C.1 t/m C.10 aan de hand van de [[container configuratie | C.0.3 Vesta configuratiestructuur en de GUI]] van het Vesta model de modelstructuur besproken:
