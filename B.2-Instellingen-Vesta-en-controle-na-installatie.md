@@ -9,7 +9,7 @@ Na installatie van Vesta dienen de juiste instellingen gekozen te worden. Uitera
     
 [[images/startscherm_na_installatie_vesta_stap2.jpg]]    
 
-* Browse in het opgepopte window naar het bestand "Referentie.dms", dit is te vinden onder C:\Vesta\PD\VestaDV-master\Runs (indien gekozen is voor de geadviseerde padnamen bij installatie). Door deze file te selecteren open we het model met "refentiewaarden".
+* Browse in het opgepopte window naar het bestand "Referentie.dms", dit is te vinden onder `C:\Vesta\PD\VestaDV-master\Runs` (indien gekozen is voor de geadviseerde padnamen bij installatie). Door deze file te selecteren open we het model met "refentiewaarden".
   
 [[images/startscherm_na_installatie_vesta_stap3.jpg]]    
 
