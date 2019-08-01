@@ -1,8 +1,8 @@
-* **Beschrijving:** In de container 'Invoer' worden twee typen informatie ingelezen, Invoerdata en Runinstellingen.
+* **Beschrijving:** De 'Invoer' container omvat de data die als input door het model worden gebruikt om de modelberekeningen te maken.
 
-* **Locatie:** `/Invoer`
+* **Locatie:** De 'Invoer' container is te vinden onder het volgende pad:`/Invoer`
 
-* **Hoe werkt het?**
+* **Hoe werkt het?:** In de container 'Invoer' worden twee typen informatie ingelezen, Invoerdata en Runinstellingen. Invoerdata omvat alle standaard data die in het model ingevoed wordt om de berekeningen te maken. Runinstellingen omdat de door de gebruiker gedefineerde parameters die het model aansturen.
 
 ## Invoerdata
 Vesta maakt gebruik van verschillende invoerdata, waarbij het gaat om zowel [[ruimtelijke data|C.4.1 RuimtelijkeData]], zoals bijvoorbeeld de [[BAG|C.4.1 RuimtelijkeData##BAG]] en de ruimtelijke ontwikkeling van de gebouwde omgeving, als niet-ruimtelijke data, zoals [[(energie) kengetallen|C.4.2 Kengetallen]] en [[energieprijzen|C.4.3 Energieprijzen]]. 
