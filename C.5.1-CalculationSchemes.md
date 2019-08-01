@@ -1,8 +1,8 @@
-* **Beschrijving:** In deze containers zijn het gros van de rekenregels van het model verzameld. Ter illustratie wordt hieronder het 'KostenBatenSchema' nader toegelicht. Dit onderdeel is in ontwikkeling en in de toekomst volgen hier tevens beschrijvingen van aanvullende rekenonderdelen.
+* **Beschrijving:** In deze containers zijn het gros van de rekenregels van het model verzameld. 
 
 * **Locatie:** `/model/CalculationSchemes`
 
-* **Hoe werkt het?**
+* **Hoe werkt het?:** Ter illustratie wordt hieronder het 'KostenBatenSchema' nader toegelicht. Dit onderdeel is in ontwikkeling en in de toekomst volgen hier tevens beschrijvingen van aanvullende rekenonderdelen.
 
 ## De CalculationSchemes en het KostenBatenSchema
 Een groot deel van de rekenregels binnen het Vesta model zijn opgenomen in CalculationSchemes.dms. Dit bestand is op de volgende directory te vinden: `C:\Vesta\PD\VestaDV-master\model\stam`. Binnen dit dms-bestand worden weer andere dms-bestanden aangeroepen, daarom is er binnen de modelstructuur ook een map ‘CalculationSchemes’. Deze is te vinden op de volgende directory: `C:\Vesta\PD\VestaDV-master\model\stam\CalculationSchemes`. In deze map zijn verschillende dms-bestanden te vinden, KostenBatenSchema.dms is één van deze bestanden.
