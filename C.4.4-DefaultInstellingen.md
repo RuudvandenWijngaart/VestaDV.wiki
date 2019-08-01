@@ -1,8 +1,8 @@
-* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van uw modelrun instellingen. In het onderdeel [[D.1 Doorrekening van een toekomstscenario]] wordt nader context gegeven bij het concept van een modelrun. In dit onderdeel worden de **Basis** en **Toekomst** instellingen van het Vesta model nader toegelicht.
+* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van uw modelrun instellingen. In het onderdeel [[D.1 Doorrekening van een toekomstscenario]] wordt nader context gegeven bij het concept van een modelrun.
 
 * **Locatie:** `/Invoer/DefaultInstellingen`
 
-* **Hoe werkt het?**
+* **Hoe werkt het?**  De Defaultinstellingen kunnen onderverdeeld worden in **Basis** en **Toekomst** instellingen. Deze instellingen bepalen hoe de modelparameters er in het startjaar uitziet en hoe zij zich ontwikkellen in de toekomst.
 
 ## De basisinstellingen
 
@@ -12,7 +12,7 @@ Pad in de GUI: `/Invoer/DefaultInstellingen/Basis`
 
 Pad op uw computer: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\Basis.dms`
 
-***Beschrijving van de instellingen***
+### Beschrijving van de instellingen
 
 Er is een grote diversiteit aan instellingen mogelijk binnen dit bestand, welke variëren van subsidies tot de mee te nemen gebiedsopties binnen het scenario. Hieronder wordt om u op weg te helpen van een selectie van de mogelijke instellingen nader toegelicht wat het precies is en wat u er mee kan. Deze instellingen zijn aan te passen met de Crimson Editor om bijvoorbeeld scenario's te genereren.
 
@@ -25,7 +25,7 @@ Het is mogelijk om de rentabiliteit van gebiedsopties op verschillende ruimtelij
 * blok2km
 Het gekozen ruimtelijk niveau wordt binnen Vesta aangeduid met PlanRegio. Hierbij is de Planregio buurt gebaseerd op het CBS-buurten bestand, waarbij Nederland wordt ingedeeld in ongeveer 13.000 buurten. Daarnaast is het mogelijk om Nederland op te delen in gridcellen, dus vierkanten met een bepaalde grootte.  Binnen Vesta is het mogelijk om te kijken voor gridcellen met een grootte van 500 meter, 1 kilometer of 2 kilometer. 
 
-**container Rapportage - regel 26**
+**Container Rapportage - regel 26**
 
 Dit geeft de mogelijkheden voor rapportage weer. Het is mogelijk om de resultaten te laten zien voor verschillende institutionele niveaus in Nederland, dus gemeentes, provincies of Nederland als geheel. In het geval gekozen wordt voor ‘Provincie’, dan worden de resultaten weergegeven voor alle provincies van Nederland. 
 Daarnaast is het mogelijk om een additionele onderverdeling te kiezen, onderscheid makend naar bijvoorbeeld woningtype of bouwjaarklasse. Deze onderverdelingen kunnen worden gekozen door een cijfer te kiezen bij de parameter ‘WoningBestaandRapGroep’.
@@ -119,7 +119,7 @@ Pad in de GUI: `/Invoer/DefaultInstellingen/Toekomst`
 
 Pad op uw computer: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\Toekomst.dms`
 
-***Beschrijving van de instellingen***
+### Beschrijving van de instellingen
 
 De toekomstige instellingen geven aan waar de modelleur wilt afwijken van de basisinstellingen zoals deze zijn opgesteld voor het startjaar. Hierbij geldt het principe dat wanneer er niks wordt opgegeven in Toekomst.dms er uit wordt gegaan van de instellingen in Basis.dms. In het voorbeeld dat hieronder verder toegelicht wordt zijn er twee aanpassingen ten opzichte van de basis instellingen,  namelijk de instellingen voor energiebesparing en gebiedsopties. Hierbij geldt dat deze instellingen in Toekomst alleen worden beschreven voor 2020, maar in de [[runfile|D.1 Doorrekening van een toekomstscenario#Runfile]] wordt aangegeven dat de instellingen voor 2020 worden overgenomen voor 2030, 2040 en 2050. Het is mogelijk dit aan te passen, maar daarvoor moeten dan wel aanvullende Toekomst files worden aangemaakt.
 
