@@ -38,7 +38,9 @@ Na deze installatiestappen dient de gehele folderstructuur er als volgt uit te z
 
 [[images/mapsstructuur_vesta.jpg]]
 
-## Installatie GeoDMS software:  
+## Installatie GeoDMS software:
+GeoDMS wordt gebruikt als de grafische interface van het model. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
+  
 * Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups en kies GeoDms Version 7.182 for x64. 
 * Klik vervolgens in het volgende scherm op _x64_ om GeoDms te downloaden. 
 * Kies tijdens de installatie van GeoDms voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
