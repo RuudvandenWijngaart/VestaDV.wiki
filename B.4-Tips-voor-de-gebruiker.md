@@ -18,7 +18,7 @@ Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 ov
 
 [[images/dataslepengui.jpg]]
 
-Meerdere variabelen kunnen in een table overview gesleept worden wanneer zij eenzelfde Domain Unit hebben. Of variabelen eenzelfde Domain Unit hebben kan controleert worden door in de GUI aan de rechterkant op ‘properties’ te klikken wanneer een variabele geselecteerd is.
+Meerdere variabelen kunnen in een table overview gesleept worden wanneer zij eenzelfde Domain Unit hebben. Of variabelen eenzelfde Domain Unit hebben kan controleert worden door in de GUI aan de rechterkant naar de 'Detail pages' te gaan en op ‘properties’ te klikken wanneer een variabele geselecteerd is.
 
 ## Zelf samengestelde resultaten exporteren met GUI
 
