@@ -1,8 +1,18 @@
 Vesta is een uitgebreid model en daarom is het handig om soms enkele handigheden toe te passen. Deze handigheden maken het makkelijker om door het model te navigeren, of geven sommige functionaliteiten weer die anders niet bekend waren bij de gebruiker. In dit onderdeel worden deze handigheden kort beschreven.
 
-## Zoeken in Crimson Editor
+## Crimson Editor
 
-Het is mogelijk om binnen [[Crimson Editor| B.1-Installeren-van-Vesta#installatie-overige-software]] te zoeken in alle verschillende dms-files tegelijk. Dit kan makkelijk zijn wanneer een gebruiker wilt weten waar een bepaalde variabele/parameter (nog meer) in de code te vinden is. Om dit te doen moeten de volgende stappen gezet worden:
+### Schakelen van de GUI naar de code
+De GUI is een handige interface om door het model te navigeren. Echter, soms is het noodzakelijk om de achterliggende code te zien om te begrijpen hoe een berekening wordt uitgevoerd. Ook moet de code aangeroepen worden om variabelen te wijzigen in het model. Om de code te lezen en te wijzigen gebruiken we in de deze Wiki de Crimson Editor. Het schakelen tussen de GUI en de Crimson Editor gaat gemakkelijk. De volgende stappen dienen genomen te worden:
+
+- Navigeer in de GUI naar de container waarvan je de code wil zien of wijzigen.
+- Selecteer de container door erop te klikken
+- Druk CTRL + E om de betreffende code te openen in de Crimson Editor.
+
+
+### Zoeken in Crimson Editor
+
+Het is mogelijk om binnen Crimson Editor te zoeken in alle verschillende dms-files tegelijk. Dit kan makkelijk zijn wanneer een gebruiker wilt weten waar een bepaalde variabele/parameter (nog meer) in de code te vinden is. Om dit te doen moeten de volgende stappen gezet worden:
 -	Open Crimson Editor
 -	Open een dms-bestand
 -	Klik op het kopje ‘Search’, er verschijnt dan een drop-down lijst met hierin ‘Find in Files’ waarmee een pop-up browser wordt geopend (Shortcut: CTRL+SHIFT+F)
@@ -12,10 +22,12 @@ Het is mogelijk om binnen [[Crimson Editor| B.1-Installeren-van-Vesta#installati
 -	Wanneer de gebruiker nu op een term zoekt dan wordt alleen gekeken binnen de huidige dms-file waar deze term terugkomt
 -	Wanneer de gebruiker in alle dms-files wil zoeken dan moet het vakje ‘Look in subfolders’ aangevinkt worden
 
-## Achterhalen van betekenis variabelen
+### Achterhalen van betekenis variabelen
 Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te intrepeteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[C.0.4 Vesta glossary]]. Indien de afkorting niet te vinden is wordt aangeraden om de variabele op te zoeken in de code. Dit kan door  de resultaten in de GUI te selecteren en Ctrl+E te klikken om de Crimson Editor te openen. De code wordt geopend op de plaats waar de variabele wordt berekend. Aan de hand van de berekening is af te leiden wat de afgekorte variabele betekent en in welke eenheid het wordt gepresenteerd.
 
-## Meedere resultaten weergeven met GUI
+## GUI
+
+### Meedere resultaten weergeven met GUI
 
 Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 overzicht via de table view. In het figuur hieronder hebben we de resultaten weergegeven m.b.t. de vraag naar warmte voor de woningen in 2020 (`/Resultaten/R1_2020/PlanRegioResults/Hoofdindicatoren/H1_vraag_warmtetotaal/`). Na het openen van deze resultaten met de table view zien we alleen de warmtevraag variabele met een ID variabele (die de woningen representeren). Indien we willen weten waar deze woningen staan kunnen we andere variabelen slepen in de table view. In het figuur hieronder hebben we vervolgens de variabele ‘I04_Wijknaam’ en ‘I06_Gemeentenaam’ in het overzicht gesleept (`/Resultaten/R1_2020/PlanRegioResults/Statistisch/%Variabele%/`). Nu zien we in welke wijk en gemeente deze woningen staan met de respectievelijke warmtevraag.
 
@@ -23,7 +35,7 @@ Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 ov
 
 Meerdere variabelen kunnen in een table overview gesleept worden wanneer zij eenzelfde Domain Unit hebben. Of variabelen eenzelfde Domain Unit hebben kan controleert worden door in de GUI aan de rechterkant naar de 'Detail pages' te gaan en op ‘properties’ te klikken wanneer een variabele geselecteerd is.
 
-## Zelf samengestelde resultaten exporteren met GUI
+### Zelf samengestelde resultaten exporteren met GUI
 
 Resultaten uit de table-overview van de GUI kunnen geëxporteerd worden naar een csv. format. Dit format kan later geopend worden met Excel voor verdere verwerking. Om de resultaten te exporteren moeten de volgende stappen doorlopen worden:
 
@@ -42,6 +54,9 @@ Indien de geselecteerde datapunten deels oranje zijn gearceerd, worden de oranje
 
 [[images/onjuistexport.jpg]]
 
+### Scherpe achtergrondlaag GUI
+
+Met de nieuwe achtergrondkaart binnen Vesta (sinds versie 3.2) is het detailniveau van de achtergrondkaart binnen de GeoDMS GUI hoger geworden. Deze achtergrondkaart kan nog scherper worden wanneer de gebruiker binnen de GUI een laag opent die ruimtelijk getoond kan worden. Wanneer de kaart geladen is kan met de rechtermuisknop op de kaart geklikt worden en vervolgens worden gekozen voor de optie 1:1. Wanneer hiervoor gekozen wordt, zal de kaart nog gedetailleerder worden dan hiervoor.
 
 ## Gebruik van GIT
 
@@ -51,6 +66,3 @@ Zie:
 * https://git-scm.com/
 * https://tortoisegit.org/download/
 
-## Scherpe achtergrondlaag GUI
-
-Met de nieuwe achtergrondkaart binnen Vesta (sinds versie 3.2) is het detailniveau van de achtergrondkaart binnen de GeoDMS GUI hoger geworden. Deze achtergrondkaart kan nog scherper worden wanneer de gebruiker binnen de GUI een laag opent die ruimtelijk getoond kan worden. Wanneer de kaart geladen is kan met de rechtermuisknop op de kaart geklikt worden en vervolgens worden gekozen voor de optie 1:1. Wanneer hiervoor gekozen wordt, zal de kaart nog gedetailleerder worden dan hiervoor.
