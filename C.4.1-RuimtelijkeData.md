@@ -2,7 +2,7 @@
 
 * **Locatie:** `/Invoer/RuimtelijkeData`
 
-* **Hoe werkt het?**
+* **Hoe werkt het?:** RuimtelijkeData bestaat uit informatie van de BAG, Ruimtelijke ontwikkeling bebouwing en Klimaat containers.
 
 ## BAG
 'BAG' staat voor de Basisregistratie Adressen en Gebouwen en zoals de naam al zegt is dit een database met daarin alle Adressen en Gebouwen in Nederland. Deze database wordt gevuld doordat gemeentes de gegevens over adressen en gebouwen centraal beschikbaar stellen in de BAG database. Deze centrale BAG database wordt beheerd en landelijk ontsloten door het Kadaster. De BAG wordt gebruikt door verschillende organisaties voor verschillende doeleinden. Binnen Vesta wordt met name de ruimtelijke component van de BAG gebruikt voor de datamodel-objecten Pand (o.a. oppervlakte) en Verblijfsobject (o.a. functie).
