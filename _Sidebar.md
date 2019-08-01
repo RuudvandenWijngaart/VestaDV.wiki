@@ -5,7 +5,6 @@
 [[A) Algemene Beschrijving]]
 * [[A.1 Functioneel ontwerp en Rekenregels]]
 * [[A.2 Toepassingsgebied en beperkingen van Vesta]]
-* [[A.3 Vesta glossary]]
 
 [[B) Installatie instructies]]
 * [[B.1 Installeren van Vesta]]
@@ -18,6 +17,7 @@
   * [[C.0.1 Vesta PD en LD folderstructuur]]
   * [[C.0.2 Vesta SourceData structuur]]
   * [[C.0.3 Vesta configuratiestructuur en de GUI]]
+  * [[C.0.4 Vesta glossary]]
 * [[C.1 Units]]
 * [[C.2 Geography]]
 * [[C.3 Classifications]]
