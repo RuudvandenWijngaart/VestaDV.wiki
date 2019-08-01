@@ -2,8 +2,6 @@
 
 * **Locatie:** `/ConfigSettings`
 
-* **Hoe werkt het?**
-
-De definities zijn kort en bondig:
-* parameter<string> SourceDataProjDir: [ '%sourceDataDir%/Vesta' ];
-* parameter<string> EnergieDataProjDir: [ '%projdir%/data' ];
+* **Hoe werkt het?:** De definities zijn kort en bondig:
+   * parameter<string> SourceDataProjDir: [ '%sourceDataDir%/Vesta' ];
+   * parameter<string> EnergieDataProjDir: [ '%projdir%/data' ];
