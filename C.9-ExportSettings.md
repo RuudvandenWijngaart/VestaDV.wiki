@@ -2,5 +2,5 @@
 
 * **Locatie:** `/ExportSettings`
 
-* **Hoe werkt het?**
+* **Hoe werkt het?:**
 Definities ten behoeve van data exports.
