@@ -6,15 +6,12 @@
 
 * **Locatie:** `/Invoer/energieprijzen`
 
-* **Hoe werkt het?**
+* **Hoe werkt het?:**
+De energieprijzen bestanden zijn te vinden op de volgende locatie: `C:\Vesta\PD\VestaDV-master\data`. Op dit moment staan hier verschillende CSV-bestanden, waarbij de energieprijzen worden beschreven in de volgende bestanden:
 
-**Opzet bestand(en)**
-De energieprijzen bestanden zijn te vinden op de volgende locatie: `C:\Vesta\PD\VestaDV-master\data`
-
-Op dit moment staan hier verschillende CSV-bestanden, waarbij de energieprijzen worden beschreven in de volgende bestanden:
--	20160528_Vesta_energieprijzen_WLO_hoog_Gas
--	20160528_Vesta_energieprijzen_WLO_hoog_Elek
--	20160528_Vesta_OverigeKosten
+  * 20160528_Vesta_energieprijzen_WLO_hoog_Gas
+  * 20160528_Vesta_energieprijzen_WLO_hoog_Elek
+  * 20160528_Vesta_OverigeKosten
 
 [[images/Energiekentallen_opzet bestanden.jpg]]
 
