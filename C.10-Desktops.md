@@ -2,5 +2,5 @@
 
 * **Locatie:** `/Desktops`
 
-* **Hoe werkt het?**
+* **Hoe werkt het?:**
 Niet van toepassing.
