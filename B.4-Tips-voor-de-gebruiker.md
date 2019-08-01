@@ -33,7 +33,7 @@ Resultaten uit de table-overview van de GUI kunnen geëxporteerd worden naar een
 
 [[images/juistexport.jpg]]
 
-* Klik linkbovenin op de ‘Save to file as semicolon delimited tekst’ om de resultaten op te slaan. De resultaten worden nu weggeschreven in ‘C:Vesta/LD/%ProjDataDir%/results/result.csv`.
+* Klik linkbovenin op de ‘Save to file as semicolon delimited tekst’ om de resultaten op te slaan. De resultaten worden nu weggeschreven in `C:\Vesta\LD\VestaDV-master_x\results\result.csv`.
 
 Indien de geselecteerde datapunten deels oranje zijn gearceerd, worden de oranje gearceerde datapunten niet geëxporteerd (zie figuur hieronder). Dit gebeurt wanneer bij het selecteren een kolom met variabele naam wordt geselecteerd in plaats van een willekeurige datapunt. Zorg ervoor dat een datapunt wordt geselecteerd en alle datapunten blauw worden gearceerd.
 
