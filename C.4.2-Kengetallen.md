@@ -1,12 +1,12 @@
-* **Beschrijving:** In de container 'Kengetallen' worden verschillen type kengetallen ingeladen. Zo wordt in de subcontainer 'Bebouwing' de warmtevraag van verschillende typen modelobjecten ingeladen. Andere subcontainers betreffen de container 'WarmteBronnen' waarbij niet-ruimtelijke gegevens over verschillende type warmtebronnen worden ingelezen. In de subcontainer 'Leercurves' vindt men de kostencurves welke een inschatting geven van de kostenontwikkeling van verschillende technologieën en de containers 'Infra' en 'Onderhoud' geven informatie over de fysieke infrastructuren die zijn meegenomen in het Vesta model. Op deze pagina gaan we ter illustratie dieper in op de eerste subcontainer, waarin kengetallen voor de warmtevraag zijn verzameld.
+* **Beschrijving:** In de container 'Kengetallen' worden kengetallen ingeladen voor verschillende thema's ten behoeve van de modelberekeningen. 
 
 * **Locatie:** `/Invoer/Kengetallen`
 
-* **Hoe werkt het?**
+* **Hoe werkt het?:** Zo wordt in de subcontainer 'Bebouwing' de warmtevraag van verschillende typen modelobjecten ingeladen. Andere subcontainers betreffen de container 'WarmteBronnen' waarbij niet-ruimtelijke gegevens over verschillende type warmtebronnen worden ingelezen. In de subcontainer 'Leercurves' vindt men de kostencurves welke een inschatting geven van de kostenontwikkeling van verschillende technologieën en de containers 'Infra' en 'Onderhoud' geven informatie over de fysieke infrastructuren die zijn meegenomen in het Vesta model. Op deze pagina gaan we ter illustratie dieper in op de eerste subcontainer, waarin kengetallen voor de warmtevraag zijn verzameld.
 
-**Opzet bestand(en)**
+## Bebouwing kengetallen
 
-In de container `/Invoer/Kengetallen/Bebouwing` worden energiekentallen-bestanden ingelezen ten behoeve van het inschatten van de warmtevraag van de verschillende bebouwingscomponenten. De databestanden zijn op uw computer terug te vinden op de volgende locatie: `C:\Vesta\PD\VestaDV-master\data`
+In bijvoorbeeld de container `/Invoer/Kengetallen/Bebouwing` worden energiekentallen-bestanden ingelezen ten behoeve van het inschatten van de warmtevraag van de verschillende bebouwingscomponenten. De databestanden zijn op uw computer terug te vinden op de volgende locatie: `C:\Vesta\PD\VestaDV-master\data`
 
 Op dit moment staan hier verschillende CSV-bestanden, waarbij de energiekentallen worden beschreven in de volgende bestanden:
 -	20160706_Glastuinbouw_BAG
@@ -27,13 +27,9 @@ Het energiegebruik wordt gegeven op basis van een combinatie van bovenstaande co
 
 Naast het energieverbruik zijn ook de kosten voor schillabelsprongen opgenomen in deze bestanden. Deze worden gegeven per verbeteringsmogelijkheid, waarbij een verbeteringsmogelijkheid een vooruitgang in schillabels beschrijft. Hierbij is het bijvoorbeeld mogelijk om van label B te gaan naar A+, maar hier zijn wel bepaalde kosten mee gemoeid. De kosten hiervoor zijn opgenomen in deze databestanden, waarbij de minimale en maximale kosten worden weergegeven met de daarbij horende vooruitgang in energievraag (GJ/jaar). De keuze of met de minimale of maximale kosten gerekend wordt binnen Vesta kan men zelf aangeven door of uit te gaan van of af te wijken van de standaarinstellingen. Zie hiervoor het onderdeel [[DefaultInstellingen | C.4.4 DefaultInstellingen]]Standaard wordt er van de gemiddelde kosten uitgegaan.
 
-**Onderbouwing Vesta data**
+**Onderbouwing Vesta kengetallen**
 
 Voor de vaststelling van het energieverbruik op basis van de drie bovenstaande componenten wordt gebruik gemaakt van WoON data (WoON, 2017). Deze database is gebaseerd op een enquête, waarbij respondenten onder andere wordt gevraagd om hun gas –en elektriciteitsverbruik in te vullen. Hierbij wordt ook gevraagd hoeveel maatregelen de respondenten hebben genomen en op basis hiervan is een inschatting te maken van de energievraag bij verschillende schillabels. De kosten zijn gebaseerd op RVO (2011), hier worden dertig voorbeeldwoningen beschreven met de meest voorkomende isolatievoorwaarden en installaties en de daaraan gerelateerde energieprestaties en energiekosten. GeoDMS containers
-
-**GeoDMS containers**
-
-Padnaam: `/Invoer/Kengetallen/Bebouwing`
 
 **Bronnen**
 
