@@ -73,7 +73,7 @@ Voor het aantal gesloopte woningen (Verblijfsobjecten) zie het aantal 0-waarden 
 `/TussenResultaten/J2020/BebouwingsComponenten/BestaandeWoning/RuimtelijkeVraagComponent/ResterendFactorBase`
 
 ### Nota bene
-Voor de **Utiliteit** en **Glastuinbouw** is een en ander op gelijksoortige wijze geïmplementeerd.
+De **Utiliteit** en **Glastuinbouw** is op een gelijksoortige wijze geïmplementeerd.
 
 ## Klimaat
 Het klimaat verschilt binnen Nederland, zo zitten er temperatuurverschillen tussen het Zuidwesten van Nederland en het Noordoosten. Vanwege de ruimtelijke opzet van Vesta is het mogelijk om deze verschillen in temperatuur mee te nemen in de afwegingen van de verschillende energie gerelateerde opties. Hieronder wordt de kaart gegeven van Nederland zoals deze er op dit moment in zit, waarbij deze effecten in de toekomst veranderen.
