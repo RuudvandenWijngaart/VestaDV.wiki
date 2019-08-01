@@ -12,6 +12,9 @@ Het is mogelijk om binnen [[Crimson Editor| B.1-Installeren-van-Vesta#installati
 -	Wanneer de gebruiker nu op een term zoekt dan wordt alleen gekeken binnen de huidige dms-file waar deze term terugkomt
 -	Wanneer de gebruiker in alle dms-files wil zoeken dan moet het vakje ‘Look in subfolders’ aangevinkt worden
 
+## Achterhalen van betekenis variabelen
+Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te intrepeteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[C.0.4 Vesta glossary]]. Indien de afkorting niet te vinden is wordt aangeraden om de variabele op te zoeken in de code. Dit kan door  de resultaten in de GUI te selecteren en Ctrl+E te klikken om de Crimson Editor te openen. De code wordt geopend op de plaats waar de variabele wordt berekend. Aan de hand van de berekening is af te leiden wat de afgekorte variabele betekent en in welke eenheid het wordt gepresenteerd.
+
 ## Meedere resultaten weergeven met GUI
 
 Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 overzicht via de table view. In het figuur hieronder hebben we de resultaten weergegeven m.b.t. de vraag naar warmte voor de woningen in 2020 (`/Resultaten/R1_2020/PlanRegioResults/Hoofdindicatoren/H1_vraag_warmtetotaal/`). Na het openen van deze resultaten met de table view zien we alleen de warmtevraag variabele met een ID variabele (die de woningen representeren). Indien we willen weten waar deze woningen staan kunnen we andere variabelen slepen in de table view. In het figuur hieronder hebben we vervolgens de variabele ‘I04_Wijknaam’ en ‘I06_Gemeentenaam’ in het overzicht gesleept (`/Resultaten/R1_2020/PlanRegioResults/Statistisch/%Variabele%/`). Nu zien we in welke wijk en gemeente deze woningen staan met de respectievelijke warmtevraag.
