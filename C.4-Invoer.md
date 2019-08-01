@@ -1,6 +1,6 @@
 * **Beschrijving:** De 'Invoer' container omvat de data die als input door het model worden gebruikt om de modelberekeningen te maken.
 
-* **Locatie:** De 'Invoer' container is te vinden onder het volgende pad:`/Invoer`
+* **Locatie:** `/Invoer`
 
 * **Hoe werkt het?:** In de container 'Invoer' worden twee typen informatie ingelezen, Invoerdata en Runinstellingen. Invoerdata omvat alle standaard data die in het model ingevoed wordt om de berekeningen te maken. Runinstellingen omdat de door de gebruiker gedefineerde parameters die het model aansturen.
 
