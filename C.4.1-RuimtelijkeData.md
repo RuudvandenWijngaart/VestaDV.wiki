@@ -32,10 +32,6 @@ Voor panden is extra informatie gekoppeld die niet standaard in de BAG zit. Het 
 
 https://www.kadaster.nl/documents/20838/87954/BAG+Verstrekkingen+producten-+en+dienstencatalogus
 
-### GeoDMS containers
-
-Padnaam BAG: `/Invoer/RuimtelijkeData/BAG`
-
 ### Bronnen
 
 Op dit moment wordt de BAG van 1 januari 2019 meegeleverd met het Vesta model. U kunt in de SourceData uw versie van de BAG nagaan alsook de nadere bronbeschrijving. Zie hiervoor het volgende bestand: `\Vesta\SourceData33\Vesta\BAG\20190114_actualisatie_BAG_FvdM.txt`
@@ -79,9 +75,5 @@ De **Utiliteit** en **Glastuinbouw** is op een gelijksoortige wijze geïmplement
 Het klimaat verschilt binnen Nederland, zo zitten er temperatuurverschillen tussen het Zuidwesten van Nederland en het Noordoosten. Vanwege de ruimtelijke opzet van Vesta is het mogelijk om deze verschillen in temperatuur mee te nemen in de afwegingen van de verschillende energie gerelateerde opties. Hieronder wordt de kaart gegeven van Nederland zoals deze er op dit moment in zit, waarbij deze effecten in de toekomst veranderen.
 
 [[images/overzicht_geodms_GUI.jpg]]
-
-### GeoDMS containers
-
-Padnaam Klimaatscenario: `/Invoer/RuimtelijkeData/Klimaat`
 
 
