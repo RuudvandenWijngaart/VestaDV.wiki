@@ -5,10 +5,10 @@ Vesta is een uitgebreid model en daarom is het handig om soms enkele handigheden
 ### Schakelen van de GUI naar de code
 De GUI is een handige interface om door het model te navigeren. Echter, soms is het noodzakelijk om de achterliggende code te zien om te begrijpen hoe een berekening wordt uitgevoerd. Ook moet de code aangeroepen worden om variabelen te wijzigen in het model. Om de code te lezen en te wijzigen gebruiken we in de deze Wiki de Crimson Editor. Het schakelen tussen de GUI en de Crimson Editor gaat gemakkelijk. De volgende stappen dienen genomen te worden:
 
-- Navigeer in de GUI naar de container waarvan je de code wil zien of wijzigen.
-- Selecteer de container door erop te klikken
-- Druk CTRL + E om de betreffende code te openen in de Crimson Editor.
-
+- Navigeer in de GUI naar de container of variabele waarvan je de code wil zien of wijzigen.
+- Klik met de rechtermuisknop de container of variabele
+- Selecteer in het drop-down scherm de optie ‘Edit config source’
+- (als sneltoets kan ook CTRL + E worden ingedrukt wanneer de betreffende variabele is geselecteerd)
 
 ### Zoeken in Crimson Editor
 
