@@ -1,4 +1,4 @@
-Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker toekomstscenario’s heeft gedefineerd en deze data nu wil omzetten in analyseerbare resultaten. 
+Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker [[toekomstscenario’s heeft gedefineerd middels runfiles | D.1 Doorrekening van een toekomstscenario]] en deze data nu wil omzetten in analyseerbare resultaten. 
 
 Belangrijk om hierbij te vermelden is dat de stappen die op deze pagina worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
 
