@@ -1,6 +1,4 @@
-De bron voor de vastgoed informatie voor woningen en utiliteit in Vesta is de [BAG](https://www.kadaster.nl/bag).
-
-De [BAG](https://www.kadaster.nl/bag) is een historische database waarin voor meerdere tijdsperioden informatie over panden en verblijfsobjecten is opgenomen. In Vesta wordt gebruik gemaakt van een momentopname (een zogenaamd snapshot) uit de BAG, voor de deskundige versie betreft dit: 1 januari 2019.  
+De bron voor de vastgoed informatie voor woningen en utiliteit in Vesta is de [BAG](https://www.kadaster.nl/bag). De BAG is een historische database waarin voor meerdere tijdsperioden informatie over panden en verblijfsobjecten is opgenomen. In Vesta wordt gebruik gemaakt van een momentopname (een zogenaamd snapshot) uit de BAG.  
 
 De BAG wordt vrijwel dagelijks geupdate en beschikbaar gesteld. Het is mogelijk om de in Vesta gebruikte BAG te updaten (bijvoorbeeld om vergelijkingen te maken tussen verschillende jaren). Hiervoor kan gebruikt gemaakt worden van dezelfde GeoDMS software als gebruikt in Vesta.
 Wel dient hiervoor de door Object Vision beschikbaar gestelde BAG_Toolkit gedownload te worden, zie:
