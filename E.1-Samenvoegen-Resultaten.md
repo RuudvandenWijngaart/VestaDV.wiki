@@ -50,12 +50,12 @@ Om het bestand merge_all.bat eventueel aan te passen dienen de volgende stappen 
 **3.** Pas eventueel de reeds bestaande actieve scenarionamen aan.
 
 **4.** Voeg eventueel extra scenario's toe tot een maximum van vijf. Hiervoor dienen twee zaken doorgevoerd te worden:
-Roep ten eerste de extra scenario aan zoals bijvoorbeeld run 1 op regel 13 en 14. Voor run 3 betekent dat de volgende code moet worden toegevoegd (onder regel 18):
+Roep ten eerste een extra scenario aan. Voor run 3 betekent dat de volgende code moet worden toegevoegd:
  
 * set "Run3=_naamrun3"
 * set "Run3_pad=%padtoresults%%Run3%"
 
-Vervolgens moeten de resultaatbestanden van de extra run gedefineerd worden, zoals bijvoorbeeld run 1 op regel 20 t/m 30. Dit kan gemakkelijk gedaan worden door deze code te kopieren en de run te vervangen met de betreffende nummer. Voor run 3 zou betekenen dat de volgende code moet worden toegevoegd (onder regel 43):
+Vervolgens moeten de resultaatbestanden van de extra run gedefineerd worden. Dit kan gemakkelijk gedaan worden door deze code te kopieren en de run te vervangen met de betreffende nummer. Voor run 3 zou betekenen dat de volgende code moet worden toegevoegd:
 
 * call python linenumbers.py %Run3_pad% %tmpcsv%/mut_allflow_%Run3%.csv mut_lijst
 * call python linenumbers.py %Run3_pad% %tmpcsv%/mut_allstock_%Run3%.csv mut_allstock_lijst
@@ -72,7 +72,7 @@ Vervolgens moeten de resultaatbestanden van de extra run gedefineerd worden, zoa
 **5.** Wanneer de goede runnamen zijn opgenomen in het merge_all.bat bestand dan moet deze opgeslagen worden om effect te hebben bij het runnen van de merge-batch files.
 
 Samenvattend, om de resultaten samen te voegen van 3 runs dient de code in merge_all.bat eruit te zien als in het figuur:
-[[images/inhoud_merge_all_bat_v5.jpg]]
+[[images/inhoud_merge_all_bat_v6.jpg]]
 
 ### Starten van de batch-bestand, merge_all.bat
 Nu de runs goed staan kan het bestand zelf geactiveerd worden, wat gedaan wordt door te dubbelklikken (met linkermuisknop) op het bestand **merge_all.bat**. Op windows 10 systemen kan bij het activeren de popup-melding komen "Windows protected your PC", klik in dat geval op "More info" en kies vervolgens Run anyway. Met dit bestand worden de resultaten van de afzonderlijke variabelen per zichtjaar samengevoegd, vervolgens worden ook de scenario's samengevoegd (let op: op alfabetische volgorde, niet de volgorde in de mergefile zelf Run1, Run2 enz.). Het runnen van de merge-all-batch duurt in de meeste gevallen enkele tientallen seconden.
