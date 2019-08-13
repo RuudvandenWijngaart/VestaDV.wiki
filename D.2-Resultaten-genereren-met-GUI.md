@@ -10,6 +10,8 @@ De volgende stappen dienen doorlopen te worden:
 3. In deze container worden alle tussenresultaten verwerkt. Omdat we geïnteresseerd zijn in de gebieden die restwarmte gebruiken navigeren we vervolgens naar: `GebiedsAllocatie\RestWarmte\GebruikRestwarmte`.
 4. Na het openen van de variabele GebruikRestwarmte gaat met model rekenen. Na verloop van tijd presenteerd de GUI een kaart van Nederland met gearceerde gebieden zoals in het figuur hieronder. De gearceerde gebieden presenteren de gebieden die aangesloten zijn op een restwarmtebron.
 
+De resultaten gegenereerd met de GUI (zowel kaarten als tabellen) kunnnen eventueel geexporteerd worden. Zie onderdeel [[B.4 Tips voor de gebruiker]] voor meer informatie.
+
 [[images/guiresultaten.jpg]]
 
 
