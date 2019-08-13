@@ -36,7 +36,7 @@ Met python geïnstalleerd is het mogelijk om de merge-batch files te gaan gebrui
 ### Aanpassen van merge_all.bat
 Het merge_all.bat bestand is te vinden in `C:\Vesta\%ProjDataDir%\py`. Voordat het samenvoegen daadwerkelijk kan plaatsvinden dient het bestand merge_all.bat (eventueel) aangepast te worden. In het merge bestand wordt opgegeven welke runfiles (lees scenario's) worden samengevoegd. Hieronder is een voorbeeld te zien van deze file met twee actieve runs, waarbij de runs nu de volgende namen hebben: 
   
-* Run4Combi_2016_Referentie  
+* Referentie  
 * Verhoging50cent
   
 Deze namen zijn alleen gebruikt voor dit (op zich werkende) voorbeeld. Voor het daadwerkelijk gebruik van de merge_all.bat voor scenario's met een andere naam moeten de namen van de runs (de naam van de .dms runfiles) hier worden aangepast. Voor extra scenario's (meer dan twee) moeten de namen van de extra runs hier worden toegevoegd en het bestand worden uitgebreid.
@@ -78,7 +78,7 @@ Samenvattend, om de resultaten samen te voegen van 3 runs dient de code in merge
 Nu de runs goed staan kan het bestand zelf geactiveerd worden, wat gedaan wordt door te dubbelklikken (met linkermuisknop) op het bestand **merge_all.bat**. Op windows 10 systemen kan bij het activeren de popup-melding komen "Windows protected your PC", klik in dat geval op "More info" en kies vervolgens Run anyway. Met dit bestand worden de resultaten van de afzonderlijke variabelen per zichtjaar samengevoegd, vervolgens worden ook de scenario's samengevoegd (let op: op alfabetische volgorde, niet de volgorde in de mergefile zelf Run1, Run2 enz.). Het runnen van de merge-all-batch duurt in de meeste gevallen enkele tientallen seconden.
 
 ### Eindresultaat van de batch file
-Het eindresultaat bestaat alfabetisch gesorteerd  uit de volgende 11 aangemaakte csv-bestanden in de folder van de merga_all.bat file (locatie: `C:\Vesta\%ProjDataDir%\doc\EerderebestandenmergePY\py`):
+Het eindresultaat bestaat alfabetisch gesorteerd  uit de volgende 11 aangemaakte csv-bestanden in de folder van de merga_all.bat file (locatie: `C:\Vesta\%ProjDataDir%\py`):
 
 * **flow.csv**: dit bestand wordt gebruikt in het Flowtabel-Excel bestand.
 * **Gebiedsmaatregelen.csv**: dit bestand wordt gebruikt in het AansluitingenBoek-Excel bestand
