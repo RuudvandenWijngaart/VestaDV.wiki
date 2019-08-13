@@ -1,13 +1,13 @@
-In deze wiki wordt beschreven welke stappen moeten worden gezet om te komen van modeloutput met de batch procedure naar analyseerbare grafieken en tabellen. Hierbij wordt ervan uitgegaan dat een gebruiker verschillende toekomstscenario’s heeft gedraaid binnen Vesta en deze data nu wil omzetten in analyseerbare resultaten. 
+Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker toekomstscenario’s heeft gedefineerd en deze data nu wil omzetten in analyseerbare resultaten. 
 
-Belangrijk om hierbij te vermelden is dat de stappen die in deze wiki worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
+Belangrijk om hierbij te vermelden is dat de stappen die op deze pagina worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
 
-# Genereren van run-output
-Binnen de Vesta modellering wordt de term toekomstscenario zelf niet gebruikt, maar een toekomstscenario wordt een run genoemd. In de map 'Runs' (locatie: `C:\Vesta\PD\VestaDV-master\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd.
+## Stappenplan
+In de map 'Runs' (locatie: `C:\Vesta\PD\VestaDV-master\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals gedefineerd in onderdeel [[D.1 Doorrekening van een toekomstscenario]]. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd.
 
-Wanneer de gebruiker de runs heeft samengesteld (zoals beschreven in onderdeel [[D.1 Doorrekening van een toekomstscenario]]), dan moeten deze runs feitelijk gedraaid gaan worden. Hiervoor moeten een aantal stappen worden doorlopen:
+Hiervoor moeten een aantal stappen worden doorlopen:
 
-**1.** De gebruiker klikt met de rechtermuisknop in de windows verkenner op het bestand **RunList.bat** (locatie: `C:\Vesta\PD\VestaDV-master\batch\), waarbij in het oppopmenu de knop 'Edit file' aangeklikt moet worden. Hiermee wordt een editor geopend (bijvoorbeeld notepad, afhankelijk van de bestandsassociatie met de bat-extensie) met daarin enkele regels tekst. De regels vertegenwoordigen de namen van de runs welke worden gedraaid.
+**1.** De gebruiker klikt met de rechtermuisknop in de windows verkenner op het bestand **RunList.bat** (locatie: `C:\Vesta\PD\VestaDV-master\batch\`), waarbij in het oppopmenu de knop 'Edit file' aangeklikt moet worden. Hiermee wordt een editor geopend (bijvoorbeeld notepad, afhankelijk van de bestandsassociatie met de bat-extensie) met daarin enkele regels tekst. De regels vertegenwoordigen de namen van de runs welke worden gedraaid.
 
 [[images/bat_bestand_runs.jpg]]
 _Voorbeeld van RunList.bat geopend in notepad._
@@ -16,7 +16,7 @@ _Voorbeeld van RunList.bat geopend in notepad._
 
 **3.** Als alle namen goed overgenomen zijn dan moet de gebruiker het bestand opslaan onder dezelfde naam (Runlist.bat)
 
-**4.** Open RunAll.bat in een editor (crimson) en pas het pad naar de LD-folder aan (bijvoorbeeld van C:\LD naar C:\Vesta\LD indien wordt aangehouden aan de eerste voorgestelde paden).
+**4.** Open RunAll.bat in een editor (crimson) en pas het pad naar de LD-folder aan (bijvoorbeeld van `C:\LD` naar `C:\Vesta\LD` indien wordt aangehouden aan de eerste voorgestelde paden).
 
 [[images/runAll_bat.jpg]]
 _Aanpassen van het pad naar LD in RunAll.bat in een editor._
@@ -26,11 +26,8 @@ _Aanpassen van het pad naar LD in RunAll.bat in een editor._
 [[images/RunAllPbl_bat_v2.jpg]]
 _Voorbeeld van RunAll.bat geactiveerd in Command Prompt (cmd.exe)._
 
-Indien de CalcCache reeds gevuld is komt eerst de melding (zie onderstaande screendump):
-Removing CalcCache?
-C:\LD\VestaDV-master\CCRUN, Are you sure (Y/N)?  
-
-Kies Y indien men eerder aangemaakte tijdelijke tussenresultaten wil verwijderen. Kies N indien men gebruik wilt maken van reeds eerder aangemaakte tijdelijke tussen resultaten.
+**6.** Indien de CalcCache reeds gevuld is komt eerst de melding (zie onderstaande figuur):
+'Removing CalcCache? C:\LD\VestaDV-master\CCRUN, Are you sure (Y/N)?'. Kies Y indien men eerder aangemaakte tijdelijke tussenresultaten wil verwijderen. Kies N indien men nog gebruik wilt maken van reeds eerder aangemaakte tijdelijke tussenresultaten.
 
 [[images/melding_removing_calccache_bij_bat.jpg]]  
 _Voorbeeld melding Removing CalcCache._
