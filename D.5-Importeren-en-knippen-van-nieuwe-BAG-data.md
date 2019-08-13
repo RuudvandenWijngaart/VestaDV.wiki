@@ -10,7 +10,7 @@ De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor mee
 * MakeSnapshot: Om een momentopname van de BAG te maken en een aantal relevante afleidingen te doen
 * Geocode: Om te geocoderen op basis van de adressen van de BAG
 
-## Update de BAG, Stappenplan:
+## Update de BAG, Stappenplan
 1. Download de BAG van [inspireadressen](http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadressen.xml) (gebruik Internet Explorer). Hier vindt u een zip file met meer dan 3.000 xml files. Bij het (2 keer) unzippen van het bestand wordt een map NGR en een leveringsdocument aangemaakt.
 Maak de bronfolder: `_%SourceDataDir%/BAG/_date_/` aan, waarbij _date_ wordt vervangen door de datum waarop u de BAG-update uitvoert, met als formaat: yyyymmdd. Plaats de NGR map en leveringsdocument in de aangemaakte bronfolder.
 
