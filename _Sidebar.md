@@ -41,6 +41,7 @@
 * [[D.2 Resultaten genereren met GUI]]
 * [[D.3 Resultaten genereren met batch procedure]]
 * [[D.4 Regionaal rekenen]]
+* [[D.5 Importeren en knippen van nieuwe BAG data]]
 
 [[E) Presentatie van resultaten]]
 * [[E.1 Samenvoegen Resultaten]]
