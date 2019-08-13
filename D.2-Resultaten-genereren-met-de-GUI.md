@@ -1,8 +1,10 @@
-Nadat de [[startinstellingen en de toekomstinstellingen gedefineerd | D.1 Doorrekening van een toekomstscenario]] zijn, kunnen  resultaten gegenereerd worden. Een van de methodes om resultaten te generen is via de GUI met GeoDMS. Door te navigeren naar de [[TussenResultaten | C.6 TussenResultaten]] en [[Resultaten | C.7 Resultaten]] containers met de GUI kunnen snel specifieke resultaten opgevraagd worden. Voor een volledige uitleg over de containerstructuur van Vesta en hoe deze wordt weergegeven binnen GeoDMS, zie onderdeel [[C.0.3 Vesta configuratiestructuur en de GUI]].
+Nadat de [[startinstellingen en de toekomstinstellingen gedefineerd zijn middels runfiles| D.1 Doorrekening van een toekomstscenario]], kunnen  resultaten gegenereerd worden. Een van de methodes om resultaten te generen is via de GUI met GeoDMS. Door te navigeren naar de [[TussenResultaten | C.6 TussenResultaten]] en [[Resultaten | C.7 Resultaten]] containers met de GUI kunnen snel specifieke resultaten opgevraagd worden. Met deze methode kunnen slechts resultaten weergegeven per gedefineerde run. Voor een volledige uitleg over de containerstructuur van Vesta en hoe deze wordt weergegeven binnen GeoDMS, zie onderdeel [[C.0.3 Vesta configuratiestructuur en de GUI]].
 
 Op deze pagina wordt een stappenplan gepresenteerd voor het ophalen van de volgende resultaten: _welke regio's zijn op het restwarmtenet aangesloten in 2030?_ Dit is uiteraard een voorbeeld. Er kunnen vele andere resultaten gepresenteerd worden via de GUI.
 
-**Stappenplan:**
+## Stappenplan
+De volgende stappen dienen doorlopen te worden:
+
 1. Open de GeoDMS GUI en open de gewenste runfile (met de bijbehorende startinstellingen en toekomstinstellingen). In dit voorbeeld open we de standaard meegeleverde Referentie.dms.
 2. Navigeer met de GUI naar de tussenresultaten voor 2030 volgens het pad: `Referentie\Tussenresultaten\R2_2030`.
 3. In deze container worden alle tussenresultaten verwerkt. Omdat we geïnteresseerd zijn in de gebieden die restwarmte gebruiken navigeren we vervolgens naar: `GebiedsAllocatie\RestWarmte\GebruikRestwarmte`.
