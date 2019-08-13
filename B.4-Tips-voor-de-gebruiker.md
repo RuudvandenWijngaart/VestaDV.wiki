@@ -27,7 +27,7 @@ Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te prese
 
 ## GUI
 
-### Meedere resultaten weergeven met GUI
+### Meerdere resultaten weergeven met GUI
 
 Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 overzicht via de table view. In het figuur hieronder hebben we de resultaten weergegeven m.b.t. de vraag naar warmte voor de woningen in 2020 (`/Resultaten/R1_2020/PlanRegioResults/Hoofdindicatoren/H1_vraag_warmtetotaal/`). Na het openen van deze resultaten met de table view zien we alleen de warmtevraag variabele met een ID variabele (die de woningen representeren). Indien we willen weten waar deze woningen staan kunnen we andere variabelen slepen in de table view. In het figuur hieronder hebben we vervolgens de variabele ‘I04_Wijknaam’ en ‘I06_Gemeentenaam’ in het overzicht gesleept (`/Resultaten/R1_2020/PlanRegioResults/Statistisch/%Variabele%/`). Nu zien we in welke wijk en gemeente deze woningen staan met de respectievelijke warmtevraag.
 
