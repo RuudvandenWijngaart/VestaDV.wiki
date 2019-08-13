@@ -18,7 +18,7 @@ In de runfile ziet u tussen regel 27 en 48 hoe deze standaardinstellingen worden
 
 ## Runfiles doorrekenen
 Het doorrekenen van de runfiles (met de onderliggende scenario's) kan op twee manieren:
-1. Door data direct op te vragen vanuit de **Graphical User Interface (GUI)** van het model, zie hiervoor de onderdeel [[D.2 Resultaten genereren met de GUI]] voor meer informatie; of,
+1. Door data direct op te vragen vanuit de **Graphical User Interface (GUI)** van het model, zie hiervoor de onderdeel [[D.2 Resultaten genereren met GUI]] voor meer informatie; of,
 2. Door een batch-run uit te voeren, zie hiervoor onderdeel [[D.3 Resultaten genereren met batch procedure]] voor meer informatie.
 
 Middels methode 1 kan specifieke data worden opgevraagd en direct worden bekeken van een enkele run, door te navigeren met de GUI naar de [[TussenResultaten | C.6 TussenResultaten]] en [[Resultaten | C.7 Resultaten]] containers. Methode 2 rekent het volledige model door voor (indien gedefineerd) verschillende runs en geeft de modelleur de mogelijkheid om op het gekozen aggregatieniveau de gewenste standaard, of eigen, rapportages weg te schrijven.
