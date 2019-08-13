@@ -18,6 +18,3 @@ De volgende use cases zijn/worden beschreven. De use cases kunnen gebruikt worde
 * [[UseCase Implementeren van labelsprongen naar B in 2030 voor alle huurders]]
 * [[UseCase Instellen van een subsidie op gebouwverbetering]]
 * [[UseCase Onderzoeken van de gevoeligheid van de resultaten voor het aanpassen van de diverse min-max schuiven]]
-
-## Beheer externe databronnen
-* [[F.2.5 UseCase Importeren en knippen van nieuwe BAG data]]
