@@ -2,9 +2,10 @@ Nadat de [[startinstellingen en de toekomstinstellingen gedefineerd | D.1 Doorre
 
 Op deze pagina wordt een stappenplan gepresenteerd voor het ophalen van de volgende resultaten: _welke regio's zijn op het restwarmtenet aangesloten in 2030?_ Dit is uiteraard een voorbeeld. Er kunnen vele andere resultaten gepresenteerd worden via de GUI.
 
+**Stappenplan:**
 1. Open de GeoDMS GUI en open de gewenste runfile (met de bijbehorende startinstellingen en toekomstinstellingen). In dit voorbeeld open we de standaard meegeleverde Referentie.dms.
-2. Navigeer met de GUI naar de tussenresultaten voor 2030 volgens het pad: `Referentie\Tussenresultaten\R2_2030.
-3. In deze container worden alle tussenresultaten berekeningen verwerkt. Omdat we geinteresseerd zijn in de gebieden die restwarmte gebruiken navigeren we vervolgens naar: `GebiedsAllocatie\RestWarmte\GebruikRestwarmte.
+2. Navigeer met de GUI naar de tussenresultaten voor 2030 volgens het pad: `Referentie\Tussenresultaten\R2_2030`.
+3. In deze container worden alle tussenresultaten verwerkt. Omdat we geïnteresseerd zijn in de gebieden die restwarmte gebruiken navigeren we vervolgens naar: `GebiedsAllocatie\RestWarmte\GebruikRestwarmte`.
 4. Na het openen van de variabele GebruikRestwarmte gaat met model rekenen. Na verloop van tijd presenteerd de GUI een kaart van Nederland met gearceerde gebieden zoals in het figuur hieronder. De gearceerde gebieden presenteren de gebieden die aangesloten zijn op een restwarmtebron.
 
 [[images/guiresultaten.jpg]]
