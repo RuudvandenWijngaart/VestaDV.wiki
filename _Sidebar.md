@@ -4,7 +4,7 @@
 
 [[A) Algemene Beschrijving]]
 * [[A.1 Functioneel ontwerp en Rekenregels]]
-* [[A.2 Toepassingsgebied en beperkingen]
+* [[A.2 Toepassingsgebied en beperkingen]]
 
 [[B) Installatie instructies]]
 * [[B.1 Installeren van Vesta]]
