@@ -4,6 +4,8 @@ De Vesta MAIS-model Wiki bestaat uit een verzameling van verschillende pagina’
 
 De leercurve van Vesta MAIS is steil wat vraagt om een geduldige leerreis. Je kunt wel al in een korte tijd aan de slag met het afwegen van duurzame verwarmingsalternatieven in de gebouwde omgeving. Wij schatten in dat het 20 tot 30 werkdagen duurt voordat men echt 'meester wordt' in Vesta MAIS. Deze tijdsinschatting is echter sterk afhankelijk van je kennis op het gebied van energie, modelleren en programmeren - het kan ook sneller gaan.
 
+_Houd rekening met het volgende: De afbeeldingen en screenshots in deze Wiki zijn gemaakt met Vesta MAIS versie 3.4. Indien de gebruiker een andere versie van het model gebruikt kunnen de afbeeldingen en screenshots afwijken met het beeld van de gebruiker._
+
 **De Wiki is als volgt opgezet:**
 
 **[[Onderdeel A| A) Algemene beschrijving]]:** Hier wordt ingegaan op de algemene achtergrond van Vesta MAIS: Waarvoor Vesta MAIS is ontworpen en voor welke doeleinden is het wel én niet geschikt.
