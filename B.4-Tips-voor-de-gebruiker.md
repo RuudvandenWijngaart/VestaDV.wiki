@@ -1,4 +1,4 @@
-Vesta is een uitgebreid model en daarom is het handig om soms enkele handigheden toe te passen. Deze handigheden maken het makkelijker om door het model te navigeren, of geven sommige functionaliteiten weer die anders niet bekend waren bij de gebruiker. In dit onderdeel worden deze handigheden kort beschreven.
+Vesta MAIS is een uitgebreid model en daarom is het handig om soms enkele handigheden toe te passen. Deze handigheden maken het makkelijker om door het model te navigeren, of geven sommige functionaliteiten weer die anders niet bekend waren bij de gebruiker. In dit onderdeel worden deze handigheden kort beschreven.
 
 ## Crimson Editor
 
@@ -56,11 +56,11 @@ Indien de geselecteerde datapunten deels oranje zijn gearceerd, worden de oranje
 
 ### Scherpe achtergrondlaag GUI
 
-Met de nieuwe achtergrondkaart binnen Vesta (sinds versie 3.2) is het detailniveau van de achtergrondkaart binnen de GeoDMS GUI hoger geworden. Deze achtergrondkaart kan nog scherper worden wanneer de gebruiker binnen de GUI een laag opent die ruimtelijk getoond kan worden. Wanneer de kaart geladen is kan met de rechtermuisknop op de kaart geklikt worden en vervolgens worden gekozen voor de optie 1:1. Wanneer hiervoor gekozen wordt, zal de kaart nog gedetailleerder worden dan hiervoor.
+Met de nieuwe achtergrondkaart binnen Vesta MAIS (sinds versie 3.2) is het detailniveau van de achtergrondkaart binnen de GeoDMS GUI hoger geworden. Deze achtergrondkaart kan nog scherper worden wanneer de gebruiker binnen de GUI een laag opent die ruimtelijk getoond kan worden. Wanneer de kaart geladen is kan met de rechtermuisknop op de kaart geklikt worden en vervolgens worden gekozen voor de optie 1:1. Wanneer hiervoor gekozen wordt, zal de kaart nog gedetailleerder worden dan hiervoor.
 
 ## Gebruik van GIT
 
-Ten behoeve van eventuele verdere (eigen) ontwikkeling van het Vesta-model kan het nuttig zijn GIT en Github te installeren. Hiermee kan een clone van het project als lokale repository gemaakt worden. Zo behoud je een orginele (zonder zelf gemaakte aanpassingen) versie van het Vesta model op je pc.
+Ten behoeve van eventuele verdere (eigen) ontwikkeling van het Vesta MAIS-model kan het nuttig zijn GIT en Github te installeren. Hiermee kan een clone van het project als lokale repository gemaakt worden. Zo behoud je een orginele (zonder zelf gemaakte aanpassingen) versie van het Vesta MAIS-model op je pc.
 
 Zie: 
 * https://git-scm.com/
