@@ -7,8 +7,8 @@
 * [[A.2 Toepassingsgebied en beperkingen]]
 
 [[B) Installatie instructies]]
-* [[B.1 Installeren van Vesta]]
-* [[B.2 Instellingen Vesta en controle na installatie]]
+* [[B.1 Installeren]]
+* [[B.2 Instellingen aanpassen en controle na installatie]]
 * [[B.3 Problemen]]
 * [[B.4 Tips voor de gebruiker]]
 
