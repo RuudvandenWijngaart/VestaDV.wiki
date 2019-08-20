@@ -1,4 +1,4 @@
-* **Beschrijving:** In de container Units staan alle eenheden gedefinieerd die het Vesta model nodig heeft om de berekeningen correct uit te kunnen voeren.
+* **Beschrijving:** In de container Units staan alle eenheden gedefinieerd die het Vesta MAIS-model nodig heeft om de berekeningen correct uit te kunnen voeren.
 
 * **Locatie:** `/Units/`
 
