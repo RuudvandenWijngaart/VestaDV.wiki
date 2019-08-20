@@ -1,7 +1,7 @@
-# De Vesta configuratiestructuur uitgelicht met de GeoDMS GUI
-Met de informatie over de [[Vesta PD en LD folderstructuur | C.0.1 Vesta PD en LD folderstructuur]] en de [[Vesta SourceData structuur | C.0.2 Vesta SourceData structuur]] in het achterhoofd is het tijd om Vesta te starten. De GeoDMS Graphical User Interface (GUI) kan worden gebruikt om naar de berekeningen van Vesta te kijken, door voor gewenste zichtjaren (2020, 2030, 2040 en 2050) tabellen en kaarten op te vragen. Naast de GUI kan ook gebruik gemaakt worden van een GeoDMS batch tool (zie [[D.1 Doorrekening van een toekomstscenario]]). De GUI is geschikt voor interactief werken ten behoeve van modelinzicht en modelontwikkeling, de batch tool is juist geschikt om (veel) eindresultaten te genereren. 
+## De configuratiestructuur uitgelicht met de GeoDMS GUI
+Met de informatie over de [[Vesta PD en LD folderstructuur | C.0.1 PD en LD folderstructuur]] en de [[Vesta SourceData structuur | C.0.2 SourceData folderstructuur]] in het achterhoofd is het tijd om Vesta te starten. De GeoDMS Graphical User Interface (GUI) kan worden gebruikt om naar de berekeningen van Vesta MAIS te kijken, door voor gewenste zichtjaren (2020, 2030, 2040 en 2050) tabellen en kaarten op te vragen. De GUI is geschikt voor interactief werken ten behoeve van modelinzicht en modelontwikkeling.
 
-Voor meer informatie over het gebruik van de GeoDmsGUI, zie de laatste versie van de gebruikersdocumentatie voor de GUI van de Ruimtescanner, een ander model dat ook in de GeoDms omgeving is geimplementeerd: [[http://www.objectvision.nl/geodms/users-guide/geodms-gui]].
+Voor meer informatie over het gebruik van de GeoDmsGUI, zie de laatste versie van de gebruikersdocumentatie voor de GUI van de Ruimtescanner via de volgende [link](http://www.objectvision.nl/geodms/users-guide/geodms-gui). Ruimtescanner is een ander model dat ook in de GeoDms omgeving is geimplementeerd.
 
 ## Onderdelen van de GeoDMS GUI
 De GeoDMS GUI bestaat uit 4 hoofdonderdelen:
@@ -27,7 +27,7 @@ Op basis van de containers is het dus mogelijk de verschillende stappen in de mo
 
 [[images/Detail_pages.jpg]]
 
-4. **Log.** Deze wordt getoond aan de onderzijde van de GeoDMS GUI. Hier wordt weergegeven welke berekeningen gedaan zijn en met welke berekeningen de GUI op dit moment bezig is. Omdat Vesta met veel en grote databestanden rekent, kunnen berekeningen soms enige tijd kunnen duren (5 minuten is geen uitzondering). 
+4. **Log.** Deze wordt getoond aan de onderzijde van de GeoDMS GUI. Hier wordt weergegeven welke berekeningen gedaan zijn en met welke berekeningen de GUI op dit moment bezig is. Omdat Vesta MAIS met veel en grote databestanden rekent, kunnen berekeningen soms enige tijd kunnen duren (5 minuten is geen uitzondering). 
 
 [[images/Log.jpg]]
 
@@ -48,7 +48,7 @@ In het voorbeeld zien we de volgende iconen:
 * [[images/wiskundig_verzamelteken_icon.jpg]] De berekening van een eenheid aan, er kan geen data worden opgevraagd.
 
 ## Navigeren van de GeoDMS GUI naar de programmacode:
-Vanuit de GUI kan direct geschakeld worden naar de code, mits de DMS Editor goed geconfigureerd is, zie [[B.2 Instellingen Vesta en controle na installatie]] bij External programs. 
+Vanuit de GUI kan direct geschakeld worden naar de code, mits de DMS Editor goed geconfigureerd is, zie [[B.2 Instellingen aanpassen en controle na installatie]] bij External programs. 
 Selecteer een item in de TreeView en activeer de rechtermuisknop optie: ‘Edit Config Source’.
 
 [[images/edit_config_source.jpg]]
@@ -59,7 +59,7 @@ De (Crimson Editor) editor waarmee de code kan worden bekeken en eventueel aange
 
 ## Voorbeelden van relevante GUI tree items
 
-Een belangrijke input voor een Vesta run is het energieprijzenbestand, zie afbeelding hieronder. In dit bestand wordt onderscheid gemaakt naar jaren en verschillende componenten van een elektriciteitsprijs voor verschillende actoren. De data wordt ingelezen uit vier verschillende csv-bestanden in de map `…PD/data`, zoals beschreven in [[C.4.3 Energieprijzen]]. In de uitgangssituatie zijn dit de volgende bestanden:
+Een belangrijke input voor een Vesta MAIS-run is het energieprijzenbestand, zie afbeelding hieronder. In dit bestand wordt onderscheid gemaakt naar jaren en verschillende componenten van een elektriciteitsprijs voor verschillende actoren. De data wordt ingelezen uit vier verschillende csv-bestanden in de map `…PD/data`, zoals beschreven in [[C.4.3 Energieprijzen]]. In de uitgangssituatie zijn dit de volgende bestanden:
 * 20160528_Vesta_energieprijzen_WLO_hoog_Elek (zichtbaar in de afbeelding hieronder)
 * 20160528_Vesta_energieprijzen_WLO_hoog_Gas
 * OverigeKosten
@@ -67,7 +67,7 @@ Een belangrijke input voor een Vesta run is het energieprijzenbestand, zie afbee
 
 [[images/table_GUI.jpg]]
  
-De energievraag per woning wordt bepaald aan de hand van kengetallen voor verschillende woningtypes binnen verschillende bouwjaren. De kengetallen data wordt hieronder weergegeven. De energievraag bestaat uit verschillende componenten zoals ruimteverwarming, warmwater en elektriciteitsvraag. De kengetallen worden in het model toegekend aan de woningen van dat woningtype en bouwjaar uit de BAG. De kengetallen data staat op dezelfde plek als de energieprijzen in de Vesta folder. In de uitgangssituatie zijn dit de volgende bestanden:
+De energievraag per woning wordt bepaald aan de hand van kengetallen voor verschillende woningtypes binnen verschillende bouwjaren. De kengetallen data wordt hieronder weergegeven. De energievraag bestaat uit verschillende componenten zoals ruimteverwarming, warmwater en elektriciteitsvraag. De kengetallen worden in het model toegekend aan de woningen van dat woningtype en bouwjaar uit de BAG. De kengetallen data staat op dezelfde plek als de energieprijzen in de PD folder. In de uitgangssituatie zijn dit de volgende bestanden:
 * 20160707_Woningen_BAG
 * 20160525_Woningen_Nieuwbouw_BAG
 * 20160706_UtilTuin_BAG
@@ -76,12 +76,12 @@ De energievraag per woning wordt bepaald aan de hand van kengetallen voor versch
 
 [[images/table2_GUI.jpg]]
  
-De twee voorbeelden hierboven geven aan op welke plekken verschillende invoerdata te vinden is. In onderstaand voorbeeld wordt een voorbeeldberekening weergegeven. Onderstaande kaart toont de buurten waarin technisch economisch gezien rendabel geothermie-installaties kunnen worden benut in 2020 onder het referentiescenario. Het plaatje laat de ruim 13404 CBS-buurten van Nederland zien waar in de berekening Geothermie gealloceerd wordt. Buurt is op dit moment de basis voor de ruimtelijke opdeling van Vesta ten aanzien van de gebiedsopties (behalve WKO). Dit kan aangepast worden zodat op een ander ruimtelijk schaalniveau gerekend wordt (bijvoorbeeld Postcode4-niveau ruim 4000 gebieden). Het grootste deel van de kaart is wit (een andere gebiedsoptie is hier actief of er wordt teruggevallen op de gas-optie), geothermie wordt dus nog niet heel veel ingezet in dit voorbeeld. In de legenda is te zien dat geothermie in 37 buurten wordt toegepast, dit is 0.28% van de buurten in Nederland. 
+De twee voorbeelden hierboven geven aan op welke plekken verschillende invoerdata te vinden is. In onderstaand voorbeeld wordt een voorbeeldberekening weergegeven. Onderstaande kaart toont de buurten waarin technisch economisch gezien rendabel geothermie-installaties kunnen worden benut in 2020 onder het referentiescenario. Het plaatje laat de ruim 13404 CBS-buurten van Nederland zien waar in de berekening Geothermie gealloceerd wordt. Buurt is op dit moment de basis voor de ruimtelijke opdeling van Vesta MAIS ten aanzien van de gebiedsopties (behalve WKO). Dit kan aangepast worden zodat op een ander ruimtelijk schaalniveau gerekend wordt (bijvoorbeeld Postcode4-niveau ruim 4000 gebieden). Het grootste deel van de kaart is wit (een andere gebiedsoptie is hier actief of er wordt teruggevallen op de gas-optie), geothermie wordt dus nog niet heel veel ingezet in dit voorbeeld. In de legenda is te zien dat geothermie in 37 buurten wordt toegepast, dit is 0.28% van de buurten in Nederland. 
 
 [[images/buurten_GUI.jpg]]
  
-Binnen Vesta wordt onderscheid gemaakt tussen de verschillende actoren in de energieketen. Transacties tussen de verschillende actoren worden geaggregeerd in een ‘grootboek’, naar analogie van een boekhouding. Dit grootboek wordt uitgelegd in [[E) Presentatie van resultaten
-]]. Binnen de Vesta configuratie zijn de resultaten van deze berekeningen op te vragen gedaan onder de containers: 'TussenResultaten' en 'Resultaten', voor alle verschillende zichtjaren.
+Binnen Vesta MAIS wordt onderscheid gemaakt tussen de verschillende actoren in de energieketen. Transacties tussen de verschillende actoren worden geaggregeerd in een ‘grootboek’, naar analogie van een boekhouding. Dit grootboek wordt uitgelegd in [[E) Presentatie van resultaten
+]]. Binnen de Vesta MAIS configuratie zijn de resultaten van deze berekeningen op te vragen gedaan onder de containers: 'TussenResultaten' en 'Resultaten', voor alle verschillende zichtjaren.
  
 Andere belangrijke container-items zijn (voorbeelden voor het zichtjaar 2020):
 
@@ -103,7 +103,7 @@ De Nationale flowtabellen:
 `/Resultaten/StartJaar/InputOutput/NL/All/CO2/matrix/Table`
 
 ## Highlights / synthese
-Zoals besproken kan de GeoDMS GUI gebruikt worden om de (tussen)resultaten te bekijken van elke rekenstap binnen Vesta. De GeoDMS GUI is daarmee een manier om inzicht te krijgen in het rekenmodel, waarbij de resultaten van alle tussenstappen om te komen tot het eindresultaat (zoals berekend in de [[batch procedure|D.2 Rekenen met de batch procedure]]) in te zien zijn. Hierbij is het mogelijk om de berekeningen te bekijken op individueel niveau waar deze op dit niveau berekend worden, daarnaast is het mogelijk om kaarten te laten zien van data met een ruimtelijk component.
+Zoals besproken kan de GeoDMS GUI gebruikt worden om de (tussen)resultaten te bekijken van elke rekenstap binnen Vesta MAIS. De GeoDMS GUI is daarmee een manier om inzicht te krijgen in het rekenmodel, waarbij de resultaten van alle tussenstappen om te komen tot het eindresultaat (zoals berekend in de [[batch procedure|D.2 Rekenen met de batch procedure]]) in te zien zijn. Hierbij is het mogelijk om de berekeningen te bekijken op individueel niveau waar deze op dit niveau berekend worden, daarnaast is het mogelijk om kaarten te laten zien van data met een ruimtelijk component.
 
-De GeoDMS software is voor veel gebruikers een nieuw programma en om snel aan de slag te kunnen met de GeoDMS software zijn de belangrijkste componenten van dit programma toegelicht op deze pagina. Daarnaast wordt hier beschreven wat de relatie is tussen de GeoDMS software en de Crimson Editor, waarbij de Crimson Editor wordt gebruikt om in de code van Vesta aan te passen of in te zien. Vanwege de grote hoeveelheid data is de GUI soms wat onoverzichtelijk, maar binnen de GUI staan de mappen altijd in de volgorde waarin deze meegenomen worden in de berekening. Dus een map die verder naar beneden staat wordt ook later ingelezen/berekend binnen Vesta. Om u verder op weg te helpen wordt de betekenis en inhoud van verscheidene Tree Items in de pagina's van Onderdeel C1 tot C10 nader toegelicht. Hiervoor volgt de Model Wiki de configuratiestructuur van het Vesta model.
+De GeoDMS software is voor veel gebruikers een nieuw programma en om snel aan de slag te kunnen met de GeoDMS software zijn de belangrijkste componenten van dit programma toegelicht op deze pagina. Daarnaast wordt hier beschreven wat de relatie is tussen de GeoDMS software en de Crimson Editor, waarbij de Crimson Editor wordt gebruikt om in de code van Vesta MAIS aan te passen of in te zien. Vanwege de grote hoeveelheid data is de GUI soms wat onoverzichtelijk, maar binnen de GUI staan de mappen altijd in de volgorde waarin deze meegenomen worden in de berekening. Dus een map die verder naar beneden staat wordt ook later ingelezen/berekend binnen Vesta MAIS. Om u verder op weg te helpen wordt de betekenis en inhoud van verscheidene Tree Items in de pagina's van Onderdeel C1 tot C10 nader toegelicht. Hiervoor volgt de Model Wiki de configuratiestructuur van het Vesta MAIS-model.
 
