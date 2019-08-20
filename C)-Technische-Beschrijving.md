@@ -3,7 +3,7 @@ Onderdeel C beslaat de Technische Beschrijving van het Vesta MAIS, of in andere 
 **Onderdeel C onderverdeeld als volgt:**
 
 * In het onderdeel [[C.0 Structuren]] wordt allereerst uitgelegd middels welke 'structuren' Vesta MAIS is ingedeeld.
-* Vervolgens worden in de onderdelen C.1 t/m C.10 aan de hand van de [[container configuratie | C.0.3 Configuratiestructuur]] van Vesta MAIS de modelstructuur in detail besproken:
+* Vervolgens worden in de onderdelen C.1 t/m C.10 aan de hand van de [[container configuratie | C.0.3 Configuratiestructuur en de GUI]] van Vesta MAIS de modelstructuur in detail besproken:
 
     * [[C.1 Units]]
     * [[C.2 Geography]]
