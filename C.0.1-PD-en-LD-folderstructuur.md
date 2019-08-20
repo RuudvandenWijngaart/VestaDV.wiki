@@ -23,11 +23,9 @@ De opzet van de mappen in de clone is hetzelfde als binnen de master versie en e
 6. **py**: code om Vesta MAIS-resultaten samen te voegen ten behoeve van bijvoorbeeld verdere verwerking in Excel.
 
 7. **Runs**: De rekenregels voor het model staan binnen de model map, de run-specifieke instellingen worden vastgesteld in aparte .dms bestanden. Deze .dms bestanden staan in de map ‘Runs’, waarbij een run wordt vastgesteld op basis van drie verschillende bestanden. Dit zijn de volgende bestanden:
-* Runfile, bijvoorbeeld "Referentie.dms"
-* De basisinstellingen, standaard te vinden in "Basis.dms" in de map 'DefaultSettings'
-* De basisinstellingen voor toekomstige jaren, standaard te vinden in "Toekomst.dms" in de map 'DefaultSettings'
-
-Gecombineerd bepalen deze dms-bestanden de belangrijkste instellingen voor een scenario, deze worden verder beschreven in [[C.4.4 DefaultInstellingen]] en [[C.4.5 SpecifiekeInstellingen]].
+   * Runfile, bijvoorbeeld "Referentie.dms"
+   * De basisinstellingen, standaard te vinden in "Basis.dms" in de map 'DefaultSettings'
+   * De basisinstellingen voor toekomstige jaren, standaard te vinden in "Toekomst.dms" in de map 'DefaultSettings'
 
 ## LocalData Directory (%localDataDir%)
 Bij Vesta MAIS doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta MAIS een folder nodig om de tussenresultaten op te slaan, LD (**L**ocal **D**ata) dir genoemd. Deze tussenresultaten worden, afhankelijk van de instellingen in de code, wel of niet bewaard.
