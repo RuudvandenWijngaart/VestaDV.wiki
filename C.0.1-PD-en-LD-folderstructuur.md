@@ -27,7 +27,7 @@ De opzet van de mappen in de clone is hetzelfde als binnen de master versie en e
    * De basisinstellingen, standaard te vinden in "Basis.dms" in de map 'DefaultSettings'
    * De basisinstellingen voor toekomstige jaren, standaard te vinden in "Toekomst.dms" in de map 'DefaultSettings'
 
-## LocalData Directory (%localDataDir%)
-Bij Vesta MAIS doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta MAIS een folder nodig om de tussenresultaten op te slaan, LD (**L**ocal **D**ata) dir genoemd. Deze tussenresultaten worden, afhankelijk van de instellingen in de code, wel of niet bewaard.
+## LocalData Directory
+Bij Vesta MAIS doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta MAIS een folder nodig om de tussenresultaten op te slaan, LD (**L**ocal **D**ata) dir genoemd. Deze tussenresultaten worden, afhankelijk van de instellingen in de code, wel of niet bewaard. In de code van Vesta MAIS en de GUI wordt de folder aangeroepen als `%localDataDir%`.
 
 Ook de logfile van de runs wordt opgeslagen binnen deze mapstructuur (..\LD\VestaDV-master\log). De logfile is van belang om eventuele problemen tijdens het runnen te kunnen opsporen (zoek op term error of/en warning). Aan de logfile wordt alleen tekst toegevoegd, verwijder deze logfile eventueel om met een schone lei verder te gaan.
