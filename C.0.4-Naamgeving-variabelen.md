@@ -1,4 +1,4 @@
-Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig terugkomt in de code van het model. Deze pagina is bedoeld als naslagwerk.
+Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig terugkomt om variabelen te duiden in de code van het model. Deze pagina is bedoeld als naslagwerk.
 
 *Nota bene: Het overzicht is op dit moment nog niet volledig en daarom nog in ontwikkeling.*
 
