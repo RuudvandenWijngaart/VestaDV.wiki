@@ -1,8 +1,8 @@
 De volgende hoofdfolders, ook wel directories genoemd, worden door Vesta MAIS benoemd en gebruikt:
 
-## Project Directory (%projDir%)
+## Project Directory
 
-De Project Directory, ookwel PD genoemd, bevat de data van het model die nodig zijn om de berekeningen uit te voeren. Vesta MAIS staat op Github (https://github.com/RuudvandenWijngaart/VestaDV), een platform dat de mogelijkheid biedt om op een transparante manier toegang te verschaffen tot verschillende open-source toepassingen. In het geval van Vesta MAIS wordt het gebruikt om het model voor iedereen toegankelijk te maken. De PBL versie van Vesta MAIS wordt op Github aangeduid als de ‘master’ versie, dit is de productieversie van Vesta. Het is voor de gebruiker ook mogelijk om verder te gaan met de ontwikkeling (uitvoeren van runs, parameters wijzigen) van het model in een zogeheten ‘clone’. Dit is een exacte kopie van de master versie. Echter, het geeft de eigenaar de mogelijkheid wijzigingen aan te brengen in de clone die geen invloed hebben op de master versie. 
+De Project Directory, ook wel PD genoemd, bevat de data van het model die nodig zijn om de berekeningen uit te voeren. In de code van Vesta MAIS wordt de folder aangeroepen als `%projDir%`. Vesta MAIS staat op Github (https://github.com/RuudvandenWijngaart/VestaDV), een platform dat de mogelijkheid biedt om op een transparante manier toegang te verschaffen tot verschillende open-source toepassingen. In het geval van Vesta MAIS wordt het gebruikt om het model voor iedereen toegankelijk te maken. De PBL versie van Vesta MAIS wordt op Github aangeduid als de ‘master’ versie, dit is de productieversie van Vesta. Het is voor de gebruiker ook mogelijk om verder te gaan met de ontwikkeling (uitvoeren van runs, parameters wijzigen) van het model in een zogeheten ‘clone’. Dit is een exacte kopie van de master versie. Echter, het geeft de eigenaar de mogelijkheid wijzigingen aan te brengen in de clone die geen invloed hebben op de master versie. 
 
 [[images/screendump_github_vestadv.jpg]]  
   
