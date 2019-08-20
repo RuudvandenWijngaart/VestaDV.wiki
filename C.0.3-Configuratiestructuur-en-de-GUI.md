@@ -1,6 +1,8 @@
 ## De configuratiestructuur uitgelicht met de GeoDMS GUI
-Met de informatie over de [[Vesta PD en LD folderstructuur | C.0.1 PD en LD folderstructuur]] en de [[Vesta SourceData structuur | C.0.2 SourceData folderstructuur]] in het achterhoofd is het tijd om Vesta te starten. De GeoDMS Graphical User Interface (GUI) kan worden gebruikt om naar de berekeningen van Vesta MAIS te kijken, door voor gewenste zichtjaren (2020, 2030, 2040 en 2050) tabellen en kaarten op te vragen. De GUI is geschikt voor interactief werken ten behoeve van modelinzicht en modelontwikkeling.
+Met de informatie over de [[Vesta PD en LD folderstructuur | C.0.1 PD en LD folderstructuur]] en de [[Vesta SourceData structuur | C.0.2 SourceData folderstructuur]] in het achterhoofd is het tijd om Vesta te starten. De GeoDMS Graphical User Interface (GUI) kan worden gebruikt om naar de berekeningen van Vesta MAIS te kijken, door voor gewenste zichtjaren (2020, 2030, 2040 en 2050) tabellen en kaarten op te vragen. De GUI is geschikt voor interactief werken ten behoeve van modelinzicht en modelontwikkeling. 
 
+Met de GUI kan genavigeerd worden door de configuratiestructuur van Vesta MAIS. Dit onderdeel legt uit hoe de GUI werkt. Onderdelen C.1 t/m C.10 behandelen de verschillende containers in Vesta MAIS waarnaar de gebruiker kan navigeren. 
+ 
 Voor meer informatie over het gebruik van de GeoDmsGUI, zie de laatste versie van de gebruikersdocumentatie voor de GUI van de Ruimtescanner via de volgende [link](http://www.objectvision.nl/geodms/users-guide/geodms-gui). Ruimtescanner is een ander model dat ook in de GeoDms omgeving is geimplementeerd.
 
 ## Onderdelen van de GeoDMS GUI
