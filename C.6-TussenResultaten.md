@@ -1,4 +1,4 @@
-* **Beschrijving:** In de container TussenResultaten start het model met het rekenen aan verduurzaming van de gebouwde omgeving. Per zichtjaar, worden de verschillende outputindicatoren zoals deze zijn opgesteld in de rekenschema's hier weergegeven. Het betreft tussenresultaten, omdat de resultaten hier nog niet zijn geaggregeerd tot de niveau's van de [[standaardrapportages|E) Presentatie van resultaten]] die men met een [[batch-run|D.2 Rekenen met de batch procedure]] uit het model kan verkrijgen.
+* **Beschrijving:** In de container TussenResultaten start het model met het rekenen aan verduurzaming van de gebouwde omgeving. Per zichtjaar, worden de verschillende outputindicatoren zoals deze zijn opgesteld in de rekenschema's hier weergegeven. Het betreft tussenresultaten, omdat de resultaten hier nog niet zijn geaggregeerd tot de niveau's van de [[standaardrapportages|E) Presentatie van resultaten]] die men met een [[batch-run|D.3 Resultaten genereren met batch procedure]] uit het model kan verkrijgen.
 
 * **Locatie:** `/TussenResultaten/`
 
@@ -15,4 +15,4 @@ Toegekende gebiedsoptie per buurt: `/TussenResultaten/J2020/StateNaAllocatie/Geb
 
 Toegekende gebiedsoptie per object (BAG): `/TussenResultaten/J2020/Allocatie/BestaandeWoning/PlanRegioWarmteAllocatie`
 
-Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te intrepeteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[C.0.4 Vesta glossary]]. Indien de afkorting niet te vinden kijk in onderdeel [[B.4 Tips voor de gebruiker]] voor handigheden met het achterhalen van de betekenis van variabelen.
+Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te intrepeteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[C.0.4 Naamgeving variabelen]]. Indien de afkorting niet te vinden kijk in onderdeel [[B.4 Tips voor de gebruiker]] voor handigheden met het achterhalen van de betekenis van variabelen.
