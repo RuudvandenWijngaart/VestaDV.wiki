@@ -1,5 +1,0 @@
-Het Vesta model kent drie structuren die van belang zijn om goed te begrijpen:
-* **[[C.0.1 Vesta PD en LD folderstructuur]]:** PD staat voor 'Project Directory' en LD staat voor 'LocalData Directory'. In de Project Directory vindt men de programmacode van het model. Daarnaast zijn hier ook verscheidene databestanden en overige relevante bestanden te vinden. In de Local Directory worden tussenberekeningen en eindresultaten van een modeldoorrekening opgeslagen.
-* **[[C.0.2 Vesta SourceData structuur]]:** SourceData, veelal ook in het kort 'SD', betreft het leeuwendeel van de invoerdata van het Vesta model. Deze data is geordend in een aantal mappen welke in dit onderdeel nader worden beschreven.
-* **[[C.0.3 Vesta configuratiestructuur en de GUI]]:** De configuratiestructuur is de wijze waarop de GeoDMS GUI de programmacode van het model 'leest'. In dit onderdeel leest u hoe dit in zijn werk gaat in de GeoDMS.
-* **[[C.0.4 Vesta glossary]]:** Dit onderdeel geeft een overzicht van afkortingen en terminologie die veelvuldig terugkomt in de code van de containers in het model.
