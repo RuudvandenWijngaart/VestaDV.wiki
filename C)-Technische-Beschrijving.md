@@ -1,9 +1,9 @@
-Onderdeel C beslaat de Technische Beschrijving van het Vesta model, of in andere woorden, de modeltechnische handleiding voor modelleurs. 
+Onderdeel C beslaat de Technische Beschrijving van het Vesta MAIS, of in andere woorden, de modeltechnische handleiding voor modelleurs. 
 
 **Onderdeel C onderverdeeld als volgt:**
 
-* In het onderdeel [[C.0 Vesta structuren]] wordt allereerst uitgelegd middels welke 'structuren' het Vesta model is ingedeeld.
-* Vervolgens worden in de onderdelen C.1 t/m C.10 aan de hand van de [[container configuratie | C.0.3 Vesta configuratiestructuur en de GUI]] van het Vesta model de modelstructuur besproken:
+* In het onderdeel [[C.0 Structuren]] wordt allereerst uitgelegd middels welke 'structuren' Vesta MAIS is ingedeeld.
+* Vervolgens worden in de onderdelen C.1 t/m C.10 aan de hand van de [[container configuratie | C.0.3 Configuratiestructuur]] van Vesta MAIS de modelstructuur in detail besproken:
 
     * [[C.1 Units]]
     * [[C.2 Geography]]
@@ -16,5 +16,5 @@ Onderdeel C beslaat de Technische Beschrijving van het Vesta model, of in andere
     * [[C.9 ExportSettings]]
     * [[C.10 Desktops]]
 
-Onderdeel C is bedoeld als naslagwerk voor modelleurs. Het is een 'levend' document dat wordt uitgebreid en ge-update naar gelang er updates zijn aan het Vesta model. Goed om te vermelden is dat de structuur van onderdeel C overeen komt met de structuur van het model. Deze keuze is bewust omdat het hiermee gemakkelijk wordt om te navigeren van de Wiki naar de GUI. 
+Onderdeel C is bedoeld als naslagwerk voor modelleurs. Het is een 'levend' document dat wordt uitgebreid en ge-update naar gelang er updates zijn aan het Vesta MAIS-model. Goed om te benadrukken is dat de structuur van onderdeel C overeen komt met de structuur van het model waarin genavigeerd kan worden met de GUI. Deze keuze is bewust omdat het hiermee gemakkelijk wordt om te navigeren en schakelen van de Wiki naar de GUI. 
 
