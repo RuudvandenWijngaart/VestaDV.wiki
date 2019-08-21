@@ -1,9 +1,9 @@
 Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker [[toekomstscenario’s heeft gedefineerd middels runfiles | D.1 Doorrekening van een toekomstscenario]] en deze data nu wil omzetten in analyseerbare resultaten. 
 
-Belangrijk om hierbij te vermelden is dat de stappen die op deze pagina worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
+Belangrijk om hierbij te vermelden is dat de stappen die op deze pagina worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta MAIS is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
 
 ## Stappenplan
-In de map 'Runs' (locatie: `C:\Vesta\PD\VestaDV-master\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals gedefineerd in onderdeel [[D.1 Doorrekening van een toekomstscenario]]. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd.
+In de map 'Runs' (locatie: `C:\Vesta\PD\VestaDV-master\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals gedefineerd in onderdeel [[D.1 Doorrekening van een toekomstscenario]]. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta MAIS te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd.
 
 Hiervoor moeten een aantal stappen worden doorlopen:
 
@@ -16,7 +16,7 @@ _Voorbeeld van RunList.bat geopend in notepad._
 
 **3.** Als alle namen goed overgenomen zijn dan moet de gebruiker het bestand opslaan onder dezelfde naam (Runlist.bat)
 
-**4.** Open RunAll.bat in een editor (crimson) en pas het pad naar de LD-folder aan (bijvoorbeeld van `C:\LD` naar `C:\Vesta\LD` indien wordt aangehouden aan de eerste voorgestelde paden).
+**4.** Open RunAll.bat in een editor (crimson) en pas het pad naar de LD-folder aan zoals zelf is ingesteld door de gebruiker (bijvoorbeeld van `C:\LD` naar `C:\Vesta\LD` indien wordt aangehouden aan de eerste voorgestelde paden in onderdeel [[B.2 Installatie]]).
 
 [[images/runAll_bat.jpg]]
 _Aanpassen van het pad naar LD in RunAll.bat in een editor._
