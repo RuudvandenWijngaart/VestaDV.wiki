@@ -16,7 +16,7 @@ _Voorbeeld van RunList.bat geopend in notepad._
 
 **3.** Als alle namen goed overgenomen zijn dan moet de gebruiker het bestand opslaan onder dezelfde naam (Runlist.bat)
 
-**4.** Open RunAll.bat in een editor (crimson) en pas het pad naar de LD-folder aan zoals zelf is ingesteld door de gebruiker (bijvoorbeeld van `C:\LD` naar `C:\Vesta\LD` indien wordt aangehouden aan de eerste voorgestelde paden in onderdeel [[B.2 Installeren]]).
+**4.** Open RunAll.bat in een editor (crimson) en pas het pad naar de LD-folder aan zoals zelf is ingesteld door de gebruiker (bijvoorbeeld van `C:\LD` naar `C:\Vesta\LD` indien wordt aangehouden aan de eerste voorgestelde paden in onderdeel [[B.1 Installeren]]).
 
 [[images/runAll_bat.jpg]]
 _Aanpassen van het pad naar LD in RunAll.bat in een editor._
