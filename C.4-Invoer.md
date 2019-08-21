@@ -7,7 +7,7 @@
 ## Invoerdata
 Vesta MAIS maakt gebruik van verschillende invoerdata, waarbij het gaat om zowel [[ruimtelijke data|C.4.1 RuimtelijkeData]], zoals bijvoorbeeld de [[BAG|C.4.1 RuimtelijkeData##BAG]] en de ruimtelijke ontwikkeling van de gebouwde omgeving, als niet-ruimtelijke data, zoals [[(energie) kengetallen|C.4.2 Kengetallen]] en [[energieprijzen|C.4.3 Energieprijzen]]. 
 
-De genoemde data invoerbestanden kunnen op twee verschillende plekken terugkomen binnen de Vesta MAIS directory structuur. Zoals beschreven in [[C.0 Structuren]] zijn een aantal kengetallenbestanden terug te vinden in de Project directory, specifiek `Vesta\PD\VestaDV-master\data` en het grootste gedeelte van de data invoerbestanden, waaronder de ruimtelijke bestanden, in de SourceData directory `\Vesta\SourceData34`.
+De genoemde data invoerbestanden kunnen op twee verschillende plekken terugkomen binnen de Vesta MAIS directory structuur. Zoals beschreven in [[C.0 Structuren]] zijn een aantal kengetallenbestanden terug te vinden in de Project directory, specifiek `%ProjDataDir%\data` en het grootste gedeelte van de data invoerbestanden, waaronder de ruimtelijke bestanden, in de SourceData directory: `%SourceDataDir%`.
 
 De verschillende invoerbestanden worden op eenzelfde manier beschreven, waarbij de volgende opzet is gehanteerd:
 -	Opzet bestand(en): Hier wordt een algemene beschrijving gegeven van hoe de gebruiker het bestand moet lezen. Dus wat wordt bijvoorbeeld bedoeld met de verschillende sheets en wat wordt er beschreven in elke sheet. 
