@@ -1,4 +1,5 @@
-# Merge-batch files
+**_Disclaimer: In verband met recente updates is mogelijk dat bepaalde stappen niet juist werken. Dit wordt zo snel mogelijk geupdatet._**
+
 ## Wat doen de merge-batch files
 Met het uitvoeren van een (batch) run (/Resultaten/Exports/GenerateAllIndicatoren) wordt een grote hoeveelheid bestanden weggeschreven in de resultaatmappen (`C:\Vesta\LD\%ProjDataDir%\_runnaam_\`). Op basis van deze diversiteit aan bestanden is het moeilijk om een analyse van deze run in zijn geheel te maken. Om deze analyse uit te voeren is het noodzakelijk om de gegevens voor de modeljaren achter elkaar te zetten. Daarnaast is het interessant om verschillende runs te vergelijken op basis van de ontwikkeling over de tijd.
 
@@ -7,7 +8,7 @@ Het is mogelijk om de resultaten (/Resultaten/Exports/GenerateAllIndicatoren) ha
 Om de merge-batch files te gebruiken moeten er verschillende stappen worden doorlopen, welke uiteindelijk resulteren in 11 csv-bestanden. Deze csv-bestanden bevatten verschillende soorten Vesta output, zoals bijv. kosten per actor, energiestromen of het aantal huizen met zon-PV. Maar elk van deze csv-bestanden is geordend naar run & jaar. Dus voor run 1 worden eerst de gegevens van de jaren 2010, 2020, 2030, 2040 en 2050 weggeschreven en daarna hetzelfde voor run 2, 3, 4 en 5.
 
 ## Hoe werken de merge-batch files
-De merge-files zijn i.t.t. Vesta geprogrammeerd in python, en het is daarom noodzakelijk om python te installeren. De stappen om python te installeren zijn beschreven in [[B.1 Installeren van Vesta]]. 
+De merge-files zijn i.t.t. Vesta geprogrammeerd in python, en het is daarom noodzakelijk om python te installeren. De stappen om python te installeren zijn beschreven in [[B.1 Installeren]]. 
 
 ### Aanmaken van een environment variabele
 Met python geïnstalleerd is het mogelijk om de merge-batch files te gaan gebruiken. Om deze merge-batch files te kunnen draaien dient er een zogenaamde environment variabele aan het windows systeem te worden toegevoegd. Hiervoor moeten de volgende stappen worden ondernomen (dit voorbeeld gaat uit van een windows 10-systeem):
