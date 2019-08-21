@@ -1,4 +1,4 @@
-**_Disclaimer: In verband met recente updates is mogelijk dat bepaalde stappen niet juist werken. Dit wordt zo snel mogelijk geupdatet._**
+**_Disclaimer: In verband met recente updates is het mogelijk dat bepaalde stappen niet juist werken. Dit wordt binnenkort geupdatet._**
 
 ## Wat doen de merge-batch files
 Met het uitvoeren van een (batch) run (/Resultaten/Exports/GenerateAllIndicatoren) wordt een grote hoeveelheid bestanden weggeschreven in de resultaatmappen (`C:\Vesta\LD\%ProjDataDir%\_runnaam_\`). Op basis van deze diversiteit aan bestanden is het moeilijk om een analyse van deze run in zijn geheel te maken. Om deze analyse uit te voeren is het noodzakelijk om de gegevens voor de modeljaren achter elkaar te zetten. Daarnaast is het interessant om verschillende runs te vergelijken op basis van de ontwikkeling over de tijd.
