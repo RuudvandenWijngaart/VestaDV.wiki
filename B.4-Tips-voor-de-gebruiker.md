@@ -23,7 +23,7 @@ Het is mogelijk om binnen Crimson Editor te zoeken in alle verschillende dms-fil
 -	Wanneer de gebruiker in alle dms-files wil zoeken dan moet het vakje ‘Look in subfolders’ aangevinkt worden
 
 ### Achterhalen van betekenis variabelen
-Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te intrepeteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[C.0.4 Vesta glossary]]. Indien de afkorting niet te vinden is wordt aangeraden om de variabele op te zoeken in de code. Dit kan door  de resultaten in de GUI te selecteren en Ctrl+E te klikken om de Crimson Editor te openen. De code wordt geopend op de plaats waar de variabele wordt berekend. Aan de hand van de berekening is af te leiden wat de afgekorte variabele betekent en in welke eenheid het wordt gepresenteerd.
+Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te intrepeteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[C.0.4 Naamgeving variabelen]]. Indien de afkorting niet te vinden is wordt aangeraden om de variabele op te zoeken in de code. Dit kan door de resultaten in de GUI te selecteren en Ctrl+E te klikken om de Crimson Editor te openen. De code wordt geopend op de plaats waar de variabele wordt berekend. Aan de hand van de berekening is vaak af te leiden wat de afgekorte variabele betekent en in welke eenheid het wordt gepresenteerd.
 
 ## GUI
 
