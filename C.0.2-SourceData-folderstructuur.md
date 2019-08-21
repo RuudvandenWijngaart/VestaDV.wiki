@@ -1,5 +1,7 @@
 ## SourceData Directory
-De SoureData folder, ook wel SD genoemd, wordt gebruikt voor (grote) (GIS-) bronbestanden die meestal niet door de gebruiker gewijzigd worden (eventueel wel geupdate). Denk hierbij aan de BAG (Basisregistraties Adressen en gebouwen ), de geothermie contour en de ruimtelijke verspreiding van puntbronnen. De SourceData folder wordt in de GUI en code van Vesta MAIS aangeroepen als `%sourceDataDir%` of als `%sourceDataProjDir%`. De folder is opgedeeld in de volgende subfolders:
+De SoureData folder, ook wel SD genoemd, wordt gebruikt voor (grote) (GIS-) bronbestanden die meestal niet door de gebruiker gewijzigd worden (eventueel wel geupdate). Denk hierbij aan de BAG (Basisregistraties Adressen en gebouwen ), de geothermie contour en de ruimtelijke verspreiding van puntbronnen. De SourceData folder wordt in de GUI en code van Vesta MAIS aangeroepen als `%sourceDataDir%` of als `%sourceDataProjDir%`. Wanneer de gebruiker precies dezelfde installatie instructies gevolgd heeft als in onderdeel [[B.1 Installeren]] wordt met `%SourceDataDir%` dus het volgende pad aangeroepen op je computer: `C:\Vesta\SourceData34\Vesta\`.
+
+De folder is opgedeeld in de volgende subfolders:
 
 1. **aanbod**: de ruimtelijke data aangaande de gebiedsmaatregelen betreffende het aanbod van energie: de puntbronnen, WKO en de geothermie in het shp-bestandsformaat (een veel gebruikt en open GIS-formaat). Ook de ligging van de gasleidingen van Stedin (Utrecht, Zuid-Holland, deel Friesland) is in deze folder opgenomen en dient enkel ter referentie.
 
