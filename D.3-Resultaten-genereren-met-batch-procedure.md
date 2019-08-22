@@ -3,11 +3,11 @@ Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resulta
 Belangrijk om hierbij te vermelden is dat de stappen die op deze pagina worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta MAIS is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
 
 ## Stappenplan
-In de map 'Runs' (locatie: `C:\Vesta\PD\VestaDV-master\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals gedefineerd in onderdeel [[D.1 Doorrekening van een toekomstscenario]]. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta MAIS te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd.
+In de map 'Runs' (locatie: `%ProjDataDir%\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals gedefineerd in onderdeel [[D.1 Doorrekening van een toekomstscenario]]. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta MAIS te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd.
 
 Hiervoor moeten een aantal stappen worden doorlopen:
 
-**1.** De gebruiker klikt met de rechtermuisknop in de windows verkenner op het bestand **RunList.bat** (locatie: `C:\Vesta\PD\VestaDV-master\batch\`), waarbij in het oppopmenu de knop 'Edit file' aangeklikt moet worden. Hiermee wordt een editor geopend (bijvoorbeeld notepad, afhankelijk van de bestandsassociatie met de bat-extensie) met daarin enkele regels tekst. De regels vertegenwoordigen de namen van de runs welke worden gedraaid.
+**1.** De gebruiker klikt met de rechtermuisknop in de windows verkenner op het bestand **RunList.bat** (locatie: `%ProjDataDir%\batch\`), waarbij in het oppopmenu de knop 'Edit file' aangeklikt moet worden. Hiermee wordt een editor geopend (bijvoorbeeld notepad, afhankelijk van de bestandsassociatie met de bat-extensie) met daarin enkele regels tekst. De regels vertegenwoordigen de namen van de runs welke worden gedraaid.
 
 [[images/bat_bestand_runs.jpg]]
 _Voorbeeld van RunList.bat geopend in notepad._
@@ -32,11 +32,11 @@ _Voorbeeld van RunAll.bat geactiveerd in Command Prompt (cmd.exe)._
 [[images/melding_removing_calccache_bij_bat.jpg]]  
 _Voorbeeld melding Removing CalcCache._
 
-**6.** Na verloop van tijd zullen de resultaten worden opgeslagen in de Local Data directory onder `C:\Vesta\LD\%ProjDataDir%\_runnaam_\`. Hier kunnen de resultaten bekeken worden.
+**6.** Na verloop van tijd zullen de resultaten worden opgeslagen in de Local Data directory onder `%LocalDataDir%\_runnaam_\`. Hier kunnen de resultaten bekeken worden.
 
 Wanneer het model klaar is met het berekenen van de 1e run, dan gaat deze verder met de 2e run mocht deze gespecificeerd zijn. Op dit moment is het mogelijk om maximaal 5 runs op te nemen in de Runlijst (Runlist.bat). De reden hiervoor is dat in de verwerking nu ook 5 scenario's worden gebruikt en het hierdoor goed op elkaar aansluit.
 
-Het eindresultaat van deze stap kunnen dus 5 mappen met resultaten zijn in de map 'Runs' `C:\Vesta\LD\%ProjDataDir%`. De 5 mappen staan hierbij voor de mogelijke 5 runs samengesteld door de gebruiker.
+Het eindresultaat van deze stap kunnen dus 5 mappen zijn met resultaten zijn map 'Runs' `%LocalDataDir%\Runs\`. De 5 mappen staan hierbij voor de mogelijke 5 runs samengesteld door de gebruiker.
 
 Bij het veelvuldig draaien van runs kan het handig zijn om enige kennis te bezitten van de functie en werking van de Local Data (LD) map en de CalcCache daarin waarin (tussen)resultaten worden opgeslagen. Bij foutmeldingen in het MS-DOS scherm kan het soms noodzakelijk zijn de folders in deze Local Data map geheel te wissen. Het verwijderen van de LD-map verdient bij voorkeur plaats te vinden door middel van de toetsencombinatie SHIFT DELETE. Dit voorkomt dat een grote hoeveelheid bestanden in de prullenbak (recycle bin) belanden en schijfruimte vragen. Voor meer info, zie de volgende [link](http://www.objectvision.nl/geodms/calccache-guide).
 
