@@ -1,7 +1,7 @@
 **_Disclaimer: In verband met recente updates is het mogelijk dat bepaalde stappen niet juist werken. Dit wordt binnenkort geupdatet._**
 
 ## Wat doen de merge-batch files
-Met het uitvoeren van een (batch) run (/Resultaten/Exports/GenerateAllIndicatoren) wordt een grote hoeveelheid bestanden weggeschreven in de resultaatmappen (`C:\Vesta\LD\%ProjDataDir%\_runnaam_\`). Op basis van deze diversiteit aan bestanden is het moeilijk om een analyse van deze run in zijn geheel te maken. Om deze analyse uit te voeren is het noodzakelijk om de gegevens voor de modeljaren achter elkaar te zetten. Daarnaast is het interessant om verschillende runs te vergelijken op basis van de ontwikkeling over de tijd.
+Met het uitvoeren van een (batch) run (/Resultaten/Exports/GenerateAllIndicatoren) wordt een grote hoeveelheid bestanden weggeschreven in de resultaatmappen (`%LocalDataDir%\Results\`). Op basis van deze diversiteit aan bestanden is het moeilijk om een analyse van deze run in zijn geheel te maken. Om deze analyse uit te voeren is het noodzakelijk om de gegevens voor de modeljaren achter elkaar te zetten. Daarnaast is het interessant om verschillende runs te vergelijken op basis van de ontwikkeling over de tijd.
 
 Het is mogelijk om de resultaten (/Resultaten/Exports/GenerateAllIndicatoren) handmatig te kopiëren en onder elkaar te plakken, maar om het handwerk te beperken zijn de merge-batch files ontworpen.  De merge-batch files zorgen ervoor dat de resultaten van alle jaren en alle runs achter elkaar komen te staan. Dit maakt het makkelijker in de vervolgstappen om de geordende resultaten in de Flowtabel en het Grootboek te plakken (zie [[E.2 Verwerking Resultaten in Excel]]. Hierbij kunnen er maximaal 5 runs gecombineerd worden met de merge-batch files. 
 
@@ -35,7 +35,7 @@ Met python geïnstalleerd is het mogelijk om de merge-batch files te gaan gebrui
   
 
 ### Aanpassen van merge_all.bat
-Het merge_all.bat bestand is te vinden in `C:\Vesta\%ProjDataDir%\py`. Voordat het samenvoegen daadwerkelijk kan plaatsvinden dient het bestand merge_all.bat (eventueel) aangepast te worden. In het merge bestand wordt opgegeven welke runfiles (lees scenario's) worden samengevoegd. Hieronder is een voorbeeld te zien van deze file met twee actieve runs, waarbij de runs nu de volgende namen hebben: 
+Het merge_all.bat bestand is te vinden in `%ProjDataDir%\py`. Voordat het samenvoegen daadwerkelijk kan plaatsvinden dient het bestand merge_all.bat (eventueel) aangepast te worden. In het merge bestand wordt opgegeven welke runfiles (lees scenario's) worden samengevoegd. Hieronder is een voorbeeld te zien van deze file met twee actieve runs, waarbij de runs nu de volgende namen hebben: 
   
 * Referentie  
 * Verhoging50cent
@@ -46,7 +46,7 @@ Om het bestand merge_all.bat eventueel aan te passen dienen de volgende stappen 
 
 **1.** Klik met de rechtermuisknop op het bestand 'merge_all.bat' en selecteer dan 'Edit'.
 
-**2.** Zorg dat op regel 3 vesta_root juist staat. Dit moet het pad zijn waar de resultaten zijn opgeslagen: `C:\Vesta\LD\%ProjDataDir%`.
+**2.** Zorg dat op regel 3 vesta_root juist staat. Dit moet het pad zijn waar de resultaten zijn opgeslagen: `%LocalDataDir%`, bij standaard instellingen is dat dus`C:\Vesta\LD\VestaDV-master`.
 
 **3.** Pas eventueel de reeds bestaande actieve scenarionamen aan.
 
@@ -79,7 +79,7 @@ Samenvattend, om de resultaten samen te voegen van 3 runs dient de code in merge
 Nu de runs goed staan kan het bestand zelf geactiveerd worden, wat gedaan wordt door te dubbelklikken (met linkermuisknop) op het bestand **merge_all.bat**. Op windows 10 systemen kan bij het activeren de popup-melding komen "Windows protected your PC", klik in dat geval op "More info" en kies vervolgens Run anyway. Met dit bestand worden de resultaten van de afzonderlijke variabelen per zichtjaar samengevoegd, vervolgens worden ook de scenario's samengevoegd (let op: op alfabetische volgorde, niet de volgorde in de mergefile zelf Run1, Run2 enz.). Het runnen van de merge-all-batch duurt in de meeste gevallen enkele tientallen seconden.
 
 ### Eindresultaat van de batch file
-Het eindresultaat bestaat alfabetisch gesorteerd  uit de volgende 11 aangemaakte csv-bestanden in de folder van de merga_all.bat file (locatie: `C:\Vesta\%ProjDataDir%\py`):
+Het eindresultaat bestaat alfabetisch gesorteerd  uit de volgende 11 aangemaakte csv-bestanden in de folder van de merga_all.bat file (locatie: `%ProjDataDir%\py`):
 
 * **flow.csv**: dit bestand wordt gebruikt in het Flowtabel-Excel bestand.
 * **Gebiedsmaatregelen.csv**: dit bestand wordt gebruikt in het AansluitingenBoek-Excel bestand
