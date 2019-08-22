@@ -1,8 +1,7 @@
 De bron voor de vastgoed informatie voor woningen en utiliteit in Vesta MAIS is de [BAG](https://www.kadaster.nl/bag). De BAG is een historische database waarin voor meerdere tijdsperioden informatie over panden en verblijfsobjecten is opgenomen. In Vesta wordt gebruik gemaakt van een momentopname (een zogenaamd snapshot) uit de BAG.  
 
 De BAG wordt vrijwel dagelijks geupdate en beschikbaar gesteld. Het is mogelijk om de in Vesta MAIS gebruikte BAG te updaten (bijvoorbeeld om vergelijkingen te maken tussen verschillende jaren). Hiervoor kan gebruikt gemaakt worden van dezelfde GeoDMS software als gebruikt in Vesta MAIS.
-Wel dient hiervoor de door Object Vision beschikbaar gestelde BAG_Toolkit gedownload te worden, zie:
-http://www.objectvision.nl/geodms/projects/bag-toolkit, sectie: Download.
+Wel dient hiervoor de door Object Vision beschikbaar gestelde BAG_Toolkit gedownload te worden, zie hiervoor de volgende [link](http://www.objectvision.nl/geodms/projects/bag-toolkit), sectie: Download.
 
 ## Welke bestanden heb ik nodig?
 De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor meerdere toepassingen, waaronder Vesta MAIS. De Toolkit bestaat uit 3 configuraties, waarvan voor Vesta MAIS de eerste twee relevant zijn:
