@@ -4,7 +4,7 @@ In de basis analyse gaan we middels de GUI resultaten genereren. In onderdeel [[
 Presenteer de volgende resultaten:
 - Welke gebieden in Nederland krijgen de Geothermie-optie toegewezen in het jaar 2050?
 
-- Welke woningen in Nederland gebruiken nog gas in het jaar 2040?
+- Haal de volgende output-reporter op: welke warmteopties krijgen de bestaande utiliteitsgebouwen toegewezen in het jaar 2040?
 
 - Op welke plekken in Nederland is de ondergrond van WKO geschikt?
 
@@ -26,17 +26,16 @@ Hieronder worden de resultaten (antwoorden van de opdrachten) gepreseteerd. De s
 **Locatie**: 
 * `Referentie/Tussenresultaten/R4_2050/GebiedsAllocatie/GeoThermie/GebruikOptie`
 
-### Gas
+### Utiliteitsgebouwen
 **Eindbeeld**:
 
-[[images/usecasebasis_gas.jpg]]
+[[images/usecasebasis_uti.jpg]]
 
 **Hulpstappen**:
-* We zijn geïnteresseerd in de _woningen_ die nog gas gebruiken. We willen dus resultaten op gebouw-niveau. Dit type resultaat staat in de Resultaten container.
-* 
+* We zijn geïnteresseerd in de warmteopties voor _bestaande utiliteitsgebouwen_. We willen dus resultaten op gebouw-niveau. Dit type resultaat staat in de Resultaten container.
+* Zoals de opdracht doet vermoeden, het resultaat dat we willen hebben is al gedefineerd als een output-reporter in het model. Output-reporters zijn vooraf gedefineerd (in het 'referentie' scenario heeft PBL deze output-reporters gedefineerd). Output-reporters zijn te vinden in de AllocExports map.
 
-
-
+Locatie: `Referentie/Resultaten/R3_2040/AllocExports/BCresults/BestaandeUtil/Table/Warmteoptie`
 
 ### WKO
 **Eindbeeld**:
