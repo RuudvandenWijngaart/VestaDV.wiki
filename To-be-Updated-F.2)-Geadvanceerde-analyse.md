@@ -34,6 +34,6 @@ Probeer aan de hand van de opdracht zelf opzoek te gaan naar hoe de energieprijz
 [[images/usecaseadv_prijzenbron]]
 
 5. Controleer of de aanpassingen gelukt zijn door te navigeren in de GUI naar:
-    * `VestaRun\Invoer\energieprijzen\Elektriciteit\Table`
+    * `Referentie\Invoer\energieprijzen\Elektriciteit\Table`
 
 6. Vervolgens kan je nieuwe resultaten genereren met de nieuwe energieprijzen.
