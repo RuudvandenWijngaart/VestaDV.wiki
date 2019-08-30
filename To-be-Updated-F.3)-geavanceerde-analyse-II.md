@@ -1,4 +1,4 @@
-In de geadvanceerde analyse II gaan we zelf een run defineren met een afwijkende toekomstscenario. Vervolgens gaan we deze zelfgemaakte run en de standaard 'referentie' run doorrekenen met de batch procedure. Tenslotte gaan we de resultaten van  de zelf gemaakte run vergelijken met de resultaten van de 'referentie' run. Meer informatie over deze onderwerpen:
+In de geavanceerde analyse II gaan we zelf een run defineren met een afwijkende toekomstscenario. Vervolgens gaan we deze zelfgemaakte run en de standaard 'referentie' run doorrekenen met de batch procedure. Tenslotte gaan we de resultaten van  de zelf gemaakte run vergelijken met de resultaten van de 'referentie' run. Meer informatie over deze onderwerpen:
 * Defineren van runfiles: [[D.1 Doorrekening van een toekomstscenario]]
 * Veranderen van de toekomst jaren: [[C.4.4 DefaultInstellingen]]
 * Uitvoeren van een batch-run: [[D.3 Resultaten genereren met batch procedure]]
