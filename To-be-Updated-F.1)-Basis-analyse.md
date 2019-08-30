@@ -11,7 +11,7 @@ Presenteer de volgende resultaten:
 Gebruik hierbij de standaard 'referentie' scenario (runfile).
 
 ## Resultaten
-Hieronder worden de resultaten (antwoorden van de opdrachten) gepreseteerd. De screenshots presenteren de eindbeelden (met Vesta MAIS v3.4). Deze eindbeelden kan je gebruiken om te controleren of je de juiste resultaten presenteerd. Onder de afbeeldingen staan een aantal hulpstappen beschreven, mocht de gebruiker er niet direct uit komen. Onder de hulpstappen staat de betreffende locatie van de resultaten, het antwoord van de opdracht. Echter, de uitdaging van deze opdracht is om zelf te kunnen navigeren naar het pad. Gebruik de hulpstappen en de locatie dan ook als naslagwerk als het niet lukt om zelf te navigeren naar de resultaten.
+Hieronder worden de resultaten (antwoorden van de opdrachten) gepresenteerd. De screenshots presenteren de eindbeelden (met Vesta MAIS v3.4). Deze eindbeelden kan je gebruiken om te controleren of je de juiste resultaten presenteerd. Onder de afbeeldingen staan een aantal hulpstappen beschreven, mocht de gebruiker er niet direct uit komen. Onder de hulpstappen staat de betreffende locatie van de resultaten, het antwoord van de opdracht. Echter, de uitdaging van deze opdracht is om zelf te kunnen navigeren naar het pad. Gebruik de hulpstappen en de locatie dan ook als naslagwerk als het niet lukt om zelf te navigeren naar de resultaten.
 
 
 ### Geothermie
