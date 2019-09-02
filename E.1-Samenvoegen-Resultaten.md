@@ -35,7 +35,7 @@ Met python geïnstalleerd is het mogelijk om de merge-batch files te gaan gebrui
   
 
 ### Aanpassen van merge_all.bat
-Het merge_all.bat bestand is te vinden in `%ProjDataDir%\py`. Voordat het samenvoegen daadwerkelijk kan plaatsvinden dient het bestand merge_all.bat (eventueel) aangepast te worden. In het merge bestand wordt opgegeven welke runfiles (lees scenario's) worden samengevoegd. Hieronder is een voorbeeld te zien van deze file met twee actieve runs, waarbij de runs nu de volgende namen hebben: 
+Het merge_all.bat bestand is te vinden in `%ProjDataDir%\doc\Eerdere bestanden mergePY\py`. Voordat het samenvoegen daadwerkelijk kan plaatsvinden dient het bestand merge_all.bat (eventueel) aangepast te worden. In het merge bestand wordt opgegeven welke runfiles (lees scenario's) worden samengevoegd. Hieronder is een voorbeeld te zien van deze file met twee actieve runs, waarbij de runs nu de volgende namen hebben: 
   
 * Referentie  
 * Verhoging50cent
