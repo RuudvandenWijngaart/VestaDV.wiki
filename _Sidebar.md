@@ -52,9 +52,8 @@
   * [[E.2.4 Labelverdeling]]
 
 [[F) Usecase]]
-* [[F.1 UseCase]]
-* [[F.2 Basis analyse]]
-* [[F.3 Geavanceerde analyse I]]
+* [[F.1 Basis analyse]]
+* [[F.2 Geavanceerde analyse I]]
 * [[F.3 Geavanceerde analyse II]]
 * [[F.4 Differentiatie parameters
   * [[F.4.1 UseCase Onderhoudskosten]]
