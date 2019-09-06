@@ -2,11 +2,11 @@ In de geavanceerde analyse II gaan we zelf een run defineren met een afwijkende 
 * Defineren van runfiles: [[D.1 Doorrekening van een toekomstscenario]]
 * Veranderen van de toekomst jaren: [[C.4.4 DefaultInstellingen]]
 * Uitvoeren van een batch-run: [[D.3 Resultaten genereren met batch procedure]]
-* Resultaten verwerken in sjabloomboeken: [[E) Presentatie van resultaten]]
+* Resultaten verwerken in sjabloonboeken: [[E) Presentatie van resultaten]]
 
 Probeer aan de hand van de opdracht eerst zelf opzoek te gaan naar de oplossing, met hulp van de Wiki. Indien hulp nodig is kan je kijken naar het onderdeel: Stappenplan. Hier wordt per stap uitgelegd welke handelingen vericht moeten worden. Ook kan dit stappenplan gebruikt worden om te controleren of je de opdracht juist hebt uitgevoerd.
 
-Disclaimer: De Sjabloonboeken werken op dit moment niet correct. De visualisatie van de resultaten is daarom op dit moment niet mogelijk. Dit wordt binnenkort geüpdate. Een deel van de opdracht omvat het aanpassen van een toekomstjaar. Dit onderdeel wordt wederom binnenkort geüpdate
+**Disclaimer: De Sjabloonboeken werken op dit moment niet correct. De visualisatie van de resultaten is daarom op dit moment niet mogelijk. Dit wordt binnenkort geüpdate. Een deel van de opdracht omvat het aanpassen van een toekomstjaar. Dit onderdeel wordt wederom binnenkort geüpdate.**
 
 ## Opdracht
 
@@ -33,7 +33,7 @@ Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de basis2.d
 
 ### Aanpassen aansluitbijdrage startjaar
 
-1. Open de nieuwe aangemaakt basis2.dms met de Crimson Editor. Dit kan door te navigeren naar `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\Basis2.dms`. Ook kan je met de GUI navigeren. Open met de GUI eerst de NewRun.dms als configuratie (locatie: 'C:\Vesta\PD\VestaDV-master\Runs`). Navigeer met de GUI vervolgens naar het pad: 'NewRun/Invoer/DefaultSettings/Basis`. Open de variabele met de Crimson Editor (ctrl+E).
+1. Open de nieuwe aangemaakt basis2.dms met de Crimson Editor. Dit kan door te navigeren naar `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\Basis2.dms`. Ook kan je met de GUI navigeren. Open met de GUI eerst de NewRun.dms als configuratie (locatie: `C:\Vesta\PD\VestaDV-master\Runs`). Navigeer met de GUI vervolgens naar het pad: `NewRun/Invoer/DefaultSettings/Basis`. Open de variabele met de Crimson Editor (ctrl+E).
 
 2. Ga opzoek naar de container waar de aansluitbijdrage wordt gedefineerd. Tip: met ctrl+F kan je gemakkelijk door de code zoeken. Op regel 543 wordt de container aansluitbijdrage gedefineerd. Op regel 545 wordt een waarde toegekend. Pas deze waarde aan en sla de wijzigingen op.
 
