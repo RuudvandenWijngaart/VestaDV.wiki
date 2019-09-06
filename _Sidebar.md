@@ -51,13 +51,15 @@
   * [[E.2.3 AansluitingenBoek]]
   * [[E.2.4 Labelverdeling]]
 
-[[F) Voorbeelden van scenarioberekeningen]]
-* [[F.1 Gebruikerschil parameters]]
-* [[F.2 Use Cases]]
-  * [[F.2.1 UseCase Onderhoudskosten]]
-  * [[F.2.2 UseCase Precario]]
-  * [[F.2.3 UseCase Distributiekosten WKO]]
-  * [[F.2.4 UseCase aanpassen van prijzen. Energie, commodities en uitkoppeling warmte]]
+[[F) Usecase]]
+* [[F.1 UseCase]]
+* [[F.2 Basis analyse]]
+* [[F.3 Geavanceerde analyse I]]
+* [[F.3 Geavanceerde analyse II]]
+* [[F.4 Differentiatie parameters
+  * [[F.4.1 UseCase Onderhoudskosten]]
+  * [[F.4.2 UseCase Precario]]
+  * [[F.4.3 UseCase Distributiekosten WKO]]
 
 [[G) Documentatie Vesta wiki versies]]
 
