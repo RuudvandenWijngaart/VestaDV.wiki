@@ -11,7 +11,7 @@ In Vesta kunnen verschillende onderhoudsposten verandert worden. De verschillend
 
 3. Wijzig, sla op (Ctrl-S) en ga terug naar de GeoDmsGui en druk op Ctrl-R om het model opnieuw te laden, verbeter eventuele sytax fouten.  Let op dat wijziging van deze definitie effect heeft op alle zichtjaren en in alle hierna uit te voeren runs in dezelfde %projDir% aangezien deze modelconfiguratie file  vanuit alle runs (indirect) wordt aangeroepen.
 
-4. controleer het rekenresultaat door op Ctrl-D te drukken.
+4. Controleer het rekenresultaat door op Ctrl-D te drukken.
 
 5. Regenereer alle resultaten mbv RunAll.bat.
 
