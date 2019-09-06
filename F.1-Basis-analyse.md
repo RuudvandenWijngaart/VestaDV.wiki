@@ -8,7 +8,7 @@ Presenteer de volgende resultaten:
 
 - Op welke plekken in Nederland is de ondergrond van WKO geschikt?
 
-Gebruik hierbij de standaard 'referentie' runfile.
+Gebruik hierbij de standaard 'referentie' runfile. Er zijn hier dus geen parameteraanpassingen nodig.
 
 ## Resultaten
 Hieronder worden de resultaten (antwoorden van de opdrachten) gepresenteerd. De screenshots presenteren de eindbeelden (met Vesta MAIS v3.4). Deze eindbeelden kan je gebruiken om te controleren of je de juiste resultaten presenteert. Onder de afbeeldingen staan een aantal hulpstappen beschreven, mocht de gebruiker er niet direct uit komen. Onder de hulpstappen staat de betreffende locatie van de resultaten; het antwoord van de opdracht. Echter, de uitdaging van deze opdracht is om zelf te kunnen navigeren naar het pad. Gebruik de hulpstappen en de locatie dan ook als naslagwerk als het niet lukt om zelf te navigeren naar de resultaten.
@@ -32,7 +32,7 @@ Hieronder worden de resultaten (antwoorden van de opdrachten) gepresenteerd. De 
 [[images/usecasebasis_uti.jpg]]
 
 **Hulpstappen**:
-* We zijn geïnteresseerd in de warmteopties voor _bestaande utiliteitsgebouwen_. Dit is een resultaat op gebouw-niveau. Echter, in deze opdracht wordt specifiek benoemd dat dit resultaat is gedefineerd als output-reporter. Dit type resultaat (met nabewerking) staat in de Resultaten container.
+* We zijn geïnteresseerd in de warmteopties voor _bestaande utiliteitsgebouwen_. Dit is een resultaat op gebouw-niveau. Echter, in deze opdracht wordt specifiek benoemd dat dit resultaat gedefineerd is als output-reporter. Dit type resultaat (met nabewerking) staat in de Resultaten container.
 * Het resultaat dat we willen hebben is al gedefineerd als een output-reporter in het model. Output-reporters zijn te vinden in de AllocExports map.
 
 Locatie: `Referentie/Resultaten/R3_2040/AllocExports/BCresults/BestaandeUtil/Table/Warmteoptie`
