@@ -57,8 +57,7 @@
 * [[F.3 Geavanceerde analyse II]]
 * [[F.4 Differentiatie parameters]]
   * [[F.4.1 UseCase Onderhoudskosten]]
-  * [[F.4.2 UseCase Precario]]
-  * [[F.4.3 UseCase Distributiekosten WKO]]
+  * [[F.4.2 UseCase Distributiekosten WKO]]
 
 [[G) Documentatie Vesta wiki versies]]
 
