@@ -1,10 +1,12 @@
-In de geavanceerde analyse II gaan we zelf een run defineren met een afwijkende toekomstscenario. Vervolgens gaan we deze zelfgemaakte run en de standaard 'referentie' run doorrekenen met de batch procedure. Tenslotte gaan we de resultaten van de zelf gemaakte run vergelijken met de resultaten van de 'referentie' run. Meer informatie over deze onderwerpen:
+In de geavanceerde analyse II gaan we zelf een run defineren met een afwijkende start- en toekomstjaar. Vervolgens gaan we deze zelfgemaakte run en de standaard 'referentie' run doorrekenen met de batch procedure. Tenslotte gaan we de resultaten van de zelf gemaakte run vergelijken met de resultaten van de Referentie run. Meer informatie over deze onderwerpen:
 * Defineren van runfiles: [[D.1 Doorrekening van een toekomstscenario]]
 * Veranderen van de toekomst jaren: [[C.4.4 DefaultInstellingen]]
 * Uitvoeren van een batch-run: [[D.3 Resultaten genereren met batch procedure]]
 * Resultaten verwerken in sjabloomboeken: [[E) Presentatie van resultaten]]
 
 Probeer aan de hand van de opdracht eerst zelf opzoek te gaan naar de oplossing, met hulp van de Wiki. Indien hulp nodig is kan je kijken naar het onderdeel: Stappenplan. Hier wordt per stap uitgelegd welke handelingen vericht moeten worden. Ook kan dit stappenplan gebruikt worden om te controleren of je de opdracht juist hebt uitgevoerd.
+
+Disclaimer: De Sjabloonboeken werken op dit moment niet correct. De visualisatie van de resultaten is daarom op dit moment niet mogelijk. Dit wordt binnenkort geüpdate. Een deel van de opdracht omvat het aanpassen van een toekomstjaar. Dit onderdeel wordt wederom binnenkort geüpdate
 
 ## Opdracht
 
@@ -18,9 +20,9 @@ Bereken de runs door en vergelijk de resultaten tussen de twee runs.
 ## Stappenplan
 
 ### Opstellen nieuwe run
-1. Ga naar `C:\Vesta\PD\VestaDV-master\Runs`. Kopieer Referentie.dms en sla het .dms bestand op als bijv. NewRun.dms. 
+1. Ga naar `C:\Vesta\PD\VestaDV-master\Runs`. Kopieer Referentie.dms en sla het .dms bestand op onder een nieuwe naam, bijv. NewRun.dms. 
 
-2. Ga vervolgens naar `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings`. In deze map staan twee bestanden: basis.dms en toekomst.dms. Kopieer deze bestanden en sla ze op in dezelfde map als bijv. basis2.dms en Toekomst2.dms.
+2. Ga vervolgens naar `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings`. In deze map staan twee bestanden: basis.dms en toekomst.dms. Kopieer deze bestanden en sla ze op in dezelfde map met een nieuwe naam, bijv. basis2.dms en Toekomst2.dms.
 
 3. Pas vervolgens in de runfile NewRun.dms met de crimson editor de volgende regels code aan:
    - Regel 14: verander 'Referentie' naar 'NewRun'. Hiermee passen we de naam van onze run aan.
