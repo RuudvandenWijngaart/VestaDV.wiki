@@ -1,0 +1,3 @@
+In dit onderdeel worden additionele kleinere usecases behandeld met betrekking tot het aanpassen van parameters. De stappen die doorlopen dienen worden zijn summier beschreven, voor de geavanceerde gebruiker. Door het uitvoeren van deze opdrachten krijgt de gebruiker een indruk van de mogelijkheden die Vesta MAIS biedt om parameters aan te passen naar de gewenste waarde van de gebruiker.
+
+Gaandeweg worden steeds meer usecases toegevoegd die belangrijke input parameters behandelen.
