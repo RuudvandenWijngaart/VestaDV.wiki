@@ -33,7 +33,7 @@ Maak een hoofdfolder onder de root van de schijf aan genaamd "Vesta" of kies een
 Ga naar https://github.com/RuudvandenWijngaart/VestaDV en klik op de groene knop "Clone or Download" en kies voor Download zip. Plaats de uitgepakte bestanden (de map VestaDV-master) in de map genaamd "PD".
 
 **3. Installatie Vesta MAIS SourceData:**
-Laadt de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V34/]] en pak deze uit in de Vesta-folder. De zip-file is password-protected en kan worden opgevraagd bij het Vesta MAIS team van PBL. 
+Laadt de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V34/]] en pak deze uit in de Vesta-folder. Gebruik hiervoor een zip-software zoals WinRAR of 7Zip. De standaard Windows zip-software werkt hiervoor niet (!). De zip-file is password-protected en kan worden opgevraagd bij het Vesta MAIS team van PBL. 
 Na deze installatiestappen dient de gehele folderstructuur er als volgt uit te zien in de Windows Verkenner:  
 
 [[images/mapsstructuur_vesta.jpg]]
