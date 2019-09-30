@@ -12,7 +12,7 @@ Probeer aan de hand van de opdracht eerst zelf opzoek te gaan naar de oplossing,
 
 Bereken twee runs door. Eén daarvan is de standaard 'referentie run'. De tweede run moet zelf aangemaakt worden. De tweede run heeft een afwijkende start- en toekomstjaar:
 
-- Het startjaar heeft een hogere aansluitbijdrage, namelijk €1000 per aansluiting
+- Het startjaar heeft een hogere aansluitbijdrage
 - Vanaf 2020 is de optie Restwarmte niet meer mogelijk
 - Vanaf 2040 is de optie BioWKK niet meer mogelijk 
 
@@ -41,18 +41,18 @@ Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de basis2.d
 ### Aanpassen Restwarmte optie vanaf 2020
 1. Open de nieuwe aangemaakt ToekomstNR.dms met de Crimson Editor. Dit kan door te navigeren naar `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\ToekomstNR.dms`. Ook kan je met de GUI navigeren. Open met de GUI eerst de NewRun.dms als configuratie (locatie: `C:\Vesta\PD\VestaDV-master\Runs`). Navigeer met de GUI vervolgens naar het pad: `NewRun/Invoer/DefaultSettings/Toekomst`. Open de variabele met de Crimson Editor (ctrl+E).
 
-2. Vesta MAIS werkt met een overerving structuur. Dat betekent dat de instellingen in het basisjaar worden overgenomen in het toekomstjaar (overerven), behalve voor de instellingen die specifiek gedefineerd zijn in het toekomstjaar. De instellingen in het toekomstjaar overschijven daarmee de basisjaar instellingen. Ga in ToekomstNR.dms op zoek naar de container GebiedsOpties. Verwijder de Restwarmte optie (regel 72). Pas vervolgens de parameter Aantal (regel 60) om het nieuwe aantal opties te defineren (aantal 10).
+2. Vesta MAIS werkt met een overerving structuur. Dat betekent dat de instellingen in het basisjaar worden overgenomen in het toekomstjaar (overerven), behalve voor de instellingen die specifiek gedefineerd zijn in het toekomstjaar. De instellingen in het toekomstjaar overschijven daarmee de basisjaar instellingen. Ga in ToekomstNR.dms op zoek naar de container GebiedsOpties. Verwijder de Restwarmte optie (regel 72). Pas vervolgens de parameter Aantal (regel 60) om het aantal opties te defineren (aantal 10).
 
-3. Controleer of in de runfile (NewRun.dms) het toekomstjaar waar geen Restwarmte mogelijk is wordt aangeroepen in 2020 (regel 45: 'container R1_2020:= DefaultInstellingen/Toekomst;).
+3. Controleer in de runfile (NewRun.dms) of het toekomstjaar waar geen Restwarmte mogelijk is wordt aangeroepen in 2020 (regel 45: 'container R1_2020:= DefaultInstellingen/Toekomst;).
 
 ### Aanpassen BioWKK optie vanaf 2040
-1. Om nogmaals een verandering in de toekomst door te voeren moeten we nogmaals een toekomst jaar defineren. Kopieer het bestand ToekomstNR.dms en geeft het de naam ToekomstNR2.dms. ToekomstNR2.dms dient wederom in de volgende map geplaatst te worden: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings`.
+1. Om nogmaals een verandering in de toekomst door te voeren moeten we nogmaals een toekomstjaar defineren. Kopieer het bestand ToekomstNR.dms en geeft het de naam ToekomstNR2.dms. ToekomstNR2.dms dient wederom in de volgende map geplaatst te worden: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings`.
 
 2. Open de runfile (NewRun.dms) met de Crimson Editor. Vervolgens moeten we de nieuwe toekomstfile inladen. Dit doe je door onder de container DefaultInstellingen de volgende code toe te voegen: '#include <%projDir%/Runs/DefaultSettings/ToekomstNR2.dms`. Ga vervolgens naar de container R3_2040 en roep een nieuwe toekomstjaar op als volgt: 'container R3_2040 := DefaultInstellingen/Toekomst2'.
 
 3. Open de nieuw aangemaakte ToekomstNR2.dms met de Crimson Editor. Hernoem de container Toekomst op regel 14 naar: `container Toekomst2` (afhankelijk van de gebruikte naam in de runfile). Toekomst2 gaat verder met de instellingen van Toekomst. Dit betekend dat regel 14 als volgt moet worden ingesteld: `container Toekomst2 := Toekomst. 
 
-4. We gaan vervolgens de instellingen in ToekomstNR2.dms veranderin met de Crimson Editor.De veranderingen die we in de container Toekomst2 defineren overschijven de instellingen in de container Toekomst. Omdat we in 2040 geen veranderingen gaan doorvoeren in de schillabels mag de container RuimtelijkeVraag verwijderd worden (regel 16 t/m 54). In de container Gebiedsopties verwijder je de BioWKK optie. De Restwarmte optie is (indien de handelingen juist zijn uitgevoerd) al verwijderd. Pas de parameter Aantal aan naar het betreffende aantal (9). Zorg ervoor dat de nummering van de gebiedsopties oploopt.
+4. We gaan vervolgens de instellingen in ToekomstNR2.dms veranderin met de Crimson Editor. De veranderingen die we in de container Toekomst2 defineren overschijven de instellingen in de container Toekomst. Omdat we in 2040 geen veranderingen gaan doorvoeren in de schillabels mag de container RuimtelijkeVraag verwijderd worden (regel 16 t/m 54). In de container Gebiedsopties verwijder je de BioWKK optie. De Restwarmte optie is (indien de handelingen juist zijn uitgevoerd) al verwijderd. Pas de parameter Aantal aan naar het betreffende aantal (9). Zorg ervoor dat de nummering van de gebiedsopties oploopt.
 
 ### Resultaten generen met een batchrun
 1. Open RunList.bat (locatie: `C:\Vesta\PD\VestaDV-master\batch`) met een tekstverwerker, bijvoorbeeld notepad. Standaard staat de Referentie run al gedefineerd in het script. Echter, we moeten onze nieuwe NewRun nog toevoegen. Voeg de volgende regels code toe:
