@@ -23,9 +23,8 @@ Probeer aan de hand van de opdracht zelf opzoek te gaan naar hoe de energieprijz
 
 [[images/usecaseadv_gprijs.jpg]]
 
-3. Selecteer vervolgens de nieuwe data, bestaand uit de veriabele naam en alle datapunten t/m het jaar 2080. Hiervoor kan op het tablad `gas` de knop in cel B6 gebruikt worden. Sla de prijzendata op als .csv bestanden, geef deze de namen ‘####_elek.csv’ en ‘####_gas.csv’ (####; mag zelf gedefineerd worden). Controleer of de opzet van de gemaakte .csv bestanden overeenkomen met de orginele .csv bestanden (bijv. Vesta_energieprijzen_WLO_hoog_Elek.csv; zie figuur hieronder). Let hierbij op de comma seperator notatie en de punt decimaal notatie. 
+3. Selecteer vervolgens de nieuwe data, bestaand uit de variabele naam en alle datapunten t/m het jaar 2080. Hiervoor kan op het tablad `gas` de knop in cel B6 gebruikt worden. Sla de prijzendata op als .csv bestanden, geef deze de namen ‘####_elek.csv’ en ‘####_gas.csv’ (####; mag zelf gedefineerd worden). Controleer of de opzet van de gemaakte .csv bestanden overeenkomen met de orginele .csv bestanden (bijv. met die van Vesta_energieprijzen_WLO_hoog_Elek.csv). Let hierbij op de comma seperator notatie en de punt decimaal notatie. 
 
-[[images/vbprijzencsv.jpg]]
 
 4. Pas de naamgeving (####) aan in de Basis.dms file naar de desbetreffende .csv bestanden.
    * '####' wordt aangeroepen in de parameter ‘prijzenbron’, zie hiervoor de scriptfile ‘Basis.dms’ in de folder 
