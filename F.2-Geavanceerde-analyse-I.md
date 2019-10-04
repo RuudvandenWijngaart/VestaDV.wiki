@@ -4,7 +4,7 @@ Probeer aan de hand van de opdracht zelf opzoek te gaan naar hoe de energieprijz
 
 ## Opdracht
 - Verlaag de elektriciteitsbelasting voor klein-gebruikers eenmalig in 2020 met 0,10 €/kWh.
-- Vehoog de gasbeslasting voor klein-middengroot gebruikers van 2020 t/m 2050 met 0,30 €/m3.
+- Vehoog de gasbeslasting voor klein-gebruikers van 2020 t/m 2050 met 0,30 €/m3.
 
 ## Welke bestanden heb ik nodig?
 * Invoer data: `C:\Vesta\PD\VestaDV-master\data`
