@@ -1,5 +1,5 @@
 In de geavanceerde analyse II gaan we zelf een run defineren met een afwijkende start- en toekomstjaar. Vervolgens gaan we deze zelfgemaakte run en de standaard 'referentie' run doorrekenen met de batch procedure. Tenslotte gaan we de resultaten van de zelf gemaakte run vergelijken met de resultaten van de Referentie run. Meer informatie over deze onderwerpen:
-* Defineren van runfiles: [[D.1 Doorrekening van een toekomstscenario]]
+* Defineren van runfiles: [[D.1 Doorrekening van een run]]
 * Veranderen van de toekomst jaren: [[C.4.4 DefaultInstellingen]]
 * Uitvoeren van een batch-run: [[D.3 Resultaten genereren met batch procedure]]
 * Resultaten verwerken in sjabloonboeken: [[E) Presentatie van resultaten]]
