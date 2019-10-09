@@ -37,7 +37,7 @@
 * [[C.10 Desktops]]
 
 [[D) Het bedienen van het model]]
-* [[D.1 Doorrekening van een toekomstscenario]]
+* [[D.1 Doorrekening van een run]]
 * [[D.2 Resultaten genereren met GUI]]
 * [[D.3 Resultaten genereren met batch procedure]]
 * [[D.4 Regionaal rekenen]]
