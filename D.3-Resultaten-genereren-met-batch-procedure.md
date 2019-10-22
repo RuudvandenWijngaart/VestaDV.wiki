@@ -1,9 +1,9 @@
-Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker [[toekomstscenario’s heeft gedefineerd middels runfiles | D.1 Doorrekening van een toekomstscenario]] en deze data nu wil omzetten in analyseerbare resultaten. 
+Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker [[toekomstscenario’s heeft gedefineerd middels runfiles | D.1 Doorrekening van een run]] en deze data nu wil omzetten in analyseerbare resultaten. 
 
 Belangrijk om hierbij te vermelden is dat de stappen die op deze pagina worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta MAIS is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
 
 ## Stappenplan
-In de map 'Runs' (locatie: `%ProjDataDir%\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals gedefineerd in onderdeel [[D.1 Doorrekening van een toekomstscenario]]. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta MAIS te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd.
+In de map 'Runs' (locatie: `%ProjDataDir%\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals gedefineerd in onderdeel [[D.1 Doorrekening van een run]]. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta MAIS te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd.
 
 Hiervoor moeten een aantal stappen worden doorlopen:
 
