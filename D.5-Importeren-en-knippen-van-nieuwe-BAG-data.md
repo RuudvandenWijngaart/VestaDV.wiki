@@ -14,7 +14,7 @@ De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor mee
 
 2. Maak de bronfolder: `%SourceDataDir%\BAG\_date_\` aan, waarbij _date_ wordt vervangen door de datum waarop u de BAG-update uitvoert, met als formaat: yyyymmdd. Plaats de NGR map in de aangemaakte bronfolder.
 
-3. Unzip de BAG_Toolkit. En plaats de toolkit in je Vesta folder. Bij standaard instellingen is dat de locatiie: `C:\Vesta\
+3. Unzip de BAG_Toolkit. En plaats de toolkit in je Vesta folder. Bij standaard instellingen is dat de locatie: `C:\Vesta\`.
 
 4. Open het bestand Xml2FSS.dms met een text editor (bijvoorbeeld Crimson Editor).
 
