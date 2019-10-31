@@ -35,9 +35,9 @@ Alvorens met Vesta MAIS te kunnen werken dienen de volgende drie stappen doorlop
 * Plaats de uitgepakte bestanden (de map VestaDV-master) in de map genaamd `PD`.
 
 **3. Installatie Vesta MAIS SourceData:**
-* Download de SourceData zip file voor de Leidraad van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/Leidraad/]].  
+* Download de SourceData zip file voor de Leidraad van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/Leidraad/SD_VestaLeidraadOktober2019]].  
 en voor Vesta 4.0 van
-[[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V40/]].
+[[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V40/SourceData40]].
 
 * Pak deze bestanden uit in de `Vesta` hoofd-folder. Gebruik hiervoor zip-software zoals WinRAR of 7Zip. De standaard Windows zip-software werkt hiervoor niet (!). De zip-file is password-protected en kan worden opgevraagd bij het Vesta MAIS team van PBL. 
 
@@ -56,8 +56,8 @@ In de Windowsverkenner ziet dat er als volgt uit:
 GeoDMS wordt gebruikt als de grafische interface van het model. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
   
 * Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups en kies voor:  
-https://github.com/RuudvandenWijngaart/VestaDV/tree/LeidraadOktober2019: GeoDms Version 7.182.  
-https://github.com/RuudvandenWijngaart/VestaDV/tree/master: GeoDms Version 7.202.
+https://github.com/RuudvandenWijngaart/VestaDV/tree/VestaLeidraadOktober2019: GeoDms Version 7.182.  
+https://github.com/RuudvandenWijngaart/VestaDV/tree/Vesta40: GeoDms Version 7.202.
 * Klik vervolgens in het volgende scherm op _x64_ om GeoDms te downloaden. 
 * Kies tijdens de installatie van GeoDms voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
