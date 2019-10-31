@@ -35,7 +35,10 @@ Alvorens met Vesta MAIS te kunnen werken dienen de volgende drie stappen doorlop
 * Plaats de uitgepakte bestanden (de map VestaDV-master) in de map genaamd `PD`.
 
 **3. Installatie Vesta MAIS SourceData:**
-* Download de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V40/]].
+* Download de SourceData zip file voor de Leidraad van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/Leidraad/]].  
+en voor Vesta 4.0 van
+[[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V40/]].
+
 * Pak deze bestanden uit in de `Vesta` hoofd-folder. Gebruik hiervoor zip-software zoals WinRAR of 7Zip. De standaard Windows zip-software werkt hiervoor niet (!). De zip-file is password-protected en kan worden opgevraagd bij het Vesta MAIS team van PBL. 
 
 Na deze installatiestappen waarbij gebruik is gemaakt van de standaardpaden dient de gehele folderstructuur er als volgt uit te zien:
