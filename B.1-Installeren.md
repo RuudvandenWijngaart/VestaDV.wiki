@@ -53,8 +53,8 @@ In de Windowsverkenner ziet dat er als volgt uit:
 GeoDMS wordt gebruikt als de grafische interface van het model. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
   
 * Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups en kies voor:
-https://github.com/RuudvandenWijngaart/VestaDV/tree/LeidraadOktober2019: GeoDms Version 7.182.
-https://github.com/RuudvandenWijngaart/VestaDV/tree/master: GeoDms Version 7.202.
+1. https://github.com/RuudvandenWijngaart/VestaDV/tree/LeidraadOktober2019: GeoDms Version 7.182.
+2 https://github.com/RuudvandenWijngaart/VestaDV/tree/master: GeoDms Version 7.202.
 * Klik vervolgens in het volgende scherm op _x64_ om GeoDms te downloaden. 
 * Kies tijdens de installatie van GeoDms voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
