@@ -31,7 +31,7 @@ Alvorens met Vesta MAIS te kunnen werken dienen de volgende drie stappen doorlop
 * Maak in de folder `Vesta` de volgende folders aan: `PD` en `LD`. PD staat voor Project Directory en LD staat voor Local Data.
 
 **2. Installatie VestaDV project map:**
-* Ga naar de ['default' branch](https://github.com/RuudvandenWijngaart/VestaDV) op de 'code' pagina op Github en klik op de groene knop "Clone or Download" en kies voor "Download zip". 
+* Ga naar de ['default' branch](https://github.com/RuudvandenWijngaart/VestaDV) op de 'code' pagina van Github en klik op de groene knop "Clone or Download" en kies voor "Download zip". _(Let op: indien je het VestaLeidraadOktober2019 model wilt gebruiken, selecteer dan de 'VestaLeidraadOktober2019' branch op de 'code' pagina van Github)._
 * Plaats de uitgepakte bestanden (de map VestaDV-[versienummer]) in de map genaamd `PD`.
 
 **3. Installatie Vesta MAIS SourceData:**
