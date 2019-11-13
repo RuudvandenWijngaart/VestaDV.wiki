@@ -31,13 +31,11 @@ Alvorens met Vesta MAIS te kunnen werken dienen de volgende drie stappen doorlop
 * Maak in de folder `Vesta` de volgende folders aan: `PD` en `LD`. PD staat voor Project Directory en LD staat voor Local Data.
 
 **2. Installatie VestaDV project map:**
-* Ga naar https://github.com/RuudvandenWijngaart/VestaDV en klik op de groene knop "Clone or Download" en kies voor "Download zip". 
-* Plaats de uitgepakte bestanden (de map VestaDV-master) in de map genaamd `PD`.
+* Ga naar de ['default' branch](https://github.com/RuudvandenWijngaart/VestaDV) op de 'code' pagina op Github en klik op de groene knop "Clone or Download" en kies voor "Download zip". 
+* Plaats de uitgepakte bestanden (de map VestaDV-[versienummer]) in de map genaamd `PD`.
 
 **3. Installatie Vesta MAIS SourceData:**
-* Download de SourceData zip file voor de Leidraad van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/Leidraad/SD_VestaLeidraadOktober2019.zip]].  
-en voor Vesta 4.0 van
-[[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V40/SourceData40.zip]].
+* Download de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V40/SourceData40.zip]]. _(Let op: indien je het VestaLeidraadOktober2019 model wilt gebruiken, haal de SourceData van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/Leidraad/SD_VestaLeidraadOktober2019.zip]])._
 
 * Pak deze bestanden uit in de `Vesta` hoofd-folder. Gebruik hiervoor zip-software zoals WinRAR of 7Zip. De standaard Windows zip-software werkt hiervoor niet (!). De zip-file is password-protected en kan worden opgevraagd bij het Vesta MAIS team van PBL. 
 
@@ -55,9 +53,8 @@ In de Windowsverkenner ziet dat er als volgt uit:
 ## Installatie GeoDMS software:
 GeoDMS wordt gebruikt als de grafische interface van het model. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
   
-* Browse naar http://wiki.objectvision.nl/index.php/GeoDms_Setups en kies voor:  
-https://github.com/RuudvandenWijngaart/VestaDV/tree/VestaLeidraadOktober2019: GeoDms Version 7.182.  
-https://github.com/RuudvandenWijngaart/VestaDV/tree/Vesta40: GeoDms Version 7.202.
+* Browse naar [deze webpagina](http://wiki.objectvision.nl/index.php/GeoDms_Setups) en selecteer: GeoDms Version 7.202. _(Let op: indien je het VestaLeidraadOktober2019 model wilt gebruiken, selecteer: GeoDms Version 7.182._
+
 * Klik vervolgens in het volgende scherm op _x64_ om GeoDms te downloaden. 
 * Kies tijdens de installatie van GeoDms voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
@@ -72,17 +69,17 @@ Twee aditionele software programma's zijn nodig om het Vesta MAIS-model volledig
 
 **1. Installatie Crimson editor:**  
 Ten behoeve van het raadplegen van de code dient de Crimson Editor te worden geïnstalleerd.
-* Ga naar: [http://www.crimsoneditor.com](http://www.crimsoneditor.com)
-* Klik linksboven op het kopje download  
-* Klik op: _Crimson Editor 3.70 Release (Sep. 22, 2004, 1224KB) - from this site_  
+* Ga naar [deze webpagina](http://www.crimsoneditor.com).
+* Klik linksboven op het kopje download  .
+* Klik op: _Crimson Editor 3.70 Release (Sep. 22, 2004, 1224KB) - from this site_ . 
 * Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
 [[images/crimson_editor_setup_370.jpg]]  
 
 **2. Installatie Python:** 
 Ten behoeve van verdere verwerking van de resultaten die Vesta MAIS genereerd dient nog als laatste Python geïnstalleerd te worden.
-* Ga naar: https://www.python.org/download/releases/2.7
-* Browse een stukje naar beneden en kies: _Windows X86-64 MSI Installer (2.7.0) 1 (sig)_
+* Ga naar [deze webpagina](https://www.python.org/download/releases/2.7).
+* Browse een stukje naar beneden en kies: _Windows X86-64 MSI Installer (2.7.0) 1 (sig)_.
 * Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
   
 [[images/installatieschermen_setup_python27.jpg]] 
@@ -90,13 +87,13 @@ Ten behoeve van verdere verwerking van de resultaten die Vesta MAIS genereerd di
 ## Updaten van het model
 
 ### Updaten van Vesta MAIS
-Bij de installatie van een nieuwe Vesta MAIS-versie dient de folder Vesta geheel te worden verwijderd indien men niet over de oude versie (inclusief eventuele resultaten) wil blijven beschikken. Vervolgens kunnen de stappen onder de paragraaf "Instructie Vesta" opnieuw worden doorlopen.
+Bij de installatie van een nieuwe Vesta MAIS-versie dient de folder hoofdfolder Vesta geheel te worden verwijderd indien men niet over de oude versie (inclusief eventuele resultaten) wil blijven beschikken. Vervolgens kunnen de stappen onder de paragraaf "Installatie Vesta MAIS" opnieuw worden doorlopen.
 
-Indien men over de oude versie inclusief eventuele resultaten wil blijven beschikken is het advies om de hoofdfolder `Vesta` in stand te houden en een nieuwe folder "Vesta_[versienummer]" aan te maken waarna de stappen onder de paragraaf "Installatie Vesta MAIS" opnieuw kunnen worden doorlopen. 
+Indien men over de oude versie inclusief eventuele resultaten wil blijven beschikken is het advies om de hoofdfolder `Vesta` in stand te houden, de naam ervan te wijzigen naar "Vesta_[oudeversienummer]" en een nieuwe folder "Vesta_[nieuweversienummer]" aan te maken. Daarna kunnen de stappen onder de paragraaf "Installatie Vesta MAIS" opnieuw kunnen worden doorlopen voor de nieuwe Vesta MAIS installatie. 
 
-Om vervolgens later weer te werken met de oude versie dient na het opstarten van de GUI voor de menu-optie " File" te worden gekozen en vervolgens in het uitklapmenu voor " Open Configuration File"; open het oude scenario-bestand door te browsen naar de oude "Vesta_[versienummer]"-folder. Tevens dienen padnamen in het options menu te worden aangepast onder het tabblad "General settings" (gedeelte paths) voor de LocalDataDir en de SourceDataDir (zoals beschreven in [[B.2 Instellingen aanpassen en controle na installatie]]). 
+Om vervolgens later weer te werken met de oude versie dient na het opstarten van de GUI voor de menu-optie " File" te worden gekozen en vervolgens in het uitklapmenu voor " Open Configuration File"; open de oude runfile door te browsen naar de oude "Vesta_[OudeVersieNummer]"-folder. Tevens dienen padnamen in het options menu te worden aangepast onder het tabblad "General settings" (gedeelte paths) voor de LocalDataDir en de SourceDataDir (zoals beschreven in [[B.2 Instellingen aanpassen en controle na installatie]]).
 
 ### Updaten GeoDMS
-Bij een nieuwe versie van Vesta MAIS is het soms ook nodig om een nieuwere versie van GeoDMS te gebruiken. Bij de installatie van een nieuwe Geodms-versie is het niet noodzakelijk om de oude Geodms-versie te verwijderen. Verwijderen dient bij voorkeur niet te worden gedaan indien men oude modelresultaten opnieuw zou willen berekenen (waarvoor de oude versie van GeoDMS noodzakelijk is om deze in te lezen). Een nieuwe versie van de Geodms wordt op het systeem gezet naast de oude versie (een aparte folder).
+Bij een nieuwe versie van Vesta MAIS is het soms ook nodig om een nieuwere versie van GeoDMS te gebruiken. Bij de installatie van een nieuwe Geodms-versie is het niet noodzakelijk om de oude GeoDMS versie te verwijderen. Verwijderen dient bij voorkeur niet te worden gedaan indien men oude modelresultaten opnieuw zou willen berekenen (waarvoor de oude versie van GeoDMS noodzakelijk is om deze in te lezen). Een nieuwe versie van de Geodms wordt op het systeem gezet naast de oude versie (een aparte folder).
 
   
