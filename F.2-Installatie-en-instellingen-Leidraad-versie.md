@@ -44,7 +44,7 @@ _Voorbeeld van installatiescherm voor versie 7.182_
 De installatie van de Crimson Editor (ten behoeve van het raadplegen van de code) en Python (voor de verwerking van de resultaten) wijken niet af van de default versie van Vesta MAIS. Ook de handelingen voor het updaten van het model wijken niet af. Voor deze stappen verwijzen we je door naar pagina [[B.1 Installeren]]. Indien deze stappen al doorlopen zijn voor de installatie van de default versie van Vesta MAIS hoeven de stappen niet nogmaals doorlopen te worden.
 
 ## Instellingen Aanpassen
-Na installatie van de Leidraad versie van Vesta MAIS dienen de juiste instellingen gekozen te worden. De onderstaande afbeeldingen laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand 'GeoDmsGui.exe' (versie 7.202) verschijnt de volgende vrijwel lege GUI-interface van Vesta MAIS met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder).
+Na installatie van de Leidraad versie van Vesta MAIS dienen de juiste instellingen gekozen te worden. De onderstaande afbeeldingen laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand 'GeoDmsGui.exe' (versie 7.202) verschijnt de vrijwel lege GUI-interface.
 
 * Vervolgens dient een model file geopend te worden waarin de model configuratie waarden zijn opgeslagen. Kies voor de menu-optie 'File' en vervolgens in het uitklapmenu voor 'Open Configuration File'.
      
@@ -57,7 +57,7 @@ Na installatie van de Leidraad versie van Vesta MAIS dienen de juiste instelling
 Check in het menu onder het tabblad 'General Settings' dat de volgende paden/instellingen goed staan:
 * Er dient een een vink te staan voor de opties: Administrator mode, Parallel Processing 1 (tile based), Show State Colors in TreeView, Suspend View Updates to favour GUI en PP2 (multiple calculation steps simultaneously).  
 * De LocalDataDir dient te staan op: `C:\Vesta-Leidraad\LD` (indien niet is afgeweken van de geadviseerde paden). 
-* De SourceDataDir dient te staan op: `C:\Vesta\SourceData[versienummer]`. (indien niet is afgeweken van de geadviseerde paden). 
+* De SourceDataDir dient te staan op: `C:\Vesta-Leidraad\SourceDataLeidraad[datum]` (indien niet is afgeweken van de geadviseerde paden). 
 * Kopje External programs, DMS Editor: Het pad naar de executable van de Crimson Editor. Dit pad wordt als volgt: `C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"`
     
 [[images/setup_options_geodms7182.jpg]]
