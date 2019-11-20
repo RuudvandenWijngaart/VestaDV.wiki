@@ -32,4 +32,37 @@ In de Windowsverkenner ziet dat er als volgt uit:
 [[images/mapstructuur_vestaleidraad.jpg]]
 
 ## Installatie GeoDMS software
+GeoDMS wordt gebruikt als de grafische interface van het model. De Leidraad versie van Vesta MAIS gebruikt een afwijkende GeoDMS versie in vergelijking met de default versie van Vesta MAIS. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
 
+* Browse naar [deze webpagina](http://wiki.objectvision.nl/index.php/GeoDms_Setups) en selecteer: GeoDms Version 7.182.
+* Klik vervolgens in het volgende scherm op _x64_ om GeoDms te downloaden.
+* Kies tijdens de installatie van GeoDms voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
+
+[[images/setup_geodms7182.jpg]]
+_Voorbeeld van installatiescherm voor versie 7.182_
+
+## Installatie overige software en updaten van het model
+De installatie van de Crimson Editor (ten behoeve van het raadplegen van de code) en Python (voor de verwerking van de resultaten) wijken niet af van de default versie van Vesta MAIS. Ook de handelingen voor het updaten van het model wijken niet af. Voor deze stappen verwijzen we je door naar pagina [[B.1 Installeren]]. Indien deze stappen al doorlopen zijn voor de installatie van de default versie van Vesta MAIS hoeven de stappen niet nogmaals doorlopen te worden.
+
+## Instellingen Aanpassen
+Na installatie van de Leidraad versie van Vesta MAIS dienen de juiste instellingen gekozen te worden. De onderstaande afbeeldingen laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand "GeoDmsGui.exe" (versie 7.202) verschijnt de volgende vrijwel lege GUI-interface van Vesta MAIS met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder).
+
+* Vervolgens dient een model file geopend te worden waarin de model configuratie waarden zijn opgeslagen. Kies voor de menu-optie "File" en vervolgens in het uitklapmenu voor "Open Configuration File".
+     
+* Browse naar het bestand 'Referentie.dms', dit is te vinden onder `C:\Vesta\PD\VestaDV-master\Runs` (indien gekozen is voor de geadviseerde padnamen bij installatie). Door deze file te selecteren open we het model met "refentiewaarden".
+  
+[[images/startscherm_na_installatie_vesta_stap3.jpg]]    
+
+* Er verschijnt nu een zogenaamde containerstuctuur in de linkerzijde van de GUI. Kies vervolgens voor de menu-optie "Tools" en vervolgens in het uitklapmenu voor "Options".
+
+[[images/startscherm_na_installatie_vesta_stap5.jpg]]    
+
+Check in het menu onder het tabblad 'General Settings' dat de volgende paden/instellingen goed staan:
+* Er dient een een vink te staan voor de opties: Administrator mode, Parallel Processing 1 (tile based), Show State Colors in TreeView, Suspend View Updates to favour GUI en PP2 (multiple calculation steps simultaneously).  
+* De LocalDataDir dient te staan op: `C:\Vesta\LD` (of het pad naar LD indien is afgeweken van de geadviseerde paden). 
+* De SourceDataDir dient te staan op: `C:\Vesta\SourceData[versienummer]`. (of het pad naar SourceData indien is afgeweken van de geadviseerde paden). 
+* Kopje External programs, DMS Editor: Het pad naar de executable van in dit geval de Crimson Editor. Dit zou bijvoorbeeld kunnen zijn: `C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"`
+    
+[[images/Vesta_nieuwe_versie_options_menu.jpg]]
+
+* Vervolgens dient er op de OK-knop te worden gedrukt, dan popt waarschijnlijk de melding op "new LocalDataDir only becomes active after restarting the GeoDMS". Sluit de GUI af met het zwarte kruisje in de rechterbovenhoek. GeoDMS dient vervolgens opnieuw te worden opgestart (zie wederom de eerste stap).
