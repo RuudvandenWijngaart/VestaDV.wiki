@@ -22,9 +22,9 @@ _Optioneel_: De Leidraad versie kan naast de default versie van Vesta MAIS geïn
 Na deze installatiestappen waarbij gebruik is gemaakt van de standaard paden dient de gehele folderstructuur er als volgt uit te zien:
 
 * Hoofdmap: `C:\Vesta-Leidraad`
-* PD-map: `C:\Vesta\PD`
-* LD-map: `C:\Vesta\LD`
-* SourceData-map: `C:\Vesta\SourceDataLeidraad[datum]`
+* PD-map: `C:\Vesta-Leidraad\PD`
+* LD-map: `C:\Vesta-Leidraad\LD`
+* SourceData-map: `C:\Vesta-Leidraad\SourceDataLeidraad[datum]`
 
 In de Windowsverkenner ziet dat er als volgt uit:
  
@@ -56,9 +56,9 @@ Na installatie van de Leidraad versie van Vesta MAIS dienen de juiste instelling
   
 Check in het menu onder het tabblad 'General Settings' dat de volgende paden/instellingen goed staan:
 * Er dient een een vink te staan voor de opties: Administrator mode, Parallel Processing 1 (tile based), Show State Colors in TreeView, Suspend View Updates to favour GUI en PP2 (multiple calculation steps simultaneously).  
-* De LocalDataDir dient te staan op: `C:\Vesta\LD` (of het pad naar LD indien is afgeweken van de geadviseerde paden). 
-* De SourceDataDir dient te staan op: `C:\Vesta\SourceData[versienummer]`. (of het pad naar SourceData indien is afgeweken van de geadviseerde paden). 
-* Kopje External programs, DMS Editor: Het pad naar de executable van in dit geval de Crimson Editor. Dit zou bijvoorbeeld kunnen zijn: `C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"`
+* De LocalDataDir dient te staan op: `C:\Vesta-Leidraad\LD` (indien niet is afgeweken van de geadviseerde paden). 
+* De SourceDataDir dient te staan op: `C:\Vesta\SourceData[versienummer]`. (indien niet is afgeweken van de geadviseerde paden). 
+* Kopje External programs, DMS Editor: Het pad naar de executable van de Crimson Editor. Dit pad wordt als volgt: `C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"`
     
 [[images/setup_options_geodms7182.jpg]]
 
