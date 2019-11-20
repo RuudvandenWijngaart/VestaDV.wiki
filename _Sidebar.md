@@ -51,14 +51,14 @@
   * [[E.2.3 AansluitingenBoek]]
   * [[E.2.4 Labelverdeling]]
 
-[[F) Usecase]]
-* [[F.1 Basis analyse]]
-* [[F.2 Geavanceerde analyse I]]
-* [[F.3 Geavanceerde analyse II]]
-* [[F.4 Differentiatie parameters]]
-  * [[F.4.1 UseCase Onderhoudskosten]]
-  * [[F.4.2 UseCase Distributiekosten WKO]]
+[[G) Usecase]]
+* [[G.1 Basis analyse]]
+* [[G.2 Geavanceerde analyse I]]
+* [[G.3 Geavanceerde analyse II]]
+* [[G.4 Differentiatie parameters]]
+  * [[G.4.1 UseCase Onderhoudskosten]]
+  * [[G.4.2 UseCase Distributiekosten WKO]]
 
-[[G) Documentatie Vesta wiki versies]]
+[[H) Documentatie Vesta wiki versies]]
 
 [[Opzoek tabel extent gemeenten 2017]]
