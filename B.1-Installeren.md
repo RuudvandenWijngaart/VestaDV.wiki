@@ -71,7 +71,7 @@ Ten behoeve van het raadplegen van de code dient de Crimson Editor te worden ge√
 * Klik op: _Crimson Editor 3.70 Release (Sep. 22, 2004, 1224KB) - from this site_ . 
 * Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
-[[images/setupcrimson370.jpg]]  
+[[images/setup_crimson370.jpg]]  
 
 **2. Installatie Python:** 
 Ten behoeve van verdere verwerking van de resultaten die Vesta MAIS genereert dient nog als laatste Python ge√Ønstalleerd te worden.
