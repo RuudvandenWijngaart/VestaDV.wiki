@@ -44,9 +44,9 @@ _Voorbeeld van installatiescherm voor versie 7.182_
 De installatie van de Crimson Editor (ten behoeve van het raadplegen van de code) en Python (voor de verwerking van de resultaten) wijken niet af van de default versie van Vesta MAIS. Ook de handelingen voor het updaten van het model wijken niet af. Voor deze stappen verwijzen we je door naar pagina [[B.1 Installeren]]. Indien deze stappen al doorlopen zijn voor de installatie van de default versie van Vesta MAIS hoeven de stappen niet nogmaals doorlopen te worden.
 
 ## Instellingen Aanpassen
-Na installatie van de Leidraad versie van Vesta MAIS dienen de juiste instellingen gekozen te worden. De onderstaande afbeeldingen laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand "GeoDmsGui.exe" (versie 7.202) verschijnt de volgende vrijwel lege GUI-interface van Vesta MAIS met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder).
+Na installatie van de Leidraad versie van Vesta MAIS dienen de juiste instellingen gekozen te worden. De onderstaande afbeeldingen laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand 'GeoDmsGui.exe' (versie 7.202) verschijnt de volgende vrijwel lege GUI-interface van Vesta MAIS met de volgende indeling: Treeview (links), Map/Table View (midden), Detail Pages (rechts) en de Log (onder).
 
-* Vervolgens dient een model file geopend te worden waarin de model configuratie waarden zijn opgeslagen. Kies voor de menu-optie "File" en vervolgens in het uitklapmenu voor "Open Configuration File".
+* Vervolgens dient een model file geopend te worden waarin de model configuratie waarden zijn opgeslagen. Kies voor de menu-optie 'File' en vervolgens in het uitklapmenu voor 'Open Configuration File'.
      
 * Browse naar het bestand 'S0_Referentie.dms', dit is te vinden onder `C:\Vesta-Leidraad\PD\VestaDV-VestaLeidraad[datum]\Runs` (indien gekozen is voor de geadviseerde padnamen bij installatie). Door deze file te selecteren open we het model met haar configuratie instellingen.
   
