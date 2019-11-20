@@ -71,4 +71,4 @@ Voer de volgende stap uit om het model te testen:
 
 Als het goed is verschijnt de kaart zoals in de onderstaande afbeelding. Indien dit niet het geval is, het betreffende containeritem is dan rood, is dat een teken dat er iets niet goed is gegaan. Een veel voorkomend probleem is bijvoorbeeld dat het pad naar de SourceData niet goed staat. Er verschijnen dan meldingen bij het openen van containteritems zoals "Error reading geographic reference info from" of "Cannot read data from .... because DBF Error: Cannot open .... for read (2: No such file or directory)". Voor andere issues zie [[B.3 Problemen]]. Als de containeritems goed kunnen worden geopend (er verschijnt een kaart of tabel) kan er daadwerkelijk met het model gewerkt  worden.
 
-[[images/setup_testwarmtebronnen_geodms7182]]    
+[[images/setup_testwarmtebronnen_geodms7182.jpg]]    
