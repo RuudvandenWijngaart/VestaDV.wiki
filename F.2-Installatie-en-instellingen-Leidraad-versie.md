@@ -12,11 +12,10 @@ _Optioneel_: De Leidraad versie kan naast de default versie van Vesta MAIS geïn
 
 **2. Installatie VestaDV-Leidraad project map:**
 * Ga naar de ['VestaLeidraad' branch](https://github.com/RuudvandenWijngaart/VestaDV) op de 'code' pagina van Github en klik op de groene knop "Clone or Download" en kies voor "Download zip".
-* Plaats de uitgepakte bestanden (de map VestaDV-Leidraad[versienummer]) in de map genaamd `PD`.
+* Plaats de uitgepakte bestanden (de map VestaDV-VestaLeidraad[datum]) in de map genaamd `PD`.
 
 **3. Installatie Vesta Leidraad SourceData:**
 * Download de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/Leidraad/SD_VestaLeidraadOktober2019.zip]].
-
 * Pak deze bestanden uit in de `Vesta-Leidraad` hoofd-folder. Gebruik hiervoor zip-software zoals WinRAR of 7Zip. De standaard Windows zip-software werkt hiervoor niet (!). De zip-file is password-protected en kan worden opgevraagd bij het Vesta MAIS team van PBL (zie hiervoor pagina [[B.1 Installeren]]). _Het password is hetzelfde als bij de default versie van Vesta MAIS._ 
 * Na het uitpakken van de source data wordt de map `Leidraad` aangemaakt. Voor gemak hernoem deze map naar `SourceDataLeidraad[datum]`, waarbij [datum] staat voor het moment wanneer deze sourcedata is vrij gegeven (bijvoorbeeld: Oktober2019).
 
@@ -49,20 +48,27 @@ Na installatie van de Leidraad versie van Vesta MAIS dienen de juiste instelling
 
 * Vervolgens dient een model file geopend te worden waarin de model configuratie waarden zijn opgeslagen. Kies voor de menu-optie "File" en vervolgens in het uitklapmenu voor "Open Configuration File".
      
-* Browse naar het bestand 'Referentie.dms', dit is te vinden onder `C:\Vesta\PD\VestaDV-master\Runs` (indien gekozen is voor de geadviseerde padnamen bij installatie). Door deze file te selecteren open we het model met "refentiewaarden".
+* Browse naar het bestand 'S0_Referentie.dms', dit is te vinden onder `C:\Vesta-Leidraad\PD\VestaDV-VestaLeidraad[datum]\Runs` (indien gekozen is voor de geadviseerde padnamen bij installatie). Door deze file te selecteren open we het model met haar configuratie instellingen.
   
-[[images/startscherm_na_installatie_vesta_stap3.jpg]]    
+[[images/setup_config_geodms7182.jpg]]    
 
-* Er verschijnt nu een zogenaamde containerstuctuur in de linkerzijde van de GUI. Kies vervolgens voor de menu-optie "Tools" en vervolgens in het uitklapmenu voor "Options".
-
-[[images/startscherm_na_installatie_vesta_stap5.jpg]]    
-
+* Er verschijnt nu een zogenaamde containerstuctuur in de linkerzijde van de GUI. Kies vervolgens voor de menu-optie 'Tools' en vervolgens in het uitklapmenu voor 'Options'.
+  
 Check in het menu onder het tabblad 'General Settings' dat de volgende paden/instellingen goed staan:
 * Er dient een een vink te staan voor de opties: Administrator mode, Parallel Processing 1 (tile based), Show State Colors in TreeView, Suspend View Updates to favour GUI en PP2 (multiple calculation steps simultaneously).  
 * De LocalDataDir dient te staan op: `C:\Vesta\LD` (of het pad naar LD indien is afgeweken van de geadviseerde paden). 
 * De SourceDataDir dient te staan op: `C:\Vesta\SourceData[versienummer]`. (of het pad naar SourceData indien is afgeweken van de geadviseerde paden). 
 * Kopje External programs, DMS Editor: Het pad naar de executable van in dit geval de Crimson Editor. Dit zou bijvoorbeeld kunnen zijn: `C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"`
     
-[[images/Vesta_nieuwe_versie_options_menu.jpg]]
+[[images/setup_options_geodms7182.jpg]]
 
 * Vervolgens dient er op de OK-knop te worden gedrukt, dan popt waarschijnlijk de melding op "new LocalDataDir only becomes active after restarting the GeoDMS". Sluit de GUI af met het zwarte kruisje in de rechterbovenhoek. GeoDMS dient vervolgens opnieuw te worden opgestart (zie wederom de eerste stap).
+
+## Testen of alles werkt
+Voer de volgende stap uit om het model te testen:
+
+* Browse in de containerstructuur naar: `/Invoer/RuimtelijkeData/WarmteBronnen/RestWarmte/BronSelecties/StartJaar/Bronnen/TypeInfoList_rel` (dubbelklik of CTRL+M).
+
+Als het goed is verschijnt de kaart zoals in de onderstaande afbeelding. Indien dit niet het geval is, het betreffende containeritem is dan rood, is dat een teken dat er iets niet goed is gegaan. Een veel voorkomend probleem is bijvoorbeeld dat het pad naar de SourceData niet goed staat. Er verschijnen dan meldingen bij het openen van containteritems zoals "Error reading geographic reference info from" of "Cannot read data from .... because DBF Error: Cannot open .... for read (2: No such file or directory)". Voor andere issues zie [[B.3 Problemen]]. Als de containeritems goed kunnen worden geopend (er verschijnt een kaart of tabel) kan er daadwerkelijk met het model gewerkt  worden.
+
+[[images/setup_testwarmtebronnen_geodms7182]]    
