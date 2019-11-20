@@ -51,7 +51,7 @@
   * [[E.2.3 AansluitingenBoek]]
   * [[E.2.4 Labelverdeling]]
 
-[[F) Vesta MAIS en de Leidraad]]
+[[F) Vesta MAIS in de Leidraad]]
 * [[F.1 Wat doet de Leidraad versie?]]
 * [[F.2 Installatie en instellingen Leidraad versie]]
 * [[F.3 Bediening van Leidraad versie]]
