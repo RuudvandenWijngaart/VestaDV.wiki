@@ -48,21 +48,18 @@ Na deze installatiestappen waarbij gebruik is gemaakt van de standaard paden die
 
 In de Windowsverkenner ziet dat er als volgt uit:
  
-[[images/mapsstructuur_vesta.jpg]]
+[[images/mapstructuur_vesta.jpg]]
 
 ## Installatie GeoDMS software
 GeoDMS wordt gebruikt als de grafische interface van het model. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
   
-* Browse naar [deze webpagina](http://wiki.objectvision.nl/index.php/GeoDms_Setups) en selecteer: GeoDms Version 7.202. _(Let op: indien je het VestaLeidraadOktober2019 model wilt gebruiken, selecteer: GeoDms Version 7.182._
-
+* Browse naar [deze webpagina](http://wiki.objectvision.nl/index.php/GeoDms_Setups) en selecteer: GeoDms Version 7.202. _
 * Klik vervolgens in het volgende scherm op _x64_ om GeoDms te downloaden. 
 * Kies tijdens de installatie van GeoDms voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
-[[images/installatieschermen_setup_geodms7182.jpg]]
+[[images/setup_geodms7202.jpg]] 
 
-[[images/installatieschermen_setup_geodms7182_2.jpg]]  
-
-_Voorbeeld van installatiescherm voor versie 7.182_
+_Voorbeeld van installatiescherm voor versie 7.202_
 
 ## Installatie overige software
 Twee aditionele software programma's zijn nodig om het Vesta MAIS-model volledig te kunnen besturen:
@@ -74,10 +71,10 @@ Ten behoeve van het raadplegen van de code dient de Crimson Editor te worden ge�
 * Klik op: _Crimson Editor 3.70 Release (Sep. 22, 2004, 1224KB) - from this site_ . 
 * Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
-[[images/crimson_editor_setup_370.jpg]]  
+[[images/setupcrimson370.jpg]]  
 
 **2. Installatie Python:** 
-Ten behoeve van verdere verwerking van de resultaten die Vesta MAIS genereerd dient nog als laatste Python geïnstalleerd te worden.
+Ten behoeve van verdere verwerking van de resultaten die Vesta MAIS genereert dient nog als laatste Python geïnstalleerd te worden.
 * Ga naar [deze webpagina](https://www.python.org/download/releases/2.7).
 * Browse een stukje naar beneden en kies: _Windows X86-64 MSI Installer (2.7.0) 1 (sig)_.
 * Tijdens de installatie, kies voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
