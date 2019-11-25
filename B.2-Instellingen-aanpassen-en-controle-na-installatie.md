@@ -18,7 +18,7 @@ Check in het menu onder het tabblad 'General Settings' dat de volgende paden/ins
 * De SourceDataDir dient te staan op: `C:\Vesta\SourceData[versienummer]`. (of het pad naar SourceData indien is afgeweken van de geadviseerde paden). 
 * Kopje External programs, DMS Editor: Het pad naar de Crimson Editor. Dit pad wordt als volgt: `C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"`
     
-[[images/setup_options_geodms7202.jpg]]
+[[images/settings_options_geodms7202.jpg]]
 
 * Vervolgens dient er op de OK-knop te worden gedrukt, dan popt waarschijnlijk de melding op "new LocalDataDir only becomes active after restarting the GeoDMS". Sluit de GUI af met het zwarte kruisje in de rechterbovenhoek. De executable dient vervolgens opnieuw te worden opgestart (zie wederom de eerste stap).      
 
