@@ -1,4 +1,4 @@
-In dit onderdeel wordt de Leidraad versie van het Vesta MAIS model uitgelicht. Dit onderdeel brengt ondersteuning voor de modelleurs die met deze versie van het model willen rekenen.
+De werking van de 'default' versie van Vesta MAIS wordt besproken in onderdeel A tot E. De leidraad-versie van Vesta MAIS wijkt af van de default versie van Vesta MAIS. In dit onderdeel wordt de Leidraad versie van het Vesta MAIS model uitgelicht. Dit onderdeel brengt ondersteuning voor de modelleurs die met deze versie van het model willen rekenen.
 
 **Onderdeel F is als volgt ingedeeld:**
 * Op pagina [[F.1 Wat doet de Leidraad versie?]] wordt uiteen gezet waarin de Leidraad versie verschilt met de 'default' versie van Vesta MAIS. Een opsomming van de voor- en nadelen van de verschillende versies wordt gegeven.
