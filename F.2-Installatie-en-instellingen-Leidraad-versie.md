@@ -67,7 +67,7 @@ Check in het menu onder het tabblad 'General Settings' dat de volgende paden/ins
 Als laatste stap moet een kleine aanpassing gemaakt worden in het bestand Vergelijking.dms ten behoeve van het gebruik van de gewenste 'Configuration settings' in GeoDMS. Hierbij moeten de volgende stappen worden doorlopen:
 
 * Open Vergelijking.dms. Dit bestand is te vinden onder het volgende pad: `C\Leidraad-Vesta\PD\VestaDV-VestaLeidraadOktober2019\CombineerRuns\Vergelijking.dms`
-* Voeg onder de container 'Vergelijking' de volgende regel code toe: `#include <%projDir%/model/ConfigSettings.dms`
+* Voeg onder de container 'Vergelijking' de volgende regel code toe: `#include <%projDir%/model/ConfigSettings.dms>`
 
 [[images/setup_configsettings_vergelijking.jpg]]
 
