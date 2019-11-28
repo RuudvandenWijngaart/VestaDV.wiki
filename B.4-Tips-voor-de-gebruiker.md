@@ -29,8 +29,7 @@ Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te prese
 
 ### Meerdere resultaten weergeven met GUI
 
-Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 overzicht via de table view. In het figuur hieronder hebben we de resultaten weergegeven m.b.t. de vraag naar warmte voor de woningen in 2020 (`/Resultaten/R1_2020/PlanRegioResults/Hoofdindicatoren/H1_vraag_warmtetotaal/`). Na het openen van deze resultaten met de table view zien we alleen de warmtevraag variabele met een ID variabele (die de woningen representeren). Indien we willen weten waar deze woningen staan kunnen we andere variabelen slepen in de table view. In het figuur hieronder hebben we vervolgens de variabele ‘I04_Wijknaam’ en ‘I06_Gemeentenaam’ in het overzicht gesleept (`/Resultaten/R1_2020/PlanRegioResults/Statistisch/%Variabele%/`). Nu zien we in welke wijk en gemeente deze woningen staan met de respectievelijke warmtevraag.
-
+Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 overzicht via de table view. In het figuur hieronder hebben we de resultaten weergegeven m.b.t. de metervraag naar warmte van warmtenetten per buurt in 2020 (`/Resultaten/R1_2020/EnergyResults/Metervraag/gebouwen/WarmteKoudeLevering/V_warmte`). Na het openen van deze resultaten met de table view zien we alleen de metervraag variabele met een ID variabele (die de buurten representeren). Indien we willen weten welke buurten hoort bij de betreffende metervraag kunnen we hulp variabelen slepen in de table view. In het figuur hieronder hebben we vervolgens de variabele 'BU_NAAM' en ‘GM_NAAM’ in het overzicht gesleept (`/Invoer/RuimtelijkeData/StudieGebied/Buurt/[BU_NAAM en GM_NAAM]/`). Nu zien we bij welke buurt en gemeente de metervraag naar warmte hoort.
 [[images/dataslepengui.jpg]]
 
 Meerdere variabelen kunnen in een table overview gesleept worden wanneer zij eenzelfde Domain Unit hebben. Of variabelen eenzelfde Domain Unit hebben kan controleert worden door in de GUI aan de rechterkant naar de 'Detail pages' te gaan en op ‘properties’ te klikken wanneer een variabele geselecteerd is.
@@ -48,7 +47,7 @@ Resultaten uit de table-overview van de GUI kunnen geëxporteerd worden naar een
 
 [[images/juistexport.jpg]]
 
-* Klik linkbovenin op de ‘Save to file as semicolon delimited tekst’ om de resultaten op te slaan. De resultaten worden nu weggeschreven in `C:\Vesta\LD\VestaDV-master_x\results\result.csv`.
+* Klik linkbovenin op de ‘Save to file as semicolon delimited tekst’ om de resultaten op te slaan. De resultaten worden nu weggeschreven in `%LocalDataDir%\results\result.csv`.
 
 Indien de geselecteerde datapunten deels oranje zijn gearceerd, worden de oranje gearceerde datapunten niet geëxporteerd (zie figuur hieronder). Dit gebeurt wanneer bij het selecteren een kolom met variabele naam wordt geselecteerd in plaats van een willekeurige datapunt. Zorg ervoor dat een datapunt wordt geselecteerd en alle datapunten blauw worden gearceerd.
 
