@@ -22,11 +22,11 @@ De BAG wordt elke werkdag ge-update door de gemeenten en om deze reden kan de in
 
 In de datum-folder staan vervolgens de volgende folders/bestanden:
 
-- **nummeraanduiding.fss: met adresgegevens van objecten ten behoeve van koppelingen e.d.**
+- **nummeraanduiding.fss:** met adresgegevens van objecten ten behoeve van koppelingen e.d.
 
-- **pand.fss: Met informatie over polygoon-pandgeometrieën met o.a. het bouwjaar**
+- **pand.fss:** Met informatie over polygoon-pandgeometrieën met o.a. het bouwjaar.
 
-- **vbo.fss: Met informatie over de verblijfsobjecten (puntbestand) met o.a. de functie en het oppervlak.**
+- **vbo.fss:** Met informatie over de verblijfsobjecten (puntbestand) met o.a. de functie en het oppervlak.
 
 Voor panden is extra informatie gekoppeld die niet standaard in de BAG zit. Het gaat om het woningtype en om het aantal verdiepingen van een pand. Deze zijn in het snapshot proces in de BAG-tool gekoppeld. Voor informatie over de gebruikte datamodel-objecten zie onder andere:
 
@@ -68,12 +68,8 @@ Let op: In tegenstelling tot nieuwbouw betreft het geen absolute aantallen maar 
 Voor het aantal gesloopte woningen (Verblijfsobjecten) zie het aantal 0-waarden in het Vesta MAIS containeritem:
 `/TussenResultaten/J2020/BebouwingsComponenten/BestaandeWoning/RuimtelijkeVraagComponent/ResterendFactorBase`
 
-### Nota bene
-De **Utiliteit** en **Glastuinbouw** is op een gelijksoortige wijze geïmplementeerd.
+Nota bene: De **Utiliteit** en **Glastuinbouw** is op een gelijksoortige wijze geïmplementeerd.
 
-## Klimaat
-Het klimaat verschilt binnen Nederland, zo zitten er temperatuurverschillen tussen het Zuidwesten van Nederland en het Noordoosten. Vanwege de ruimtelijke opzet van Vesta MAIS is het mogelijk om deze verschillen in temperatuur mee te nemen in de afwegingen van de verschillende energie gerelateerde opties. Hieronder wordt de kaart gegeven van Nederland zoals deze er op dit moment in zit, waarbij deze effecten in de toekomst veranderen.
 
-[[images/overzicht_geodms_GUI.jpg]]
 
 
