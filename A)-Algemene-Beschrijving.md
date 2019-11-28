@@ -6,7 +6,7 @@ Het Vesta MAIS-model weegt de kosten van gebouwmaatregelen om energie te bespare
 
 De rekentijd van Vesta MAIS varieert van enkele minuten tot een uur afhankelijk van het aantal zichtjaren, maatregelen, de gewenste uitvoer en de hardware. Vesta MAIS wordt gemodelleerd met de GeoDMS software die is ontwikkeld door ObjectVision. Het model wordt gebruikt door experts van het  PBL en TNO en sinds januari 2017 wordt Vesta MAIS ook via deze GitHub-pagina als open source aangeboden waardoor ook andere organisaties het kunnen gebruiken.
 
-Gebruikers kunnen de Wiki doorlopen om een betere indruk te krijgen hoe het Vesta MAIS model werkt en bediend kan worden. Deze Wiki behandelt de 'default' versie van het Vesta MAIS-model als uitgangspunt. Vesta MAIS wordt in aangepaste vorm gebruikt in de Startanalyse als onderdeel van de Leidraad Transitievisie Warmte. Indien u meer wilt weten over de werking en het gebruik van specifiek de Leidraad versie van Vesta MAIS, ga dan naar onderdeel [[F) Vesta MAIS in de Leidraad]].
+**Belangrijk:Gebruikers kunnen de Wiki doorlopen om een betere indruk te krijgen hoe het Vesta MAIS model werkt en bediend kan worden. Deze Wiki behandelt de 'default' versie van het Vesta MAIS-model als uitgangspunt. Vesta MAIS wordt in aangepaste vorm gebruikt in de Startanalyse als onderdeel van de Leidraad Transitievisie Warmte. Indien u meer wilt weten over de werking en het gebruik van specifiek de Leidraad versie van Vesta MAIS, ga dan naar onderdeel [[F) Vesta MAIS in de Leidraad]].**
 
 **Verder in onderdeel A:**
 * De sub-pagina [[A.1 Functioneel ontwerp en Rekenregels]] geeft u meer informatie over de ontwikkelingsgeschiedenis van het model, de ontwerpdocumenten én rekenregels. 
