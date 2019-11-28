@@ -1,4 +1,4 @@
-In dit onderdeel worden de benodigde stappen om met het Vesta MAIS-model te kunnen gaan werken uiteengezet. 
+In dit onderdeel worden de benodigde stappen om met het Vesta MAIS-model te kunnen gaan werken uiteengezet. Houd rekening mee dat dit onderdeel betrekking heeft op de installatie van de default versie van Vesta MAIS. Indien je de Leidraad versie van Vesta MAIS wilt installeren, ga dan naar onderdeel F.
 
 **Onderdeel B is als volgt ingedeeld:**
 * Op de pagina [[B.1 Installeren]] wordt stapsgewijs uitgelegd welke programma's en instellingen er moeten worden geïnstalleerd om met het Vesta model te kunnen werken.
