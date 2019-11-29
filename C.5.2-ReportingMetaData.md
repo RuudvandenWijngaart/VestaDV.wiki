@@ -2,4 +2,4 @@
 
 * **Locatie:** `/model/ReportingMetaData`
 
-* **Hoe werkt het?:**  Net als bij de eerder beschreven [[rekenschema's| C.5.1 CalculationSchemes]] worden in de containers Accounting en Transformations rekenschema's aangeroepen. Deze schema's bevatten weinig parameters vanwaar het voor de meeste gebruikers niet nodig zal zijn om wijzigingen aan te brengen in deze schema's.
+* **Hoe werkt het?:**  Net als bij de eerder beschreven [[rekenschema's| C.6.1 CalculationSchemes]] worden in de containers Accounting en Transformations rekenschema's aangeroepen. Deze schema's bevatten weinig parameters vanwaar het voor de meeste gebruikers niet nodig zal zijn om wijzigingen aan te brengen in deze schema's.
