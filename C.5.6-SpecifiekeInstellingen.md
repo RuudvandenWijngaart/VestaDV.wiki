@@ -1,0 +1,5 @@
+* **Beschrijving:** De container SpecifiekeInstellingen bevindt zich in de configuratiestructuur onder 'invoer', maar is in de code terug te vinden op het hoogsteniveau: in de runfile.
+
+* **Locatie:** `/Invoer/SpecifiekeInstellingen`
+
+* **Hoe werkt het?** Zoals ook beschreven in het onderdeel [[D.1 Doorrekening van een run]] wordt deze container gebruikt om de overervingsstructuur van de verschillende zichtjaren van het model te initialiseren. Allereerst worden de basis instellingen toegekend aan het startjaar in de container Startjaar. Vervolgens, wordt voor de daaropvolgende zichtjaren aangegeven welke instellingen er gelden. Standaard geldt voor 2020 de instellingen uit de container Toekomst Stap1 (ingelezen uit Toekomst.dms). In SpecifiekeInstellingen kan tevens de verwijzing naar de energieprijsbestanden aangepast worden (prijzenbron).
