@@ -8,9 +8,9 @@
 
 De basis instellingen vermelden de instellingen voor het startjaar van de doorrekening. Dit bestand wordt bovendien tevens gebruikt als basis voor de overige instellingen per zichtjaar, zie voor een uitleg van de overervingsstructuur [[deze pagina|D.1 Doorrekening van een run]]. 
 
-Pad in de GUI: `/Invoer/DefaultInstellingen/Basis`
+* Pad in de GUI: `/Invoer/DefaultInstellingen/Basis`
 
-Pad op uw computer: `%ProjDataDir%\Runs\DefaultSettings\Basis.dms`
+* Pad op uw computer: `%ProjDir%\Runs\DefaultSettings\Basis.dms`
 
 ### Beschrijving van de instellingen
 
@@ -108,15 +108,15 @@ De laatste instelling is de GroenGasFactor, deze factor geeft aan welk aandeel v
 
 ## De toekomstigeinstellingen
 
-De toekomst instellingen vermelden de instellingen komend ná het startjaar van de doorrekening. Standaard zijn er twee rekenstappen die de instellingen van de toekomstige jaren (2020, 2030, 2040 en 2050) kunnen veranderen. De gebruiker kan ook zelf zelf meer van deze rekenstappen aanmaken om te variëren in de instellingen vanaf 2020, 2030, 2040 en 2050. Zie hiervoor ook de uitleg van de overervingsstructuur op [[deze pagina|D.1 Doorrekening van een run]].
+De toekomst instellingen vermelden de instellingen komend ná het startjaar van de doorrekening. Standaard zijn er twee stappen aangemaakt die de instellingen van de toekomstige jaren (2020, 2030, 2040 en 2050) kunnen veranderen. De gebruiker kan ook zelf zelf meer van deze stappen aanmaken om te variëren in de instellingen voor 2020, 2030, 2040 en 2050.
 
-Pad in de GUI: `/Invoer/DefaultInstellingen/Toekomst`
+* Pad in de GUI: `/Invoer/DefaultInstellingen/Toekomst`
 
-Pad op uw computer: `%ProjDataDir%\Runs\DefaultSettings\Toekomst.dms`
+* Pad op uw computer: `%ProjDir%\Runs\DefaultSettings\Toekomst.dms`
 
 ### Beschrijving van de instellingen
 
-De toekomstige instellingen geven aan waar de modelleur wilt afwijken van de basisinstellingen zoals deze zijn opgesteld voor het startjaar. Hierbij geldt het principe dat wanneer er niks wordt opgegeven in Toekomst.dms er uit wordt gegaan van de instellingen in Basis.dms. Standaard zijn er twee aanpassingen ten opzichte van de basis instellingen gedefineerd, namelijk de instellingen voor energiebesparing en gebiedsopties. Het is mogelijk om per toekomstige zichtjaar te differentiëren in de toekomstige instellingen middels verschillende rekenstappen. De rekenstappen in toekomstige zichtjaren werken met een overervingsstructuur, deze wordt verder toegelicht in de [[runfile|D.1 Doorrekening van een run]].
+De toekomstige instellingen geven aan waar de modelleur wilt afwijken van de basisinstellingen zoals deze zijn opgesteld voor het startjaar. Hierbij geldt het principe dat wanneer er niks wordt opgegeven in Toekomst.dms er uit wordt gegaan van de instellingen in Basis.dms. Standaard zijn er twee aanpassingen ten opzichte van de basis instellingen gedefineerd, namelijk de instellingen voor energiebesparing en gebiedsopties. Het is mogelijk om per toekomstige zichtjaar te differentiëren in de toekomstige instellingen middels verschillende stappen. De stappen in toekomstige zichtjaren werken met een overervingsstructuur, deze wordt verder toegelicht in de [[runfile|D.1 Doorrekening van een run]].
 
 Standaard wordt in Toekomst.dms energiebesparing toegepast wanneer dit rendabel is. Dit wordt ingesteld doordat de instelling “SpringMeestRendabel” op ‘True’ staat. Deze rentabiliteitsafweging wordt uitgevoerd voor alle besparingsopties waar ‘Always’ is ingevuld, dus wanneer er staat ‘Criteria/Always’ dan wordt deze overgang meegenomen in de rentabiliteitsafweging. De schilsprong wordt alleen gedaan wanneer deze rendabel is, waarbij het natuurlijk ook kan zijn dat er meerdere schilsprongen rendabel zijn. Hierbij wordt de meest rendabele optie voor de eigenaar dan geselecteerd. 
 
