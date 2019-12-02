@@ -7,7 +7,7 @@
 * **Locatie:** `/Invoer/energieprijzen`
 
 * **Hoe werkt het?:**
-De energieprijzen bestanden zijn te vinden op de volgende locatie: `%ProjDataDir%\data`. Op dit moment staan hier verschillende .csv-bestanden, waarbij de energieprijzen worden beschreven in de volgende bestanden:
+De energieprijzen bestanden zijn te vinden op de volgende locatie: `%ProjDir%\data`. Op dit moment staan hier verschillende .csv-bestanden, waarbij de energieprijzen worden beschreven in de volgende bestanden:
 
   * 20190909_Energieprijzen_KEV2019_Gas
   * 20190909_Energieprijzen_KEV2019_Elek
