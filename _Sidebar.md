@@ -54,9 +54,10 @@
   * [[E.2.4 Labelverdeling]]
 
 [[F) Vesta MAIS in de Leidraad]]
-* [[F.1 Wat doet de Leidraad versie]]
+* [[F.1 Afbakening van de Leidraad]]
 * [[F.2 Installatie en instellingen Leidraad versie]]
-* [[F.3 Bediening van Leidraad versie]]
+* [[F.3 Het gebruik van Vesta MAIS in de Startanalyse]]
+* [[F.4 Bediening van Leidraad versie]]
 
 [[G) Usecase]]
 * [[G.1 Basis analyse]]
