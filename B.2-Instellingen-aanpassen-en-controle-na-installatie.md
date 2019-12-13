@@ -13,7 +13,7 @@ De onderstaande afbeeldingen laten de stappen zien die doorlopen dienen te worde
 * Er verschijnt nu een zogenaamde containerstuctuur in de linkerzijde van de GUI. Kies vervolgens voor de menu-optie 'Tools' en vervolgens in het uitklapmenu voor 'Options'.
    
 Check in het menu onder het tabblad 'General Settings' dat de volgende paden/instellingen goed staan:
-* Er dient een een vink te staan voor de opties: Show Hidden Items, Parallel Processing 1 (tile based), Show State Colors in TreeView, Suspend View Updates to favour GUI en PP2 (multiple calculation steps simultaneously).  
+* Er dient een een vink te staan voor de opties: Show Hidden Items, TraceLogFile, Parallel Processing 1 (tile based), Show State Colors in TreeView, Suspend View Updates to favour GUI en PP2 (multiple calculation steps simultaneously).  
 * De LocalDataDir dient te staan op: `C:\Vesta\LD` (of het pad naar LD indien is afgeweken van de geadviseerde paden). 
 * De SourceDataDir dient te staan op: `C:\Vesta\SourceData[versienummer]`. (of het pad naar SourceData indien is afgeweken van de geadviseerde paden). 
 * Kopje External programs, DMS Editor: Het pad naar de Crimson Editor. Dit pad wordt als volgt: `C:\Program Files (x86)\Crimson Editor\cedt.exe /L:%L "%F"`
