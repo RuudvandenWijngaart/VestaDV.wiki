@@ -22,3 +22,18 @@ Voor meer informatie over de strategieën verwijzen we je naar de Startanalyse [
 
 [[images/startanalyse_strategie]]
 
+## Voordelen van de verschillende versies ten opzicht van elkaar
+Hieronder wordt een overzicht van de voordelen van de Leidraad versie ten opzicht van de default versie van Vesta MAIS gepresenteerd.
+
+**Voordelen Leidraad versie:**
+* De Leidraad versie van het Vesta MAIS model is niet 'volgorde afhankelijk' voor het toewijzen van een warmtetechniek aan een buurt. De default versie is dat wel en wijst daarmee de _eerst_ rendabele warmtetechniek (die het eerst wordt aangeroepen in de code) toe aan een gebouw.
+* Het rekenniveau van de Leidraad versie is op buurtniveau. Dit niveau sluit beter aan bij de buurt- of wijkaanpak die gemeenten voor ogen hebben in hun Transitievisie warmte. Een buurt of wijkaanpak lijdt ook tot mogelijke schaalvoordelen in de uitrol van warmtetechnieken. Daarom is het presenteren van resultaten op buurtniveau gewenst.
+* De Leidraad versie heeft verschillende uitgebreide datapakketten en exports klaar staan voor gebruik. Hierdoor kan je snel en gemakkelijke de belangrijkste resultaten verkrijgen.
+* De resultaten van de Leidraad versie zijn gemakkelijker en eenduidiger te interpreteren en te vergelijken. Per buurt wordt namelijk één schillabel (B) en één techniek opgelegd per buurt. Dit zorgt voor een eenduidige vergelijking van de nationale kosten per techniek per buurt (maar ook tussen verschillend buurten).
+
+**Voordelen default versie:**
+* In de default versie kan je ervoor kiezen om een aanleg afweging te maken op basis van rentabiliteit, laagste nationale kosten of een optie op te leggen (forceren). Deze versie is flexibeler. Er is immers meer ruimte om zelf je run te definiëren.
+* Warmtenetten worden in de default versie niet opgeknipt en blijven dus intact, in tegenstelling tot de Leidraad versie. De Leidraad versie berekent de kosten voor een warmtenet op basis van de investeringen en het gebruik in de buurt. Echter, normaliter worden de kosten van een warmtenet niet gealloceerd aan specifiek een buurt. Hierdoor kunnen de kosten voor een warmtenet in een buurt een licht vertekend beeld  geven.
+* Vaak zijn er verschillende type woningen binnen een buurt. Omdat de default versie op gebouwniveau rekent is het mogelijk om een heterogene buurt met verschillende warmtetechnieken door te rekenen ten opzicht van slechts één warmtetechniek per buurt met de Leidraad versie. Hierdoor krijgt elke type gebouw binnen een buurt de 'optimale' warmtetechniek.
+* De default versie rekent met meerdere zichtjaren. Hierdoor kan de gebruiker transitiepaden van de toekomst verkennen. De Leidraad versie rekent met slechts één zichtjaar.
+
