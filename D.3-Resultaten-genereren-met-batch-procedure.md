@@ -1,9 +1,9 @@
-Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker toekomstscenario’s heeft gedefinieerd middels [[runfiles | D.1 Doorrekening van een run]] en deze data nu wil omzetten in analyseerbare resultaten. 
+Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker toekomstscenario’s heeft gedefinieerd middels [[runfiles | D.1 Doorrekening van een run]] en deze data nu wil omzetten in analyseerbare resultaten. Standaard wordt met de batch procedure alle resultaten in het model berekend. De gebruiker kan ook ervoor kiezen om slechts een selectie van resultaten door te rekenen.
 
 Belangrijk om hierbij te vermelden is dat de stappen die op deze pagina worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta MAIS is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
 
-## Stappenplan
-In de map 'Runs' (locatie: `%ProjDir%\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals opgezet in onderdeel [[D.1 Doorrekening van een run]]. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta MAIS te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd.
+## Stappenplan batch procedure
+In de map 'Runs' (locatie: `%ProjDir%\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals opgezet in onderdeel [[D.1 Doorrekening van een run]]. Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta MAIS te draaien in batch-mode is er niet een grote knop met ' Start'  erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd. Met de batch procedure worden alle resultaten in het model berekend. Indien de gebruiker slechts een selectie wil van de resultaten, bekijk dan ook het paragraaf _Selectie van resultaten met batch procedure_.
 
 Hiervoor moeten een aantal stappen worden doorlopen:
 
@@ -43,3 +43,6 @@ Het eindresultaat van deze stap kunnen dus bijvoorbeeld 5 mappen met resultaten 
 Bij het veelvuldig draaien van runs kan het handig zijn om enige kennis te bezitten van de functie en werking van de Local Data (LD) map en de CalcCache daarin waarin (tussen)resultaten worden opgeslagen. Bij foutmeldingen in het MS-DOS scherm kan het soms noodzakelijk zijn de folders in deze Local Data map geheel te wissen. Voor meer info, zie de volgende [link](http://www.objectvision.nl/geodms/calccache-guide).
 
 Voor meer informatie over het gebruik van de GeoDmsRun.exe, zie de volgende [link](http://www.objectvision.nl/geodms/users-guide/geodms-run).
+
+## Selectie van resultaten met batch procedure
+**Wordt binnenkort geüpdatet**
