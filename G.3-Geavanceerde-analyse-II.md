@@ -1,10 +1,10 @@
-In de geavanceerde analyse II gaan we zelf een run defineren met een afwijkende start- en toekomstjaar. Vervolgens gaan we deze zelfgemaakte run en de standaard 'referentie' run doorrekenen met de batch procedure. Tenslotte gaan we de resultaten van de zelf gemaakte run vergelijken met de resultaten van de Referentie run. Meer informatie over deze onderwerpen:
-* Defineren van runfiles: [[D.1 Doorrekening van een run]]
-* Veranderen van de toekomst jaren: [[C.4.4 DefaultInstellingen]]
+In de geavanceerde analyse II gaan we zelf een run definiëren met een afwijkende start- en toekomstjaar. Vervolgens gaan we deze zelfgemaakte run en de standaard 'referentie' run doorrekenen met de batch procedure. Ten slotte gaan we de resultaten van de zelf gemaakte run vergelijken met de resultaten van de Referentie run. Meer informatie over deze onderwerpen:
+* Defineren van run files: [[D.1 Doorrekening van een run]]
+* Veranderen van de toekomst jaren: [[C.5.5 DefaultInstellingen]]
 * Uitvoeren van een batch-run: [[D.3 Resultaten genereren met batch procedure]]
 * Resultaten verwerken in sjabloonboeken: [[E) Presentatie van resultaten]]
 
-Probeer aan de hand van de opdracht eerst zelf opzoek te gaan naar de oplossing, met hulp van de Wiki. Indien hulp nodig is kan je kijken naar het onderdeel: Stappenplan. Hier wordt per stap uitgelegd welke handelingen vericht moeten worden. Ook kan dit stappenplan gebruikt worden om te controleren of je de opdracht juist hebt uitgevoerd.
+Probeer aan de hand van de opdracht eerst zelf opzoek te gaan naar de oplossing, met hulp van de Wiki. Indien hulp nodig is kan je kijken naar het onderdeel: Stappenplan. Hier wordt per stap uitgelegd welke handelingen verricht moeten worden. Ook kan dit stappenplan gebruikt worden om te controleren of je de opdracht juist hebt uitgevoerd.
 
 **Disclaimer: De Sjabloonboeken werken op dit moment niet correct. De visualisatie van de resultaten is daarom op dit moment niet mogelijk. Dit wordt binnenkort geüpdate.**
 
@@ -21,29 +21,29 @@ Bereken de runs door en vergelijk de resultaten tussen de twee runs.
 ## Stappenplan
 
 ### Opstellen nieuwe run
-1. Ga naar `C:\Vesta\PD\VestaDV-master\Runs`. Kopieer Referentie.dms en sla het .dms bestand op onder een nieuwe naam, bijv. NewRun.dms. 
+1. Ga naar `%ProDir%\Runs`. Kopieer Referentie.dms en sla het .dms bestand op onder een nieuwe naam, bijv. NewRun.dms. 
 
-2. Ga vervolgens naar `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings`. In deze map staan twee bestanden: basis.dms en toekomst.dms. Kopieer deze bestanden en sla ze op in dezelfde map met een nieuwe naam, bijv. basis2.dms en Toekomst2.dms.
+2. Ga vervolgens naar `%ProDir%\Runs\DefaultSettings`. In deze map staan twee bestanden: Basis.dms en Toekomst.dms. Kopieer deze bestanden en sla ze op in dezelfde map met een nieuwe naam, bijv. BasisNR.dms en ToekomstNR.dms.
 
-3. Pas vervolgens in de runfile NewRun.dms met de crimson editor de volgende regels code aan:
+3. Pas vervolgens in de runfile NewRun.dms met de Crimson editor de volgende regels code aan:
    - Regel 14: verander 'Referentie' naar 'NewRun'. Hiermee passen we de naam van onze run aan.
-   - Regel 29: verander 'Basis.dms' naar 'BasisNR.dms'. NewRun haalt hiermee de nieuwe BasisNR.dms op als basisjaar (container Basis).
-   - Regel 30: verander 'Toekomst.dms' naar 'ToekomstNR.dms'. NewRun haalt hiermee de nieuwe ToekomstNR.dms op als toekomstjaar (container Toekomst).
+   - Regel 54: verander 'Basis.dms' naar 'BasisNR.dms'. NewRun haalt hiermee de nieuwe BasisNR.dms op als basisjaar (met container Basis).
+   - Regel 55: verander 'Toekomst.dms' naar 'ToekomstNR.dms'. NewRun haalt hiermee de nieuwe ToekomstNR.dms op als toekomstjaar (met container Toekomst).
  
-Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de basis2.dms en toekomst2.dms files.
+Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de BasisNR.dms en ToekomstNR.dms files.
 
 ### Aanpassen aansluitbijdrage basisjaar
 
-1. Open de nieuwe aangemaakt BasisNR.dms met de Crimson Editor. Dit kan door te navigeren naar `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\BasisNR.dms`. Ook kan je met de GUI navigeren. Open met de GUI eerst de NewRun.dms als configuratie (locatie: `C:\Vesta\PD\VestaDV-master\Runs`). Navigeer met de GUI vervolgens naar het pad: `NewRun/Invoer/DefaultSettings/Basis`. Open de variabele met de Crimson Editor (ctrl+E).
+1. Open de nieuwe aangemaakt BasisNR.dms met de Crimson Editor. Dit kan door te navigeren naar `%ProjDir%\Runs\DefaultSettings\BasisNR.dms`. Ook kan je met de GUI navigeren. Open met de GUI eerst de NewRun.dms als configuratie (locatie: `%ProDir%\Runs`). Navigeer met de GUI vervolgens naar het pad: `NewRun/Invoer/DefaultSettings/Basis`. Open de variabele met de Crimson Editor (ctrl+E).
 
-2. Ga opzoek naar de container waar de aansluitbijdrage wordt gedefineerd. Tip: met ctrl+F kan je gemakkelijk door de code zoeken. Op regel 543 wordt de container aansluitbijdrage gedefineerd. Op regel 545 wordt een waarde toegekend. Pas deze waarde aan en sla de wijzigingen op.
+2. Ga opzoek naar de container waar de aansluitbijdrage wordt gedefinieerd. Tip: met Ctrl+F kan je gemakkelijk door de code zoeken. Op regel 376 wordt de container Aansluitbijdrage gedefinieerd. Op regel 378 wordt een waarde toegekend. Pas deze waarde aan en sla de wijzigingen op.
 
 ### Aanpassen Restwarmte optie vanaf 2020
-1. Open de nieuwe aangemaakt ToekomstNR.dms met de Crimson Editor. Dit kan door te navigeren naar `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings\ToekomstNR.dms`. Ook kan je met de GUI navigeren. Open met de GUI eerst de NewRun.dms als configuratie (locatie: `C:\Vesta\PD\VestaDV-master\Runs`). Navigeer met de GUI vervolgens naar het pad: `NewRun/Invoer/DefaultSettings/Toekomst`. Open de variabele met de Crimson Editor (ctrl+E).
+1. Open de nieuwe aangemaakt ToekomstNR.dms met de Crimson Editor. Dit kan door te navigeren naar `%ProDir%\Runs\DefaultSettings\ToekomstNR.dms`. Ook kan je met de GUI navigeren. Open met de GUI eerst de NewRun.dms als configuratie (locatie: `%ProjDir%\Runs`). Navigeer met de GUI vervolgens naar het pad: `NewRun/Invoer/DefaultSettings/Toekomst`. Open de variabele met de Crimson Editor (ctrl+E).
 
-2. Vesta MAIS werkt met een overerving structuur. Dat betekent dat de instellingen in het basisjaar worden overgenomen in het toekomstjaar (overerven), behalve voor de instellingen die specifiek gedefineerd zijn in het toekomstjaar. De instellingen in het toekomstjaar overschijven daarmee de basisjaar instellingen. Ga in ToekomstNR.dms op zoek naar de container GebiedsOpties. Verwijder de Restwarmte optie (regel 72). Pas vervolgens de parameter Aantal (regel 60) om het aantal opties te defineren (aantal 10).
+2. Vesta MAIS werkt met een overerving structuur. Dat betekent dat de instellingen in het basisjaar worden overgenomen in het toekomstjaar (overerven), behalve voor de instellingen die specifiek gedefinieerd zijn in het toekomstjaar. De instellingen in het toekomstjaar overschrijven daarmee de basisjaar instellingen. Ga in ToekomstNR.dms op zoek naar de container GebiedsOpties. Standaard worden de gebiedsopties aangeroepen in `Stap_1`.  Verwijder de Restwarmte optie (regel 72). Pas vervolgens de parameter Aantal (regel 70) om het aantal opties te definiëren (aantal 7). Ten slotte dient de optelling van alle opties aangepast worden (van optie 1 tot optie 7).
 
-3. Controleer in de runfile (NewRun.dms) of het toekomstjaar waar geen Restwarmte mogelijk is wordt aangeroepen in 2020 (regel 45: 'container R1_2020:= DefaultInstellingen/Toekomst;).
+3. Controleer in de runfile (NewRun.dms) of Stap_1 (waarin de aanpassing is gemaakt om geen Restwarmte meer te gebruiken) wordt aangeroepen in 2020 (regel 66: 'container R1_2020:= DefaultInstellingen/Toekomst/Stap_1;`).
 
 ### Aanpassen BioWKK optie vanaf 2040
 1. Om nogmaals een verandering in de toekomst door te voeren moeten we nogmaals een toekomstjaar defineren. Kopieer het bestand ToekomstNR.dms en geeft het de naam ToekomstNR2.dms. ToekomstNR2.dms dient wederom in de volgende map geplaatst te worden: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings`.
