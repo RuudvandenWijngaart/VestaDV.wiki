@@ -39,10 +39,13 @@ Voor info over het decimale scheidingsteken in Windows 2007, zie het volgende mi
 
 Naast de bekende issues is het natuurlijk mogelijk dat een gebruiker problemen tegen het lijf loopt die hier niet beschreven staan. Dit kunnen verschillende soorten type problemen zijn. Om te zorgen dat gebruikers niet altijd afhankelijk zijn van het PBL is er binnen GitHub een ‘Issue’ pagina. Deze is te vinden in het tabblad van GitHub naast “Code”. 
 
+### Forum
 Het idee van deze issue-pagina is om gebruikers de mogelijkheid te geven om vragen te stellen over verschillende problemen die kunnen spelen bij het rekenen met Vesta MAIS. Een PBL-medewerker en/of ander gebruikers uit de Vesta MAIS-community zal dan reageren op dit probleem, waarbij zijn/haar antwoord ook op de issue-pagina komt te staan. Op deze manier kan een volgende gebruiker met hetzelfde probleem de oplossing gelijk vinden en hoeft deze geen antwoord van het PBL of de Vesta MAIS-community af te wachten. Op deze manier kan de issue-pagina als een soort Frequently Asked Questions (FAQ) pagina fungeren. Echter, voordat je een vraag stelt, controleer of de vraag niet al eerder is gesteld door een andere gebruiker. Een overzicht van alle forumregels is te vinden op de _issuepagina_.
 
+### TraceLogFile
+Indien er iets fout gaat in het model kan je sneller geholpen worden op het forum om de **TraceLogFile** te delen. De TraceLogFile is een bestandje dat bijhoud welke paden je opent binnen de GUI. Indien er foutmeldingen voorkomen tijdens het navigeren in de GUI worden ze 'gedocumenteerd' in de TraceLogFile. Om de TraceLogFile te activeren ga je binnen de GUI naar `Options -> General settings` en dient er een vinkje geplaatst te worden bij TraceLogFile (zoals beschreven in onderdeel [[B.2 Instellingen aanpassen en controle na installatie]]. De TraceLogFile wordt opgeslagen in de `%LocalDataDir%\Results\log`.
+
+### Mantis
 Om op de hoogte te blijven van de laaste ontwikkelingen met betrekking tot bug-fixes en model-updates kan Mantis gebruikt worden. Mantis is een bug tracker programma. Om gebruik te maken van Mantis is authorisatie noodzakelijk.
 Voor geautoriseerde gebruikers, navigeer naar: [[http://www.mantis.objectvision.nl/roadmap_page.php]]
-
-![roadmap](images/RoadMap.jpg)
  
