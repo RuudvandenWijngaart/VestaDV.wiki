@@ -20,7 +20,7 @@ _Ter illustratie: Binnen de strategie S1 Elektrische warmtepomp worden de nation
 
 Voor meer informatie over de strategieën verwijzen we je naar de Startanalyse [info-graphics](https://www.expertisecentrumwarmte.nl/kennis/infographic+startanalyse/default.aspx) van het ECW.
 
-[[images/startanalyse_strategie]]
+[[images/startanalyse_strategie.jpg]]
 
 ## Voordelen van de verschillende versies ten opzicht van elkaar
 Hieronder wordt een overzicht van de voordelen van de Leidraad versie ten opzicht van de default versie van Vesta MAIS gepresenteerd.
