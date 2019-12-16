@@ -47,5 +47,5 @@ Indien er iets fout gaat in het model kan je sneller geholpen worden op het foru
 
 ### Mantis
 Om op de hoogte te blijven van de laaste ontwikkelingen met betrekking tot bug-fixes en model-updates kan Mantis gebruikt worden. Mantis is een bug tracker programma. Om gebruik te maken van Mantis is authorisatie noodzakelijk.
-Voor geautoriseerde gebruikers, navigeer naar: [[http://www.mantis.objectvision.nl/roadmap_page.php]]
+Voor geautoriseerde gebruikers, navigeer naar de volgende [link](http://www.mantis.objectvision.nl/roadmap_page.php).
  
