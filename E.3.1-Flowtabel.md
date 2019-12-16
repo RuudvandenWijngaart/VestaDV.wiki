@@ -5,7 +5,7 @@ Met de verdere ontwikkeling van Vesta zijn de Flowtabellen aangepast ten opzicht
 -	Kosten: Bij een positief getal ontvangt de rij-actor dit bedrag van de kolom-actor, bij een negatief getal betaalt de rij-actor dit bedrag aan de kolom-actor
 -	CO2: Bij een positief getal is de uitstoot van de kolom-actor gerelateerd aan het transformatieproces, genoemd in de rij-actor. Bij een negatief getal is de voorkomen uitstoot van de kolom-actor gerelateerd aan het transformatieproces, genoemd in de rij-actor. 
 
-Bovenstaande tabellen zijn te vinden in het tabblad ‘MO, Kosten, CO2 & Energie’ binnen het bestand Flowtabel sjabloon. Dit tabblad bevat de ruwe output afkomstig van [[merge-batch files|E.1 Samenvoegen Resultaten]]. Hoe de data ingeplakt moet worden staat beschreven in het tabblad ‘ReadMe’. Vervolgens wordt de data verwerkt in verschillende tabbladen (hieronder beschreven), waarbij het doel is om een snel overzicht te krijgen van de bovenstaande onderwerpen.
+Bovenstaande tabellen zijn te vinden in het tabblad ‘MO, Kosten, CO2 & Energie’ binnen het bestand Flowtabel sjabloon. Dit tabblad bevat de ruwe output afkomstig van [[merge-batch files|E.2 Samenvoegen Resultaten]]. Hoe de data ingeplakt moet worden staat beschreven in het tabblad ‘ReadMe’. Vervolgens wordt de data verwerkt in verschillende tabbladen (hieronder beschreven), waarbij het doel is om een snel overzicht te krijgen van de bovenstaande onderwerpen.
 
 Om een indruk te geven van de opzet van de template geven we hierbij een korte beschrijving van de verschillende tabbladen.
 
