@@ -2,9 +2,9 @@ In de basis analyse gaan we middels de GUI resultaten genereren. In onderdeel [[
 
 ## Opdracht
 Presenteer de volgende resultaten:
-- Welke gebieden in Nederland krijgen de Geothermie-optie toegewezen in het jaar 2050?
+- Welke gebieden in Nederland krijgen de Geothermie-optie toegewezen in het jaar 2040?
 
-- Haal de volgende output-reporter op: welke warmteopties krijgen de bestaande utiliteitsgebouwen toegewezen in het jaar 2040?
+- Warmteopties worden gealloceerd aan de bestaande utiliteitsgebouwen in het jaar 2030?
 
 - Op welke plekken in Nederland is de ondergrond van WKO geschikt?
 
@@ -20,11 +20,11 @@ Hieronder worden de resultaten (antwoorden van de opdrachten) gepresenteerd. De 
 [[images/usecasebasis_geothermie.jpg]]
 
 **Hulpstappen**:
-* We zijn geïnteresseerd in de _gebieden_ die geothermie krijgen. Dit is een berekening op planregio-niveau die Vesta MAIS maakt. Dit type resultaat staat in de TussenResultaten container.
+* We zijn geïnteresseerd in de _gebieden_ (gebiedsallocatie) die geothermie krijgen. Dit is een berekening op planregio-niveau die Vesta MAIS maakt. Dit type resultaat staat in de TussenResultaten container.
 * Binnen de geothermie TussenResultaten staan drie variabelen die opelkaar lijken qua naam. Deze drie variabelen kunnen mogelijk onze gewenste resultaten presenteren. Echter, welke van deze drie moeten wij hebben? Kijk in de code (schakelen van GUI naar Crimson Editor) om te zien hoe de drie variabelen berekend worden, om vervolgens de juiste variabele te selecteren.
 
 **Locatie**: 
-* `Referentie/Tussenresultaten/R4_2050/GebiedsAllocatie/GeoThermie/GebruikOptie`
+* `Referentie/Tussenresultaten/R3_2040/GebiedsAllocatie/GeoThermie/GebruikOptie`
 
 ### Utiliteitsgebouwen
 **Eindbeeld**:
@@ -32,10 +32,11 @@ Hieronder worden de resultaten (antwoorden van de opdrachten) gepresenteerd. De 
 [[images/usecasebasis_uti.jpg]]
 
 **Hulpstappen**:
-* We zijn geïnteresseerd in de warmteopties voor _bestaande utiliteitsgebouwen_. Dit is een resultaat op gebouw-niveau. Echter, in deze opdracht wordt specifiek benoemd dat dit resultaat gedefineerd is als output-reporter. Dit type resultaat (met nabewerking) staat in de Resultaten container.
-* Het resultaat dat we willen hebben is al gedefineerd als een output-reporter in het model. Output-reporters zijn te vinden in de AllocExports map.
+* We zijn geïnteresseerd in de warmteopties voor _bestaande utiliteitsgebouwen_. Dit type resultaat staat in de TussenResultaten container.
+* Het model maakt onderscheidt in bebouwing aan de hand van de term _bebouwingscomponenten_.
+* Er zijn twee variabelen die op elkaar lijken en het gewenste resultaat presenteren, namelijk; WarmteAllocatie en WarmteOptie. Het verschil is dat de één visueel presenteert en de andere een tekstueel.
 
-Locatie: `Referentie/Resultaten/R3_2040/AllocExports/BCresults/BestaandeUtil/Table/Warmteoptie`
+Locatie: `Referentie/TussenResultaten/R2_2030/BebouwingsComponenten/BestaandeUtil/WarmteAllocatie`
 
 ### WKO
 **Eindbeeld**:
