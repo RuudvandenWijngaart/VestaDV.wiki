@@ -122,5 +122,28 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * _util -> _u
 * _gltb -> _t
 
-## PlanRegio
-De in Vesta onderscheiden clustering tbv. toewijzing van de meeste gebiedsopties. Default is PlanRegio gedefinieerd als  CBS buurten. PlanRegio is ook in te stellen op: PC4, 2km blok en 500m blok.
+## Energieprijzen
+**Actoren**
+* KG_: Kleingebruiker
+* KMG_: Klein-Middelgroot gebruiker
+* MMG_: Midden-Middelgroot gebruiker
+* GG_: Grootgebruiker
+* GLAST_: Glastuinbouw
+
+**Kostenpost**
+* _PC_COM_EXCL_CO2: Commodity prijs excl. CO2
+* _PC_CO2: CO2-kosten per kWh energie ( = P_CO2_KWH_)
+* _PC_DIS: Distributiekosten
+* _PC_NET: Totale net kosten ( = _PC_DIS + _PC_NET_)
+* _PC_SDE: SDE-heffing
+* _PC_BEL_: Energiebelasting
+* _PC_BTW: Belasting toegevoegde waarde ( = (_PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL_) * 0.21_)
+* _P: Totale energieprijs ( = _PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL_ + PC_BTW_)
+
+**CO2 calculatie**
+* P_CO2: CO2-prijs
+* RAT_CO2_KWH: CO2-uitsoot per kWh energie
+* P_CO2_KWH: CO2-kosten per kWh energie
+
+
+
