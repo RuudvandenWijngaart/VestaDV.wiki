@@ -18,7 +18,7 @@ Probeer aan de hand van de opdracht zelf opzoek te gaan naar hoe de energieprijz
 
 2. Om .csv bestanden aan te passen in Excel format dient de optie 'Text to Columns' gebruikt te worden.
 
-3. Voer je gewenste wijzigingen door onder de kolom 'KG_PC_BTW' in de Elek- en Gas-bestanden (om de belasting voor kleingebruikers aan te passen). Voor een volledige uitleg van alle variabelen in de prijzenbestanden zie onderdeel [[C.0.4 Naamgeving variabelen]].
+3. Voer je gewenste wijzigingen door onder de kolom 'KG_PC_BEL_' in de Elek- en Gas-bestanden (om de belasting voor kleingebruikers aan te passen). Voor een volledige uitleg van alle variabelen in de prijzenbestanden zie onderdeel [[C.0.4 Naamgeving variabelen]]. Houd dus rekening mee dat de aanpassing in 'KG_PC_BEL' gevolgen hebben voor de 'KG_PC_BTW' en 'KG_P'.
 
 [[images/usecaseadv_gprijs.jpg]]
 _Voorbeeld aanpassing van de belasting op gas._
