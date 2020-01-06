@@ -64,9 +64,6 @@
 * [[G.1 Basis analyse]]
 * [[G.2 Geavanceerde analyse I]]
 * [[G.3 Geavanceerde analyse II]]
-* [[G.4 Differentiatie parameters]]
-  * [[G.4.1 UseCase Onderhoudskosten]]
-  * [[G.4.2 UseCase Distributiekosten WKO]]
 
 [[H) Documentatie Vesta wiki versies]]
 
