@@ -136,7 +136,7 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * _PC_DIS: Distributiekosten
 * _PC_NET: Totale net kosten ( = _PC_DIS + _PC_NET_)
 * _PC_SDE: SDE-heffing
-* _PC_BEL_: Energiebelasting
+* _PC_BEL: Energiebelasting
 * _PC_BTW: Belasting toegevoegde waarde ( = (_PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL_) * 0.21_)
 * _P: Totale energieprijs ( = _PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL_ + PC_BTW_)
 
