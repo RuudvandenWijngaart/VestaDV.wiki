@@ -1,5 +1,5 @@
 In de geavanceerde analyse II gaan we zelf een run definiëren met een afwijkende start- en toekomstjaar. Vervolgens gaan we deze zelfgemaakte run en de standaard 'referentie' run doorrekenen met de batch procedure. Ten slotte gaan we de resultaten van de zelf gemaakte run vergelijken met de resultaten van de Referentie run. Meer informatie over deze onderwerpen:
-* Defineren van run files: [[D.1 Doorrekening van een run]]
+* Definiëren van run files: [[D.1 Doorrekening van een run]]
 * Veranderen van de toekomst jaren: [[C.5.5 DefaultInstellingen]]
 * Uitvoeren van een batch-run: [[D.3 Resultaten genereren met batch procedure]]
 * Resultaten verwerken in sjabloonboeken: [[E) Presentatie van resultaten]]
@@ -46,13 +46,14 @@ Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de BasisNR.
 3. Controleer in de runfile (NewRun.dms) of Stap_1 (waarin de aanpassing is gemaakt om geen Restwarmte meer te gebruiken) wordt aangeroepen in 2020 (regel 66: 'container R1_2020:= DefaultInstellingen/Toekomst/Stap_1;`).
 
 ### Aanpassen BioWKK optie vanaf 2040
-1. Om nogmaals een verandering in de toekomst door te voeren moeten we nogmaals een toekomstjaar defineren. Kopieer het bestand ToekomstNR.dms en geeft het de naam ToekomstNR2.dms. ToekomstNR2.dms dient wederom in de volgende map geplaatst te worden: `C:\Vesta\PD\VestaDV-master\Runs\DefaultSettings`.
+1. Om nogmaals een verandering in de toekomst door te voeren moeten we een extra rekenstap toevoegen. Open wederom het bestand ToekomstNR.dms met de crimson editor (locatie: `%ProjDir%\Runs\DefaultSettings`).
 
-2. Open de runfile (NewRun.dms) met de Crimson Editor. Vervolgens moeten we de nieuwe toekomstfile inladen. Dit doe je door onder de container DefaultInstellingen de volgende code toe te voegen: '#include <%projDir%/Runs/DefaultSettings/ToekomstNR2.dms`. Ga vervolgens naar de container R3_2040 en roep een nieuwe toekomstjaar op als volgt: 'container R3_2040 := DefaultInstellingen/Toekomst2'.
+2. Maak in ToekomstNR.dms een nieuwe container aan met de naam 'Stap_3'. Vanwege de overervingsstructuur dient enkel de aangepaste instellingen gedefinieerd te worden. In dit geval gaat het dus om enkel de gebiedsopties aangepast. Kopieer de code van de gebiedsopties uit 'Stap_1' en plak deze onder 'Stap_3'. Verwijder tot slot de BioWKK optie (zie afbeelding hieronder). 
 
-3. Open de nieuw aangemaakte ToekomstNR2.dms met de Crimson Editor. Hernoem de container Toekomst op regel 14 naar: `container Toekomst2` (afhankelijk van de gebruikte naam in de runfile). Toekomst2 gaat verder met de instellingen van Toekomst. Dit betekend dat regel 14 als volgt moet worden ingesteld: `container Toekomst2 := Toekomst. 
+[[images/advuse_toekomst.jpg]] 
 
-4. We gaan vervolgens de instellingen in ToekomstNR2.dms verander met de Crimson Editor. De veranderingen die we in de container Toekomst2 defineren overschijven de instellingen in de container Toekomst. Omdat we in 2040 geen veranderingen gaan doorvoeren in de schillabels mag de container RuimtelijkeVraag verwijderd worden (regel 16 t/m 54). In de container Gebiedsopties verwijder je de BioWKK optie. De Restwarmte optie is (indien de handelingen juist zijn uitgevoerd) al verwijderd. Pas de parameter Aantal aan naar het betreffende aantal (9). Zorg ervoor dat de nummering van de gebiedsopties oploopt.
+3. Open de runfile (NewRun.dms, locatie: `%ProjDir%\Runs) weer met de Crimson Editor. Vervolgens moeten we de 'Stap_3' toekennen aan het jaar 2040. Dit doe je door container R3_2040 onder de container SpecifiekeInstellingen aan te passen:
+`container R3_2040 := DefaultInstellingen/Toekomst/Stap_3;`
 
 ### Resultaten generen met een batchrun
 1. Open RunList.bat (locatie: `C:\Vesta\PD\VestaDV-master\batch`) met een tekstverwerker, bijvoorbeeld notepad. Standaard staat de Referentie run al gedefineerd in het script. Echter, we moeten onze nieuwe NewRun nog toevoegen. Voeg de volgende regels code toe:
@@ -62,7 +63,7 @@ Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de BasisNR.
 
 Sla de wijzingen op.
 
-2. Open RunAll.bat (locatie: `C:\Vesta\PD\VestaDV-master\batch`) met een tekstverwerker, bijvoorbeeld notepad. Defineer op de 2e regel waar de resultaten moeten worden weggeschreven; bijvoorkeur is dat C:\Vesta\LD.
+2. Open RunAll.bat (locatie: `C:\Vesta\PD\VestaDV-master\batch`) met een tekstverwerker, bijvoorbeeld notepad. Definieer op de 2e regel waar de resultaten moeten worden weggeschreven; bijvoorkeur is dat C:\Vesta\LD.
 
 ### Resulten presenteren in Sjabloonboeken
 (**To be Updated**)
