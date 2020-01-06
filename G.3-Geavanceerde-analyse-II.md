@@ -52,7 +52,7 @@ Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de BasisNR.
 
 [[images/advuse_toekomst.jpg]] 
 
-3. Open de runfile (NewRun.dms, locatie: `%ProjDir%\Runs) weer met de Crimson Editor. Vervolgens moeten we de 'Stap_3' toekennen aan het jaar 2040. Dit doe je door container R3_2040 onder de container SpecifiekeInstellingen aan te passen:
+3. Open de runfile (NewRun.dms, locatie: `%ProjDir%\Runs`) weer met de Crimson Editor. Vervolgens moeten we de 'Stap_3' toekennen aan het jaar 2040. Dit doe je door container R3_2040 onder de container SpecifiekeInstellingen aan te passen:
 `container R3_2040 := DefaultInstellingen/Toekomst/Stap_3;`
 
 ### Resultaten generen met een batchrun
