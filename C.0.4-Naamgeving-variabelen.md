@@ -114,14 +114,6 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 ## Leercurves
 * Cx: Curve x
 
-## Obsolete
-* _a -> _adm
-* _vast -> _asl
-* _var -> _opp of _p
-* _won -> _w
-* _util -> _u
-* _gltb -> _t
-
 ## Energieprijzen
 **Actoren**
 * KG_: Kleingebruiker
@@ -132,13 +124,13 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 
 **Kostenpost**
 * _PC_COM_EXCL_CO2: Commodity prijs excl. CO2
-* _PC_CO2: CO2-kosten per kWh energie ( = P_CO2_KWH_)
+* _PC_CO2: CO2-kosten per kWh energie (` = P_CO2_KWH`)
 * _PC_DIS: Distributiekosten
-* _PC_NET: Totale net kosten ( = _PC_DIS + _PC_NET_)
+* _PC_NET: Totale net kosten (` = _PC_DIS + _PC_NET`)
 * _PC_SDE: SDE-heffing
 * _PC_BEL: Energiebelasting
-* _PC_BTW: Belasting toegevoegde waarde ( = (_PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL_) * 0.21_)
-* _P: Totale energieprijs ( = _PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL_ + PC_BTW_)
+* _PC_BTW: Belasting toegevoegde waarde (` = (_PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL) * 0.21`)
+* _P: Totale energieprijs (` = _PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL_ + PC_BTW`)
 
 **CO2 calculatie**
 * P_CO2: CO2-prijs
