@@ -1,16 +1,16 @@
 In de Startanalyse wordt een aangepaste versie van het Vesta MAIS model gebruik. Ten behoeve van deze analyse zijn verschillende aanpassingen in het model gemaakt. Deze aanpassingen zijn gebundeld en opgeslagen als de Leidraad versie van Vesta MAIS. Hoe de Leidraad versie werkt en verschil ten opzicht van de default versie van Vesta MAIS wordt beschreven in dit onderdeel.
 
 ## Hoe verschilt de Leidraad versie van de default versie?
-Een belangrijk verschil tussen de Leidraad versie en de default versie van Vesta MAIS zit hem in het _rekenniveau_, _de aanleg-afweging van de alternatieve warmte opties _en de _gehanteerde aannames met betrekking tot energie labels_. Default Vesta MAIS maakt een aanleg-afweging op basis van _rentabiliteit_ voor de _individuele betrokken actoren_ bij de investering van een warmtetechniek op _gebouwniveau_.
+Een belangrijk verschil tussen de Leidraad versie en de default versie van Vesta MAIS zit hem in het _rekenniveau_, _de aanleg-afweging van de alternatieve warmte opties_ en de _gehanteerde aannames met betrekking tot energie labels_. Default Vesta MAIS maakt een aanleg-afweging op basis van _rentabiliteit_ voor de _individuele betrokken actoren_ bij de investering van een warmtetechniek op _gebouwniveau_. In de Leidraad versie van Vesta MAIS wordt anders gerekend.
 
-In de Leidraad versie van Vesta MAIS wordt anders gerekend. Ten eerste verschilt het _rekenniveau_. Waar de default versie de warmte opties door berekend per gebouw (gebouwniveau), berekend de Leidraad versie de warmtetechnieken per buurt (buurtniveau). Dit betekend dus dat er in de Leidraad versie slechts één warmte techniek per buurt wordt aangenomen en doorberekend. Hierdoor neemt de Leidraad versie aan dat er geen heterogene buurten zijn met verschillende warmte-opties binnen een buurt.
+Ten eerste verschilt het _rekenniveau_. Waar de default versie de warmte opties berekent per gebouw (gebouwniveau), berekend de Leidraad versie de warmtetechnieken per buurt (buurtniveau). Dit betekend dus dat er in de Leidraad versie slechts één warmte techniek per buurt wordt aangenomen en doorberekend. Hierdoor neemt de Leidraad versie aan dat er geen heterogene buurten zijn met verschillende warmte-opties binnen een buurt.
 
 Ten tweede verschilt de _aanleg-afweging_ tussen de twee versies van het model. Waar de default versie een aanleg-afweging maakt op basis van rentabiliteit voor de individuele betrokken actoren voor de warmtetechnieken, maakt de Leidraad versie eigenlijk geen aanleg-afweging. De Leidraad versie legt (forceert) verschillende technieken (lees: strategieën) op aan een buurt en berekend de nationale kosten per techniek per buurt. De techniek met de laagste nationale kosten wordt geselecteerd als de voorkeursoptie van de buurt.
 
 Ten derde verschilt de aanname met betrekking tot de energielabels tussen de modellen. Waar de default wederom een aanleg-afweging maakt op basis van rentabiliteit voor de individuele betrokken actoren voor het isoleren van hun woning, maakt de Leidraad versie geen aanleg-afweging. De Leidraad versie legt (forceert) op dat alle woningen gaan isoleren naar schillabel B, ongeacht of dit rendabel wordt geacht of niet. Naast het verschil in aanname over energielabels zijn er ook andere aannames gemaakt in de Startanalyse. Deze kan je vinden in de [Handreiking voor lokale analyse](https://www.expertisecentrumwarmte.nl/leidraad/handreiking+voor+lokale+analyse/default.aspx).
 
 ## Hoe rekent de Leidraad versie?
-De Leidraad versie legt verschillende warmtetechnieken op aan een buurt en berekend vervolgens per techniek per buurt de nationale kosten. Welke warmtetechnieken worden doorgerekend wordt gedefinieerd in zogenoemde strategieën. Er zijn vijf strategieën gedefinieerd met al dan niet  sub-strategie zoals a, b, .. ect. (zie figuur hieronder). De strategieën worden doorgerekend aan de hand van twee vergelijkingsstappen:
+De Leidraad versie legt verschillende warmtetechnieken op aan een buurt en berekend vervolgens per techniek per buurt de nationale kosten. Welke warmtetechnieken worden doorgerekend wordt gedefinieerd in zogenoemde strategieën. Er zijn vijf strategieën gedefinieerd met al dan niet sub-strategieën zoals a, b, .. ect. (zie figuur hieronder). De strategieën worden doorgerekend aan de hand van twee vergelijkingsstappen:
 
 1. Alle sub-strategieën worden opgelegd aan een buurt. Per sub-strategie worden de nationale kosten berekend. Binnen één strategie worden de nationale kosten van de bijbehorende sub-strategieën vergeleken. De sub-strategie met de laagste nationale kosten wordt gedefinieerd als de strategie (S'X'). Het resultaat is dat de zes strategieën (S1-S6) ieder een sub-strategie krijgt toegewezen op basis van de laagste nationale kosten.
 
@@ -23,11 +23,11 @@ Voor meer informatie over de strategieën verwijzen we je naar de Startanalyse [
 [[images/startanalyse_strategie.jpg]]
 
 ## Voordelen van de verschillende versies ten opzicht van elkaar
-Hieronder wordt een overzicht van de voordelen van de Leidraad versie ten opzicht van de default versie van Vesta MAIS gepresenteerd.
+Hieronder wordt een overzicht van de voordelen van de Leidraad versie en de default versie van Vesta MAIS gepresenteerd.
 
 **Voordelen Leidraad versie:**
 * De Leidraad versie van het Vesta MAIS model is niet 'volgorde afhankelijk' voor het toewijzen van een warmtetechniek aan een buurt. De default versie is dat wel en wijst daarmee de _eerst_ rendabele warmtetechniek (die het eerst wordt aangeroepen in de code) toe aan een gebouw.
-* Het rekenniveau van de Leidraad versie is op buurtniveau. Dit niveau sluit beter aan bij de buurt- of wijkaanpak die gemeenten voor ogen hebben in hun Transitievisie warmte. Een buurt of wijkaanpak lijdt ook tot mogelijke schaalvoordelen in de uitrol van warmtetechnieken. Daarom is het presenteren van resultaten op buurtniveau gewenst.
+* Het rekenniveau van de Leidraad versie is op buurtniveau. Dit niveau sluit beter aan bij de buurt- of wijkaanpak die gemeenten voor ogen hebben in hun Transitievisie warmte. Een buurt of wijkaanpak lijdt ook tot mogelijke schaalvoordelen in de uitrol van warmtetechnieken. Daarom kan het presenteren van resultaten op buurtniveau wenselijk zijn.
 * De Leidraad versie heeft verschillende uitgebreide datapakketten en exports klaar staan voor gebruik. Hierdoor kan je snel en gemakkelijke de belangrijkste resultaten verkrijgen.
 * De resultaten van de Leidraad versie zijn gemakkelijker en eenduidiger te interpreteren en te vergelijken. Per buurt wordt namelijk één schillabel (B) en één techniek opgelegd per buurt. Dit zorgt voor een eenduidige vergelijking van de nationale kosten per techniek per buurt (maar ook tussen verschillend buurten).
 
