@@ -6,7 +6,7 @@ Echter, soms ben je opzoek naar een specifiek gedetailleerd resultaat. Ga dan op
 Hieronder worden enkele belangrijke resultaten toegelicht die interessant zouden kunnen zijn tijdens een analyse naar de warmtetransitie.
 
 **Optimale warmteopties voor gebouwen:**
-* Optimale alternatieve warmteoptie voor gebouwen per technologie: `/Resultaten/Rx_xxxx/StateNaAllocatie/nrAansluitingen/[Technologie]`
+* Optimale alternatieve warmteoptie per bebouwingscomponent: `/Resultaten/Rx_xxxx/AllocatieResultaten/[Bebouwingscomponent]/WarmteAllocatie`
 * De jaarlijkse energieproductie per bron: `/Resultaten/ProductiePerBron/Rx_xxxx`
 
 **Maatregelenrapportages per bebouwingscomponent:**
