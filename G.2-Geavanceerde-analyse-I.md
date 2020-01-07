@@ -21,7 +21,6 @@ Probeer aan de hand van de opdracht zelf opzoek te gaan naar hoe de energieprijz
 3. Voer je gewenste wijzigingen door onder de kolom 'KG_PC_BEL_' in de Elek- en Gas-bestanden (om de belasting voor kleingebruikers aan te passen). Voor een volledige uitleg van alle variabelen in de prijzenbestanden zie onderdeel [[C.0.4 Naamgeving variabelen]]. Houd dus rekening mee dat de aanpassing in 'KG_PC_BEL' gevolgen hebben voor de 'KG_PC_BTW' en 'KG_P'.
 
 [[images/usecaseadv_gprijs.jpg]]
-_Voorbeeld aanpassing van de belasting op gas._
 
 4. Sla vervolgens deze prijzendata op als .csv bestanden, geef deze de namen ‘####_Elek.csv’ en ‘####_Gas.csv’ (####; mag zelf gedefinieerd worden). Controleer of de opzet van de gemaakte .csv bestanden overeenkomen met de orginele .csv bestanden (bijv. met die van 20190909_Energieprijzen_KEV2019_Elek.csv). Let hierbij op de comma seperator format en de punt decimaal notatie. 
 
