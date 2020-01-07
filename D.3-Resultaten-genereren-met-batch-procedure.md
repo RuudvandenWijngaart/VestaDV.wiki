@@ -1,3 +1,5 @@
+**_Disclaimer: momenteel werkt de batch procedure niet correct. Dit wordt binnenkort geüpdatet._**
+
 Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker toekomstscenario’s heeft gedefinieerd middels [[runfiles | D.1 Doorrekening van een run]] en deze data nu wil omzetten in analyseerbare resultaten. Standaard wordt met de batch procedure alle resultaten in het model berekend. De gebruiker kan ook ervoor kiezen om slechts een selectie van resultaten door te rekenen.
 
 Belangrijk om hierbij te vermelden is dat de stappen die op deze pagina worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta MAIS is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
@@ -44,5 +46,5 @@ Bij het veelvuldig draaien van runs kan het handig zijn om enige kennis te bezit
 
 Voor meer informatie over het gebruik van de GeoDmsRun.exe, zie de volgende [link](http://www.objectvision.nl/geodms/users-guide/geodms-run).
 
-## Selectie van resultaten met batch procedure
+## Selectie van resultaten
 **Wordt binnenkort geüpdatet**
