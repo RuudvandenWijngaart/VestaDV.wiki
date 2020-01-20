@@ -56,8 +56,8 @@
 
 [[F) Vesta MAIS in de Leidraad]]
 * [[F.1 Afbakening van de Leidraad]]
-* [[F.2 Installatie en instellingen Leidraad versie]]
-* [[F.3 Het gebruik van Vesta MAIS in de Startanalyse]]
+* [[F.2 Het gebruik van Vesta MAIS in de Startanalyse]]
+* [[F.3 Installatie en instellingen Leidraad versie]]
 * [[F.4 Bediening van Leidraad versie]]
 
 [[G) Usecase]]
