@@ -34,8 +34,12 @@ Alvorens met Vesta MAIS te kunnen werken dienen de volgende drie stappen doorlop
 * Ga naar de ['default' branch](https://github.com/RuudvandenWijngaart/VestaDV) op de 'code' pagina van Github en klik op de groene knop "Clone or Download" en kies voor "Download zip".
 * Plaats de uitgepakte bestanden (de map VestaDV-[versienummer]) in de map genaamd `PD`.
 
+ _(Let op: indien je het VestaLeidraadOktober2019 model wilt gebruiken, selecteer dan de 'VestaLeidraadOktober2019' branch op de 'code' pagina van Github)._
+
 **3. Installatie Vesta MAIS SourceData:**
 * Download de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V40/SourceData40.zip]].
+
+_(Let op: indien je het VestaLeidraadOktober2019 model wilt gebruiken, haal de SourceData van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/Leidraad/SD_VestaLeidraadOktober2019.zip]])._
 
 * Pak deze bestanden uit in de `Vesta` hoofd-folder. Gebruik hiervoor zip-software zoals WinRAR of 7Zip. De standaard Windows zip-software werkt hiervoor niet (!). De zip-file is password-protected en kan worden opgevraagd bij het Vesta MAIS team van PBL. 
 
