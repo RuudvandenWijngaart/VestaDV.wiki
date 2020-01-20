@@ -1,10 +1,10 @@
-Welkom op de home pagina van dé Wiki van het **Vesta MAIS-model** van het Planbureau voor de Leefomgeving. Vesta MAIS is een rekenmodel voor warmteopties in de gebouwde omgeving. Het model is momenteel toegepast (in aangepaste vorm) in de **Startanalyse** als onderdeel van de **Leidraad Transitievisie Warmte**. Op deze Wiki pagina vindt u **praktische informatie** over wat Vesta MAIS is en waarvoor het model gebruikt kan worden. 
+Welkom op de home pagina van dé Wiki van het **Vesta MAIS-model** van het Planbureau voor de Leefomgeving. Vesta MAIS is een rekenmodel voor warmteopties in de gebouwde omgeving. Op deze Wiki pagina vindt u **praktische informatie** over wat Vesta MAIS is en waarvoor het model gebruikt kan worden. 
+
+Het model is momenteel toegepast (in aangepaste vorm) in de **Startanalyse** als onderdeel van de **Leidraad Transitievisie Warmte**. Indien je geinteresseerd bent in de werking van de Startanalyse kan je naar [[onderdeel F|F) Vesta MAIS in de Leidraad]] gaan. _Bij het lezen van onderdeel F is voorkennis over de algemene werking van Vesta MAIS (onderdeel A t/m E) aanbevolen._
 
 De Vesta MAIS-model Wiki bestaat uit een verzameling van verschillende pagina’s die zelfstandig leesbaar zijn. De model Wiki is echter ook thematische geordend om de modelleur te helpen snel bij zijn of haar onderwerp van interesse aan te komen. We raden de beginnende modelleur aan om de Wiki chronologisch te doorlopen middels het navigatiepaneel - zie rechterzijde - om zo goed te kunnen doorgronden hoe men Vesta MAIS kan gebruiken. Voor een snelle introductie tot het Vesta MAIS-model kan de modelleur zelf de inschatting maken welke pagina's hij of zij in detail doorneemt en welke hij of zij als naslagwerk in ogenschouw neemt.
 
 De leercurve van Vesta MAIS is steil wat vraagt om een geduldige leerreis. Je kunt wel al in een korte tijd aan de slag met het afwegen van duurzame verwarmingsalternatieven in de gebouwde omgeving. Wij schatten in dat het 20 tot 30 werkdagen duurt voordat men echt 'meester wordt' in Vesta MAIS. Deze tijdsinschatting is echter sterk afhankelijk van je kennis op het gebied van energie, modelleren en programmeren - het kan ook sneller gaan.
-
-_Houd rekening met het volgende: Momenteel zijn we bezig met het updaten van de Wiki conform model versie 4.0. Enkele pagina's kunnen nog 'oude' informatie bevatten van model versie 3.4. Dit wordt binnenkort verwerkt. De afbeeldingen en screenshots in deze Wiki zijn gemaakt met Vesta MAIS versie 3.4. Indien de gebruiker een andere versie van het model gebruikt kunnen de afbeeldingen en screenshots afwijken met het beeld van de gebruiker._
 
 **De Wiki is als volgt opgezet:**
 
