@@ -1,4 +1,9 @@
-In dit onderdeel worden verschillende usecases behandeld. De usecases zijn bedoelt als oefening, zodat de gebruiker in aanraking komt met zowel de basis als geavanceerde handelingen om het model te besturen. Tevens geven de usecases de gebruiker een indruk van de verschillende doeleinden waar het model voor gebruikt kan worden. 
+In dit onderdeel worden verschillende usecases behandeld. De usecases zijn bedoelt als oefening, zodat de gebruiker in aanraking komt met zowel de basis als geavanceerde handelingen om het model te besturen. Tevens geven de usecases de gebruiker een indruk van de verschillende doeleinden waar het model voor gebruikt kan worden.
+
+**Bij deze usecases is gebruik gemaakt van de volgende software versies:**
+* Model: _Vesta MAIS 4.0 (Dec 5, 2019), tag: [8a231da](https://github.com/RuudvandenWijngaart/VestaDV/commit/8a231da87f4582f1d43ca479b5024a76fc88231f)_
+* SourceData: _versie 40 (Nov 1, 2019)_
+* GeoDMS GUI: _versie 7.202 (Okt 21, 2019)_
 
 **Onderdeel F is als volgt opgebouwd:**
 
