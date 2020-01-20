@@ -7,5 +7,5 @@ De werking van de 'default' versie van Vesta MAIS wordt besproken in onderdeel A
 
 * Op pagina [[F.3 Installatie en instellingen Leidraad versie]] wordt in stappen uitgelegd hoe je de Leidraad versie installeert en instelt om vervolgens zelf aan de slag te gaan met het model. De Leidraad versie heeft een afwijkende stappenplan vergeleken met de default versie van het model.
 
-* Op pagina [[F.4 Bediening van Leidraad versie]] wordt uitgelegd hoe de Leidraad versie van Vesta MAIS bedient moet worden om uiteindelijk een model-run door te rekenen. Hier wordt specifiek ingegaan op de afwijkende handelingen ten opzicht van de default versie van Vesta MAIS.
+* Op pagina [[F.4 Uitvoeren van een run met de Leidraad versie]] wordt uitgelegd hoe de Leidraad versie van Vesta MAIS bedient moet worden om uiteindelijk een model-run door te rekenen. Hier wordt specifiek ingegaan op de afwijkende handelingen ten opzicht van de default versie van Vesta MAIS.
 
