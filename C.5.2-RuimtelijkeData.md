@@ -10,9 +10,8 @@
 De BAG is een omvangrijke database en niet al deze data wordt gebruikt bij het draaien van Vesta MAIS. Dit is één van de redenen dat het PBL voor Vesta MAIS gebruik maakt van de BAG-tool, een instrument ontwikkeld door ObjectVision en de VU om de relevante gegevens voor Vesta MAIS en andere ruimtelijke modellen uit de centrale BAG database te halen en te coverteren naar een bruikbaar formaat (fss). In de BAG-tool wordt tevens informatie toegevoegd aangaande het woningtype op basis van de pandgeometrie en het aantal verdiepingen van het pand.
 Voor meer informatie over de BAG zelf kunt u de volgende websites raadplegen:
 
-https://www.basisregistratiesienm.nl/basisregistraties/adressen-en-gebouwen
-
-https://www.kadaster.nl/bag
+* https://www.basisregistratiesienm.nl/basisregistraties/adressen-en-gebouwen
+* https://www.kadaster.nl/bag
 
 ### Opzet bestand(en)
 
@@ -28,9 +27,9 @@ In de datum-folder staan vervolgens de volgende folders/bestanden:
 
 - **vbo.fss:** Met informatie over de verblijfsobjecten (puntbestand) met o.a. de functie en het oppervlak.
 
-Voor panden is extra informatie gekoppeld die niet standaard in de BAG zit. Het gaat om het woningtype en om het aantal verdiepingen van een pand. Deze zijn in het snapshot proces in de BAG-tool gekoppeld. Voor informatie over de gebruikte datamodel-objecten zie onder andere:
+Voor panden is extra informatie nodig die niet standaard in de BAG zit. Het gaat om het woningtype en om het aantal verdiepingen van een pand. Deze zijn te koppelen in het snapshot proces in de BAG-tool. Voor informatie over de gebruikte datamodel-objecten zie onder andere:
 
-https://www.kadaster.nl/documents/20838/87954/BAG+Verstrekkingen+producten-+en+dienstencatalogus
+* https://www.kadaster.nl/documents/20838/87954/BAG+Verstrekkingen+producten-+en+dienstencatalogus
 
 ### Bronnen
 
@@ -58,10 +57,7 @@ Er liggen verschillende veronderstellingen ten grondslag die bij deze ruimtelijk
 Binnen een scenario en binnen een zichtjaar vind men bijvoorbeeld de map **Wonen**. In deze map wordt de ruimtelijke ontwikkeling per woningtypes gedefinieerd. Onderscheiden woningtypen zijn: bejaardenwoning, boerderij_tuinderij, divers, etageflats_grachtenpand, etagewoning_maisonnette, flats_tot_vijf, flats_vijf_of_meer, herenhuis_grachtenpand, onbekend, rijtjeshuizen_eengezins, studentenwoning_flat, twee_onder_een_kap, vrijstaand_bungalows, woonboten, woonwagens. Woonboten en woonwagens zijn niet gevuld (allemaal waarden 0) voor de WLO-dataset.
 
 Er zijn twee type bestanden te onderscheiden:
-* Nieuwbouw: aantal nieuwe woningen in de betreffende periode op nieuwe woonlocaties (zowel uitleglocaties als in bestaand bebouwd gebied). Let op het aantal nieuwe woningen hoeven niet gehele getallen zijn maar kunnen ook fracties zijn.  Zie folder: `%SourceDataDir%\RO\20151123_RO_WLO_hoog_concentratie\Y2010_Y2020\Wonen\Nieuwbouw`. Let op het gaat niet om cumulatieve woningaantallen maar om het aantal woningen in de betreffende periode. 
-
-Om het aantal woningen op te vragen in Vesta MAIS zelf bekijk dan voor zichtjaar 2020 het item:
-`/TussenResultaten/J2020/BebouwingsComponenten/NieuwbouwWoning/RuimtelijkeVraagComponent/nrAansluitingen`. Let op: het item nrAansluitingen betreft wel cumulatieve aantallen voor de zichtjaren vanaf het basisjaar.
+* Nieuwbouw: aantal nieuwe woningen in de betreffende periode op nieuwe woonlocaties (zowel uitleglocaties als in bestaand bebouwd gebied). Let op het aantal nieuwe woningen hoeven niet gehele getallen zijn maar kunnen ook fracties zijn.  Zie folder: `%SourceDataDir%\RO\20151123_RO_WLO_hoog_concentratie\Y2010_Y2020\Wonen\Nieuwbouw`. Let op het gaat niet om cumulatieve woningaantallen maar om het aantal woningen in de betreffende periode. Om het aantal woningen op te vragen in Vesta MAIS zelf bekijk dan voor zichtjaar 2020 het item: `/TussenResultaten/J2020/BebouwingsComponenten/NieuwbouwWoning/RuimtelijkeVraagComponent/nrAansluitingen`. Let op: het item nrAansluitingen betreft wel cumulatieve aantallen voor de zichtjaren vanaf het basisjaar.
 
 * Resterend: factor (0 – 1) waarmee de bestaande woningen op bestaande woonlocaties in het basisjaar moet worden vermenigvuldigd om voor deze periode de afname hiervan te bepalen. Zie folder: `%SourceDataDir%\RO\20151123_RO_WLO_hoog_concentratie\Y2010_Y2020\Wonen\Resterend`
 Let op: In tegenstelling tot nieuwbouw betreft het geen absolute aantallen maar wordt aangegeven waar gesloopt gaat worden. Het aan te roepen bestand voor huidg wonen (BAG) in Vesta MAIS bepaald uiteindelijk hoeveel woningen er daadwerkelijk gesloopt gaan worden op deze locaties.
