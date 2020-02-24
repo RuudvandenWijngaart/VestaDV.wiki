@@ -34,12 +34,8 @@ Alvorens met Vesta MAIS te kunnen werken dienen de volgende drie stappen doorlop
 * Ga naar de ['default' branch](https://github.com/RuudvandenWijngaart/VestaDV) op de 'code' pagina van Github en klik op de groene knop "Clone or Download" en kies voor "Download zip".
 * Plaats de uitgepakte bestanden (de map VestaDV-[versienummer]) in de map genaamd `PD`.
 
- _(Let op: indien je het VestaLeidraadOktober2019 model wilt gebruiken, selecteer dan de 'VestaLeidraadOktober2019' branch op de 'code' pagina van Github)._
-
 **3. Installatie Vesta MAIS SourceData:**
 * Download de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/V40/SourceData40.zip]].
-
-_(Let op: indien je het VestaLeidraadOktober2019 model wilt gebruiken, haal de SourceData van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/Leidraad/SD_VestaLeidraadOktober2019.zip]])._
 
 * Pak deze bestanden uit in de `Vesta` hoofd-folder. Gebruik hiervoor zip-software zoals WinRAR of 7Zip. De standaard Windows zip-software werkt hiervoor niet (!). De zip-file is password-protected en kan worden opgevraagd bij het Vesta MAIS team van PBL. 
 
@@ -90,7 +86,7 @@ Ten behoeve van verdere verwerking van de resultaten die Vesta MAIS genereert di
 ### Updaten van Vesta MAIS
 Bij de installatie van een nieuwe Vesta MAIS-versie dient de folder hoofdfolder Vesta geheel te worden verwijderd indien men niet over de oude versie (inclusief eventuele resultaten) wil blijven beschikken. Vervolgens kunnen de stappen onder de paragraaf "Installatie Vesta MAIS" opnieuw worden doorlopen.
 
-Indien men over de oude versie inclusief eventuele resultaten wil blijven beschikken is het advies om de hoofdfolder `Vesta` in stand te houden, de naam ervan te wijzigen naar "Vesta_[oudeversienummer]" en een nieuwe folder "Vesta_[nieuweversienummer]" aan te maken. Daarna kunnen de stappen onder de paragraaf "Installatie Vesta MAIS" opnieuw kunnen worden doorlopen voor de nieuwe Vesta MAIS installatie. 
+Indien men over de oude versie inclusief eventuele resultaten wil blijven beschikken is het advies om de hoofdfolder `Vesta` in stand te houden, de naam ervan te wijzigen naar "Vesta_[oudeversienummer]" en een nieuwe folder "Vesta_[nieuweversienummer]" aan te maken. Daarna kunnen de stappen onder de paragraaf "Installatie Vesta MAIS" opnieuw  doorlopen worden voor de nieuwe Vesta MAIS installatie. 
 
 Om vervolgens later weer te werken met de oude versie dient na het opstarten van de GUI voor de menu-optie " File" te worden gekozen en vervolgens in het uitklapmenu voor " Open Configuration File"; open de oude runfile door te browsen naar de oude "Vesta_[OudeVersieNummer]"-folder. Tevens dienen padnamen in het options menu te worden aangepast onder het tabblad "General settings" (gedeelte paths) voor de LocalDataDir en de SourceDataDir (zoals beschreven in [[B.2 Instellingen aanpassen en controle na installatie]]).
 
