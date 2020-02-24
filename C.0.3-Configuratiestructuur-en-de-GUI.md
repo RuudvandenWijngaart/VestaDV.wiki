@@ -54,7 +54,7 @@ De (Crimson Editor) editor waarmee de code kan worden bekeken en eventueel aange
 
 ## Voorbeelden van relevante GUI tree items
 
-Een belangrijke input voor een Vesta MAIS-run is het energieprijzenbestand, zie afbeelding hieronder. In dit bestand wordt onderscheid gemaakt naar jaren en verschillende componenten van een elektriciteitsprijs voor verschillende actoren. De data wordt ingelezen uit verschillende csv-bestanden in de map `%ProjDataDir%/data`, zoals beschreven in [[C.5.3 Energieprijzen]]. In de uitgangssituatie zijn dit de volgende bestanden:
+Een belangrijke input voor een Vesta MAIS-run is het energieprijzenbestand, zie afbeelding hieronder. In dit bestand wordt onderscheid gemaakt naar jaren en verschillende componenten van een elektriciteitsprijs voor verschillende actoren. De data wordt ingelezen uit verschillende csv-bestanden in de map `%ProjDataDir%/data`, zoals beschreven in [[C.5.4 Energieprijzen]]. In de uitgangssituatie zijn dit de volgende bestanden:
 * 20190909_Energieprijzen_KEV2019_Elek.csv (zichtbaar in de afbeelding hieronder)
 * 20190909_Energieprijzen_KEV2019_Gas.csv
 * OverigeKosten
@@ -76,17 +76,17 @@ De twee voorbeelden hierboven geven aan op welke plekken verschillende invoerdat
  
 Zo zijn er de volgende belangrijke resultaten te zien (voorbeelden voor het zichtjaar 2020):
 
-Energielabel in het betreffende zichtjaar:
-`/TussenResultaten/J2020/BebouwingsComponenten/BestaandeWoning/energielabel/CurrValue`
+* Energielabel in het betreffende zichtjaar voor bestaande woningen:
+`/TussenResultaten/Jxxxx/BebouwingsComponenten/BestaandeWoning/energielabel/CurrValue`
    
-Totale Metervraag:  
-`/TussenResultaten/J2020/AllocatieResultaten/BestaandeWoning/Metervraag/totaal`
+* Totale Metervraag in het betreffende zichtjaar voor bestaande woningen:  
+`/TussenResultaten/Jxxxx/AllocatieResultaten/BestaandeWoning/Metervraag/totaal`
 
-Toegekende gebiedsoptie per buurt:
-`/TussenResultaten/J2020/StateNaAllocatie/GebiedsOptie`
+* Toegekende gebiedsoptie per buurt:
+`/TussenResultaten/Jxxxx/StateNaAllocatie/GebiedsOptie`
 
-Toegekende gebiedsoptie per object (BAG):
-`/TussenResultaten/J2020/Allocatie/BestaandeWoning/WarmteAllocatie` 
+* Toegekende warmteoptie per object (BAG):
+`/TussenResultaten/Jxxxx/Allocatie/BestaandeWoning/WarmteAllocatie` 
 
 ## Highlights / synthese
 Zoals besproken kan de GeoDMS GUI gebruikt worden om de (tussen)resultaten te bekijken van elke rekenstap binnen Vesta MAIS. De GeoDMS GUI is daarmee een manier om inzicht te krijgen in het rekenmodel, waarbij de resultaten van alle tussenstappen om te komen tot het eindresultaat in te zien zijn. Hierbij is het mogelijk om de berekeningen te bekijken op individueel niveau waar deze op dit niveau berekend worden, daarnaast is het mogelijk om kaarten te laten zien van data met een ruimtelijk component.
