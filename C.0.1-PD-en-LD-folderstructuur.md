@@ -8,7 +8,7 @@ Vesta MAIS staat op Github (https://github.com/RuudvandenWijngaart/VestaDV), een
 
 [[images/screendump_github_vestadv.jpg]]  
   
-Hierboven is de startpagina van de VestaDV-github te zien. Om de clone binnen te halen, kies 'Download Zip' (blauwe knop). Unzip dit bestand op een lokale machine en unzip de bestanden uit de zip file. 
+Hierboven is de startpagina van de VestaDV-github te zien. Om de clone binnen te halen, kies 'Download Zip'. Unzip dit bestand op een lokale machine en unzip de bestanden uit de zip file. 
 
 De opzet van de mappen in de clone is hetzelfde als binnen de master versie en essentieel voor het functioneren van het model. Wanneer de clone geopend wordt (`../PD/VestaDV-[versienummer]`) dan moeten de volgende mappen zichtbaar zijn:
 
@@ -28,11 +28,11 @@ De opzet van de mappen in de clone is hetzelfde als binnen de master versie en e
 
 7. **Runs**: De rekenregels voor het model staan binnen de model map, de run-specifieke instellingen worden vastgesteld in met aparte .dms bestanden. Een run wordt vastgesteld op basis van drie verschillende bestanden, namelijk:
    * Runfile, bijvoorbeeld "Referentie.dms"
-   * De basisinstellingen, standaard te vinden in "Basis.dms" in de map 'DefaultSettings'
-   * De basisinstellingen voor toekomstige jaren, standaard te vinden in "Toekomst.dms" in de map 'DefaultSettings'
+   * De basisinstellingen voor het startjaar, te vinden in "Basis.dms" in de map 'DefaultSettings'
+   * De basisinstellingen voor toekomstige jaren, te vinden in "Toekomst.dms" in de map 'DefaultSettings'
 
 ## LocalData Directory
-Bij Vesta MAIS doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta MAIS een folder nodig om de tussenresultaten op te slaan, LD (**L**ocal **D**ata) dir genoemd. Deze tussenresultaten worden, afhankelijk van de instellingen in de code, wel of niet bewaard. 
+Bij Vesta MAIS doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta MAIS een folder nodig om de tussenresultaten op te slaan, LD (Local Data) dir genoemd. Deze tussenresultaten worden, afhankelijk van de instellingen in de code, wel of niet bewaard. 
 
 _In de code van Vesta MAIS en de GUI wordt de folder aangeroepen als `%LocalDataDir%`.
 Wanneer de gebruiker precies dezelfde installatie instructies gevolgd heeft als in onderdeel [[B.1 Installeren]] wordt met `%LocalDataDir%` dus het volgende pad aangeroepen op je computer: `C:\Vesta\LD\VestaDV-[versienummer]\`._
