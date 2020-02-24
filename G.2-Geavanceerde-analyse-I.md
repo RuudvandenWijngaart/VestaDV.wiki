@@ -4,7 +4,7 @@ Probeer aan de hand van de opdracht zelf opzoek te gaan naar hoe de energieprijz
 
 ## Opdracht
 - Verlaag de elektriciteitsbelasting voor klein-gebruikers eenmalig in 2020 met 0,10 €/kWh tov. de huidige prijzen in het model.
-- Verhoog de belasting op gas voor klein-gebruikers van 2020 t/m 2050 met 0,30 €/m3 de huidige prijzen in het model.
+- Verhoog de belasting op gas voor klein-gebruikers van 2020 t/m 2050 met 0,30 €/m3 tov. de huidige prijzen in het model.
 
 ## Welke bestanden heb ik nodig?
 * Invoer data: `%ProjDir%\data`
@@ -18,9 +18,9 @@ Probeer aan de hand van de opdracht zelf opzoek te gaan naar hoe de energieprijz
 
 2. Om .csv bestanden aan te passen in Excel format dient de optie 'Text to Columns' gebruikt te worden.
 
-3. Voer je gewenste wijzigingen door onder de kolom 'KG_PC_BEL_' in de Elek- en Gas-bestanden (om de belasting voor kleingebruikers aan te passen). Voor een volledige uitleg van alle variabelen in de prijzenbestanden zie onderdeel [[C.0.4 Naamgeving variabelen]]. Houd dus rekening mee dat de aanpassing in 'KG_PC_BEL' gevolgen hebben voor de 'KG_PC_BTW' en 'KG_P'.
+3. Voer je gewenste wijzigingen door onder de kolom 'KG_PC_BEL_' in de Elek- en Gas-bestanden (om de belasting voor kleingebruikers aan te passen). Voor een volledige uitleg van alle variabelen in de prijzenbestanden, zie onderdeel [[C.0.4 Naamgeving variabelen]]. Houd rekening mee dat de aanpassing in 'KG_PC_BEL' gevolgen hebben voor de 'KG_PC_BTW' en 'KG_P'.
 
-4. Sla vervolgens deze prijzendata op als .csv bestanden, geef deze de namen ‘####_Elek.csv’ en ‘####_Gas.csv’ (####; mag zelf gedefinieerd worden). Controleer of de opzet van de gemaakte .csv bestanden overeenkomen met de orginele .csv bestanden (bijv. met die van 20190909_Energieprijzen_KEV2019_Elek.csv). Let hierbij op de comma seperator format en de punt decimaal notatie. 
+4. Sla vervolgens deze prijzendata op als .csv bestanden, geef deze de namen ‘####_Elek.csv’ en ‘####_Gas.csv’ (####; mag zelf gedefinieerd worden). Controleer of de opzet van de gemaakte .csv bestanden overeenkomen met de orginele .csv bestanden (bijv. met die van 20190909_Energieprijzen_KEV2019_Elek.csv). Let hierbij op de comma seperator format en de punt als decimaal notatie. 
 
 5. In de container SpecifiekeInstellingen worden de .csv bestanden met de energieprijzen aangeroepen.
    * In de container SpecifiekeInstellingen onder de parameter ‘prijzenbron’ moet verwezen worden naar de nieuwe naam (####) van de .csv bestanden waar de energieprijzen zijn opgeslagen. Navigeer met de GUI naar: `/Invoer/SpecifiekeInstellingen/prijzenbron`. Open de parameter prijzenbron met de Crimson Editor en pas de parameter aan naar de nieuwe naam (afbeelding hieronder).
