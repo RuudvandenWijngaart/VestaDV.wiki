@@ -23,19 +23,17 @@ In deze bestanden staat het energieverbruik voor de modelobjecten afhankelijk va
 
 Het energiegebruik wordt gegeven op basis van een combinatie van bovenstaande componenten. Bijvoorbeeld een vrijstaande woning, uit de periode 1960-1969 met Label B vraagt een bepaalde hoeveelheid energie per jaar (GJ/jaar). Hierbij scheelt de vraag naar ruimteverwarming wel per schillabel, maar de vraag naar warm water wordt constant gehouden. Deze laatste is voornamelijk van invloed op het energieverbruik van woningen en deze verschilt binnen woningen wel weer per woningtype. Hetzelfde geldt voor het elektriciteitsverbruik voor apparaten, welke ook is opgenomen in deze databestanden.
 
-Naast het energieverbruik zijn ook de kosten voor schillabelsprongen opgenomen in deze bestanden. Deze worden gegeven per verbeteringsmogelijkheid, waarbij een verbeteringsmogelijkheid een vooruitgang in schillabels beschrijft. Hierbij is het bijvoorbeeld mogelijk om van label B te gaan naar A+, maar hier zijn wel bepaalde kosten mee gemoeid. De kosten hiervoor zijn opgenomen in deze databestanden, waarbij de minimale en maximale kosten worden weergegeven met de daarbij horende vooruitgang in energievraag (GJ/jaar). De keuze of met de minimale of maximale kosten gerekend wordt binnen Vesta MAIS kan men zelf aangeven door of uit te gaan van of af te wijken van de standaardinstellingen. Zie hiervoor het onderdeel [[DefaultInstellingen | C.5.5 DefaultInstellingen]]Standaard wordt er van de gemiddelde kosten uitgegaan.
+Naast het energieverbruik zijn ook de kosten voor schillabelsprongen opgenomen in deze bestanden. Deze worden gegeven per verbeteringsmogelijkheid, waarbij een verbeteringsmogelijkheid een vooruitgang in schillabels beschrijft. Hierbij is het bijvoorbeeld mogelijk om van label B te gaan naar A+, maar hier zijn wel bepaalde kosten mee gemoeid. De kosten hiervoor zijn opgenomen in deze databestanden, waarbij de minimale en maximale kosten worden weergegeven met de daarbij horende vooruitgang in energievraag (GJ/jaar). De keuze of met de minimale of maximale kosten gerekend wordt binnen Vesta MAIS kan men zelf aangeven door of uit te gaan van of af te wijken van de standaardinstellingen. Zie hiervoor het onderdeel [[DefaultInstellingen | C.5.5 DefaultInstellingen]]. Standaard wordt er van de gemiddelde kosten uitgegaan.
 
 **Onderbouwing Vesta MAIS kengetallen**
 
-Voor de vaststelling van het energieverbruik op basis van de drie bovenstaande componenten wordt gebruik gemaakt van WoON data (WoON, 2017). Deze database is gebaseerd op een enquête, waarbij respondenten onder andere wordt gevraagd om hun gas –en elektriciteitsverbruik in te vullen. Hierbij wordt ook gevraagd hoeveel maatregelen de respondenten hebben genomen en op basis hiervan is een inschatting te maken van de energievraag bij verschillende schillabels. De kosten zijn gebaseerd op RVO (2011), hier worden dertig voorbeeldwoningen beschreven met de meest voorkomende isolatievoorwaarden en installaties en de daaraan gerelateerde energieprestaties en energiekosten. GeoDMS containers
+Voor de vaststelling van het energieverbruik op basis van de drie bovenstaande componenten wordt gebruik gemaakt van WoON data (WoON, 2017). Deze database is gebaseerd op een enquête, waarbij respondenten onder andere wordt gevraagd om hun gas –en elektriciteitsverbruik in te vullen. Hierbij wordt ook gevraagd hoeveel maatregelen de respondenten hebben genomen en op basis hiervan is een inschatting te maken van de energievraag bij verschillende schillabels. De kosten zijn gebaseerd op RVO (2011), hier worden dertig voorbeeldwoningen beschreven met de meest voorkomende isolatievoorwaarden en installaties en de daaraan gerelateerde energieprestaties en energiekosten.
 
 **Bronnen**
 
-RVO, 2011
-Url: http://www.rvo.nl/onderwerpen/duurzaam-ondernemen/gebouwen/woningbouw/particuliere-woningen/voorbeeldwoningen
+* RVO, 2011, Url: http://www.rvo.nl/onderwerpen/duurzaam-ondernemen/gebouwen/woningbouw/particuliere-woningen/voorbeeldwoningen
 
 
-WoON, 2017
-Url: https://www.rijksoverheid.nl/onderwerpen/onderzoeken-over-bouwen-wonen-en-leefomgeving/inhoud/lopende-onderzoeken/woononderzoek-nederland-woon
+* WoON, 2017, Url: https://www.rijksoverheid.nl/onderwerpen/onderzoeken-over-bouwen-wonen-en-leefomgeving/inhoud/lopende-onderzoeken/woononderzoek-nederland-woon
 
 
