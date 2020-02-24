@@ -34,7 +34,7 @@ Hieronder worden de resultaten (antwoorden van de opdrachten) gepresenteerd. De 
 **Hulpstappen**:
 * We zijn geïnteresseerd in de warmteopties voor _bestaande utiliteitsgebouwen_. Dit type resultaat staat in de TussenResultaten container.
 * Het model maakt onderscheidt in bebouwing aan de hand van de term _bebouwingscomponenten_.
-* Er zijn twee variabelen die op elkaar lijken en het gewenste resultaat presenteren, namelijk; WarmteAllocatie en WarmteOptie. Het verschil is dat de één visueel presenteert en de andere een tekstueel.
+* Er zijn twee variabelen die op elkaar lijken en het gewenste resultaat presenteren, namelijk; WarmteAllocatie en WarmteOptie. Het verschil is dat de één visueel presenteert en de andere tekstueel.
 
 Locatie: `Referentie/TussenResultaten/R2_2030/BebouwingsComponenten/BestaandeUtil/WarmteAllocatie`
 
