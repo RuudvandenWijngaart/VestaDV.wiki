@@ -1,4 +1,4 @@
-In de onderstaande tabel staan de extents van de 388 gemeenten (2017) in Nederland ten behoeve van knippen in de BAG-tool. Op regel 200 van MakeSnapshotVesta.dms dienen de waarden te worden ingevuld als gekozen wordt om een knip te maken met coördinaten. Deze Opzoek tabel is echter verouderd (2017), daarom kunnen gemeente grenzen afwijken. Een update volgt.   
+In de onderstaande tabel staan de extents van de 388 gemeenten (2017) in Nederland ten behoeve van knippen in de BAG-tool. Op regel 200 van MakeSnapshotVesta.dms dienen de waarden te worden ingevuld als gekozen wordt om een knip te maken met coördinaten. Deze Opzoek tabel is echter verouderd (2017), daarom kunnen gemeente grenzen afwijken.   
 
 _Voorbeeld voor Aa en Hunze:_        
 			parameter<eenheden/mm> x_min := **233929000**[eenheden/mm]; // minimum_x_RD maal 1000  
