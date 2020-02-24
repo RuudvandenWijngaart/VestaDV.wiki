@@ -41,14 +41,14 @@ Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de BasisNR.
 ### Aanpassen Restwarmte optie vanaf 2020
 1. Open de nieuwe aangemaakt ToekomstNR.dms met de Crimson Editor. Dit kan door te navigeren naar `%ProDir%\Runs\DefaultSettings\ToekomstNR.dms`. Ook kan je met de GUI navigeren. Open met de GUI eerst de NewRun.dms als configuratie (locatie: `%ProjDir%\Runs`). Navigeer met de GUI vervolgens naar het pad: `NewRun/Invoer/DefaultSettings/Toekomst`. Open de variabele met de Crimson Editor (ctrl+E).
 
-2. Vesta MAIS werkt met een overerving structuur. Dat betekent dat de instellingen in het basisjaar worden overgenomen in het toekomstjaar (overerven), behalve voor de instellingen die specifiek gedefinieerd zijn in het toekomstjaar. De instellingen in het toekomstjaar overschrijven daarmee de basisjaar instellingen. Ga in ToekomstNR.dms op zoek naar de container GebiedsOpties. Standaard worden de gebiedsopties aangeroepen in `Stap_1`.  Verwijder de Restwarmte optie (regel 72). Pas vervolgens de parameter Aantal (regel 70) om het aantal opties te definiëren (aantal 7). Ten slotte dient de optelling van alle opties aangepast worden (van optie 1 tot optie 7).
+2. Vesta MAIS werkt met een overerving structuur. Dat betekent dat de instellingen in het basisjaar worden overgenomen in het toekomstjaar (overerven), behalve voor de instellingen die specifiek gedefinieerd zijn in het toekomstjaar. De instellingen in het toekomstjaar overschrijven daarmee de basisjaar instellingen. Ga in ToekomstNR.dms op zoek naar de container GebiedsOpties onder `Stap_1`.  Verwijder de Restwarmte optie (regel 72). Pas vervolgens de parameter Aantal (regel 70) om het aantal opties te definiëren (aantal 7). Ten slotte dient de optelling van alle opties aangepast worden (van optie 1 tot optie 7).
 
 3. Controleer in de runfile (NewRun.dms) of Stap_1 (waarin de aanpassing is gemaakt om geen Restwarmte meer te gebruiken) wordt aangeroepen in 2020 (regel 66: 'container R1_2020:= DefaultInstellingen/Toekomst/Stap_1;`).
 
 ### Aanpassen BioWKK optie vanaf 2040
 1. Om nogmaals een verandering in de toekomst door te voeren moeten we een extra rekenstap toevoegen. Open wederom het bestand ToekomstNR.dms met de crimson editor (locatie: `%ProjDir%\Runs\DefaultSettings`).
 
-2. Maak in ToekomstNR.dms een nieuwe container aan met de naam 'Stap_3'. Vanwege de overervingsstructuur dient enkel de aangepaste instellingen gedefinieerd te worden. In dit geval gaat het dus om enkel de gebiedsopties aangepast. Kopieer de code van de gebiedsopties uit 'Stap_1' en plak deze onder 'Stap_3'. Verwijder tot slot de BioWKK optie (zie afbeelding hieronder). 
+2. Maak in ToekomstNR.dms een nieuwe container aan met de naam 'Stap_3'. Vanwege de overervingsstructuur dient enkel de aangepaste instellingen gedefinieerd te worden. In dit geval gaat het dus om enkel de gebiedsopties aan te passen. Kopieer de code van de gebiedsopties uit 'Stap_1' en plak deze onder 'Stap_3'. Verwijder tot slot de BioWKK optie (zie afbeelding hieronder). 
 
 [[images/advuse_toekomst.jpg]] 
 
@@ -63,7 +63,7 @@ Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de BasisNR.
 
 Sla de wijzingen op.
 
-2. Open RunAll.bat (locatie: `C:\Vesta\PD\VestaDV-master\batch`) met een tekstverwerker, bijvoorbeeld notepad. Definieer op de 2e regel waar de resultaten moeten worden weggeschreven; bijvoorkeur is dat C:\Vesta\LD.
+2. Open RunAll.bat (locatie: `C:\Vesta\PD\VestaDV-master\batch`) met een tekstverwerker, bijvoorbeeld notepad. Definieer op de 2e regel waar de resultaten moeten worden weggeschreven; bijvoorkeur is dat `C:\Vesta\LD`.
 
 ### Resulten presenteren in Sjabloonboeken
 (**To be Updated**)
