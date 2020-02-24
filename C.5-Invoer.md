@@ -2,16 +2,16 @@
 
 * **Locatie:** `/Invoer`
 
-* **Hoe werkt het?:** In de container 'Invoer' worden twee typen informatie ingelezen, Invoerdata en Runinstellingen. Invoerdata omvat alle standaard data die in het model ingevoed wordt om de berekeningen te maken. Runinstellingen omdat de door de gebruiker gedefineerde parameters die het model aansturen.
+* **Hoe werkt het?:** In de container 'Invoer' worden twee typen informatie ingelezen, Invoerdata en Runinstellingen. Invoerdata omvat alle standaard data die in het model ingevoed wordt om de berekeningen te maken. Runinstellingen zijn de door de gebruiker gedefineerde parameters die het model aansturen.
 
 ## Invoerdata
 Vesta MAIS maakt gebruik van verschillende invoerdata, waarbij het gaat om zowel [[ruimtelijke data|C.5.2 RuimtelijkeData]], zoals bijvoorbeeld de BAG en de ruimtelijke ontwikkeling van de gebouwde omgeving, als niet-ruimtelijke data, zoals [[(energie) kengetallen|C.5.3 Kengetallen]] en [[energieprijzen|C.5.4 Energieprijzen]]. 
 
-De genoemde data invoerbestanden kunnen op twee verschillende plekken terugkomen binnen de Vesta MAIS directory structuur. Zoals beschreven in [[C.0 Structuren]] zijn een aantal kengetallenbestanden terug te vinden in de Project directory, specifiek `%ProjDataDir%\data` en het grootste gedeelte van de data invoerbestanden, waaronder de ruimtelijke bestanden, in de SourceData directory: `%SourceDataDir%`.
+De genoemde data invoerbestanden kunnen op twee verschillende plekken terugkomen binnen de Vesta MAIS folderstructuur. Zoals beschreven in [[C.0 Structuren]] zijn een aantal kengetallenbestanden terug te vinden in de Project directory, specifiek `%ProjDataDir%\data` en het grootste gedeelte van de data invoerbestanden (waaronder de ruimtelijke bestanden) in de SourceData directory: `%SourceDataDir%`.
 
 De verschillende invoerbestanden worden op eenzelfde manier beschreven, waarbij de volgende opzet is gehanteerd:
 -	Opzet bestand(en): Hier wordt een algemene beschrijving gegeven van hoe de gebruiker het bestand moet lezen. Dus wat wordt bijvoorbeeld bedoeld met de verschillende sheets en wat wordt er beschreven in elke sheet. 
--	GeoDMS containers: Hier wordt gepresenteerd waar de desbetreffende de data kan worden gevonden binnen de GeoDMS GUI. De GUI is reeds uitgebreider besproken in [[C.0.3 Configuratiestructuur en de GUI]]. 
+-	GeoDMS containers: Hier wordt gepresenteerd waar de desbetreffende data kan worden gevonden binnen de GeoDMS GUI. De GUI is reeds uitgebreider besproken in [[C.0.3 Configuratiestructuur en de GUI]]. 
 -	Bronnen: Referenties voor de gebruikte bronnen binnen de onderbouwing van Vesta MAIS data
 
 ## Runinstellingen
