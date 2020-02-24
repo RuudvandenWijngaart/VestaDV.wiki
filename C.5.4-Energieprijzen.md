@@ -17,14 +17,9 @@ In deze bestanden wordt de ontwikkeling van de energieprijzen beschreven van 201
 
 **Onderbouwing Vesta MAIS data**
 
-De energieprijzen binnen Vesta MAIS zijn gebaseerd op de ontwikkelingen van de energieprijzen zoals deze gehanteerd worden binnen de KEV (Klimaat- en Energieverkenning 2019). In deze studie wordt de ontwikkeling van de prijzen voor energiedragers op de wereldmarkt beschreven. Voor Vesta MAIS kunnen deze direct gebruikt worden voor de prijs van kolen, biomassa en CO2. De prijzen van gas en elektriciteit zijn verder opgesplitst naar gebruikerstypes en prijscomponenten, welke niet als zodanig worden meegenomen binnen de KEV want hier worden alleen projecties gedaan voor de commodityprijs. De bronnen voor de overige componenten zijn de volgende (_NOG UPDATEN_):
--	_Prijscomponent van distributiekosten: Gebaseerd op het Functioneel Ontwerp 3.0 (pagina 90)_
-_-	Prijscomponent van transport -en capaciteitskosten: Gebaseerd op het Functioneel Ontwerp 3.0 (pagina 90)_
-_-	ODE-opslag: Zowel de realisaties als de projecties voor de ODE-opslag zijn overgenomen uit de NEV 2015 (**referentie NEV**), deze projecties gaan t/m 2030 en daarna wordt aangenomen dat deze gelijk blijven_
-_-	Energiebelasting: Voor de realisaties wordt gebruik gemaakt van de milieubelasting tarieven op de site van de belastingdienst (Belastingdienst, 2017). Voor de projecties wordt aangenomen dat deze gelijk is aan het laatst bekende jaar. _
-_-	BTW: Hiervoor t/m 2011 gerekend met een percentage van 19%, vanaf 2012 met een percentage van 21%_
+De energieprijzen binnen Vesta MAIS zijn gebaseerd op de ontwikkelingen van de energieprijzen zoals deze gehanteerd worden binnen de KEV (Klimaat- en Energieverkenning 2019). In deze studie wordt de ontwikkeling van de prijzen voor energiedragers op de markt beschreven. Voor Vesta MAIS kunnen deze direct gebruikt worden voor de prijs van kolen, biomassa en CO2. De prijzen van gas en elektriciteit zijn verder opgesplitst naar gebruikerstypes en prijscomponenten.
 
-De optelling van deze verschillende componenten geeft de totaalprijs van gas en elektriciteit binnen Vesta MAIS. Binnen Vesta MAIS zelf worden de prijscomponenten apart meegenomen, omdat dan duidelijk blijft welke actoren bepaalde prijscomponenten binnen krijgen voor de geleverde diensten. 
+De optelling van de verschillende componenten geeft de totaalprijs van gas en elektriciteit binnen Vesta MAIS. Binnen Vesta MAIS zelf worden de prijscomponenten apart meegenomen, omdat dan duidelijk blijft welke actoren bepaalde prijscomponenten binnen krijgen voor de geleverde diensten. 
 
 Naast het onderscheid naar prijscomponenten, wordt ook het onderscheid gemaakt naar gebruikstypes. Prijzen verschillen namelijk fors tussen kleinverbruikers en grootverbruikers en dit wordt meegenomen binnen Vesta MAIS. Het onderscheid voor de klassen is te vinden op Belastingdienst (2017), waarbij binnen Vesta MAIS de volgende categorieën worden onderscheiden voor elektriciteit:
 -	KleinGebruik (< 10.000 kWh/jaar)
@@ -38,6 +33,7 @@ Voor gas worden de volgende categorieën onderscheiden:
 -	Midden-Middelgroot Gebruik (170.001 t/m 1 miljoen m3)
 -	Groot-Middelgroot Gebruik & GrootGebruik (> 1 miljoen m3)
 -	Glastuinbouw
+
 Voor gas wordt Glastuinbouw apart onderscheiden, omdat de gasprijs voor deze sector afwijkt van de gasprijs o.b.v. verbruik. 
 
 **GeoDMS containers**
@@ -51,14 +47,9 @@ In Vesta MAIS is het mogelijk om zelf energieprijzen te defineren. In dit geval 
 
 **Bronnen**
 
-Belastingdienst, 2017 http://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/overige_belastingen/belastingen_op_milieugrondslag/tarieven_milieubelastingen/tabellen_tarieven_milieubelastingen?projectid=6750bae7-383b-4c97-bc7a-802790bd1110
+* Belastingdienst, 2017, url: http://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/overige_belastingen/belastingen_op_milieugrondslag/tarieven_milieubelastingen/tabellen_tarieven_milieubelastingen?projectid=6750bae7-383b-4c97-bc7a-802790bd1110
 
-Schoots &  Hammingh, 2015
-Nationale Energieverkenning 2015. ECN-O—15-033. Petten: Energieonderzoek Centrum Nederland
-http://www.pbl.nl/publicaties/nationale-energieverkenning-2015
-
-KEV, 2019
-Klimaat- en Energieverkenning 2019, Planbureau voor de Leefomgeving
+* KEV, 2019, url: Klimaat- en Energieverkenning 2019, Planbureau voor de Leefomgeving
 https://www.pbl.nl/publicaties/klimaat-en-energieverkenning-2019
 
 
