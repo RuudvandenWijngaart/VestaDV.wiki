@@ -63,7 +63,7 @@ Nu hebben we ingesteld dat de aangemaakte  NewRun gebruikt maakt van de BasisNR.
 
 Sla de wijzingen op.
 
-2. Open RunAll.bat (locatie: `C:\Vesta\PD\VestaDV-master\batch`) met een tekstverwerker, bijvoorbeeld notepad. Definieer op de 2e regel waar de resultaten moeten worden weggeschreven; bijvoorkeur is dat `C:\Vesta\LD`.
+2. Open RunAll.bat (locatie: `C:\Vesta\PD\VestaDV-master\batch`) met een tekstverwerker, bijvoorbeeld notepad. Definieer op de 2e regel waar de resultaten moeten worden weggeschreven; bij voorkeur is dat `C:\Vesta\LD`.
 
 ### Resulten presenteren in Sjabloonboeken
 (**To be Updated**)
