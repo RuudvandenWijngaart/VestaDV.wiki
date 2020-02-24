@@ -1,4 +1,4 @@
-* **Beschrijving:** In de container 'model' bevinden zich de rekenregels van het model. Waar in voorgaande onderdelen is uitgelegd waar invoerbestanden, instellingen of parameters  aangepast kunnen worden gaat het hier om de wijze waarop Vesta MAIS rekent. Deze rekenregels gaan we niet regel voor regel beschrijven, maar het is wel goed om ter illustratie enkele van deze rekenschema's nader te bekijken. In dit onderdeel wordt ingegaan op deze rekenonderdelen, waarbij dit een pagina is die in ontwikkeling is en daarom zullen er nog meer beschrijvingen van rekenonderdelen volgen. 
+* **Beschrijving:** In de container 'model' bevinden zich de rekenregels van het model. Waar in voorgaande onderdelen is uitgelegd waar invoerbestanden, instellingen of parameters  aangepast kunnen worden gaat het hier om de wijze waarop Vesta MAIS rekent. Deze rekenregels gaan we niet regel voor regel beschrijven, maar het is wel goed om ter illustratie enkele van deze rekenschema's nader te bekijken.
 
 * **Locatie:** `/model`
 
