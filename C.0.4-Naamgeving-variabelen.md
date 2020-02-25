@@ -54,7 +54,7 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * _w : woningen
 * _bw : bestaande woningen
 * _nw : nieuwe woningen
-* _w : woningen
+* _u : utiliteit
 * _bu : bestaande utiliteit
 * _nu : nieuwe utiliteit
 * _t: glastuinbouw
@@ -65,7 +65,9 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * Zon_PV : zonnepanelen
 * mWKK : micro warmte kracht koppeling
 * EWV: elektrische weerstandsverwarming
-* eWP: elektrische warmtepomp
+* _eWP_lw: Lucht-water warmtepomp
+* _eWP_ww: Water-water warmtepomp
+* _eWP_bw: Bodem-water warmtepomp 
 * hWP: hybride warmtepomp
 * COP: coefficient of performance
 
