@@ -24,7 +24,5 @@ De volgende stappen dienen doorlopen te worden:
 6. Vergelijk alle resultaten en bereken de laagste nationale kosten: Roep batch_leidraad_scenarios.bat aan om alle sub-strategieën met elkaar te vergelijken en de laagste nationale kosten te berekenen. De map “vergelijking” wordt in je LD geplaatst met daarin de relevante uitkomsten.
 
 ## Additionele tips
--	Indien de gebruiker een doorrekening van elke run (strategie) heeft uitgevoerd (dus stappenplan is uitgevoerd t/m stap 5; de LD map is gevuld met resultaten), kan de gebruiker ook een handmatige vergelijking van de strategieën uitvoeren. Dit kan gedaan worden door vergelijking.dms te openen in `%ProjDir%/CombineerRuns/Vergelijking.dms` als een runfile met de GUI. Via de GUI kan handmatige de vergelijking worden uitgevoerd. Ook zijn hier andere (visuele) variabelen te vinden die de gebruiker kan helpen bij de interpretatie van de vergelijking van strategieën. 
--	**Nog te updaten**: Differentiatie van S1 strategie. Zie: `%SourceDataDir%\aanbod\Strategie_1_keuze_variant_a_of_b_leidraad_oktober_2019.csv`.
--	**Nog te updaten**: datapakketten per gemeente met modeldata op gebouwniveau.
+-	Indien de gebruiker een doorrekening van elke run (strategie) heeft uitgevoerd (dus stappenplan is uitgevoerd t/m stap 5; de LD map is gevuld met resultaten), kan de gebruiker ook een handmatige vergelijking van de strategieën uitvoeren. Dit kan gedaan worden door vergelijking.dms te openen in `%ProjDir%/CombineerRuns/Vergelijking.dms` als een runfile met de GUI. Via de GUI kan handmatige de vergelijking worden uitgevoerd. Ook zijn hier andere (visuele) variabelen te vinden die de gebruiker kan helpen bij de interpretatie van de vergelijking van strategieën.
 
