@@ -7,7 +7,7 @@ Om de met de Leidraad versie van Vesta MAIS te werken dienen de volgende stappen
 
 _Optioneel_: De Leidraad versie kan naast de default versie van Vesta MAIS geïnstalleerd worden, door dezelfde folderstructuur te gebruiken. Het aanmaken van een nieuwe folderstructuur is in principe niet nodig. Echter, om het overzicht te bewaren tussen de verschillende versies kan het handig zijn om een eigen nieuwe folderstructuur te maken voor de Leidraad versie. Zie hiervoor de volgende stappen. Als je de default versie van het model niet hebt geïnstalleerd is het noodzakelijk om de volgende stappen doorlopen te worden.
 
-* Maak een hoofdfolder onder de root van de schijf aan genaamd `Vesta-Leidraad` of kies een eigen gekozen naam en bovenliggende folderstructuur. 
+* Maak een hoofdfolder onder de root van de schijf (bijv. `C:\`) aan genaamd `Vesta-Leidraad` of kies een eigen gekozen naam en bovenliggende folderstructuur. 
 * Maak in de folder `Vesta-Leidraad` de volgende folders aan: `PD` en `LD`. PD staat voor Project Directory en LD staat voor Local Data.
 
 **2. Installatie VestaDV-Leidraad project map:**
