@@ -1,4 +1,4 @@
-De Leidraad versie van Vesta MAIS heeft een afwijkende installatie van de default versie van Vesta MAIS. De stappen om de Leidraad versie te installeren worden in dit onderdeel uitgelegd. De systeemvereisten voor de Leidraad versie zijn hetzelfde als de default versie van Vesta MAIS, zie hiervoor pagina [[B.1 Installeren]].
+De Leidraad versie van Vesta MAIS heeft een afwijkende installatie van de default versie van Vesta MAIS. De stappen om de Leidraad versie **jaargang 2019** te installeren worden in dit onderdeel uitgelegd. De systeemvereisten voor de Leidraad versie zijn hetzelfde als de default versie van Vesta MAIS, zie hiervoor pagina [[B.1 Installeren]].
 
 ## Installatie van Leidraad versie Vesta MAIS
 Om de met de Leidraad versie van Vesta MAIS te werken dienen de volgende stappen doorlopen te worden:

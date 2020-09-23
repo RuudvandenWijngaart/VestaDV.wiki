@@ -1,6 +1,6 @@
-De werking van de 'default' versie van Vesta MAIS wordt besproken in onderdeel A tot E. De leidraad-versie van Vesta MAIS wijkt af van de default versie van Vesta MAIS. In dit onderdeel wordt de Leidraad versie van het Vesta MAIS model uitgelicht. Dit onderdeel brengt ondersteuning voor de modelleurs die met deze versie van het model willen rekenen.
-
 _Nota bene: De leidraad-versie van het model kent twee jaargangen, 2019 en 2020. Op dit moment wordt de Vesta MAIS Wiki ge-update. Hierdoor kan het zijn dat op verschillende plekken enkel nog de jaargang van 2019 wordt beschreven. De installatie instructies voor jaargang 2020 vind u reeds [[hier | F.3.2 Installatie en instellingen Leidraad versie 2020]]._
+
+De werking van de 'default' versie van Vesta MAIS wordt besproken in onderdeel A tot E. De leidraad-versie van Vesta MAIS wijkt af van de default versie van Vesta MAIS. In dit onderdeel wordt de Leidraad versie van het Vesta MAIS model uitgelicht. Dit onderdeel brengt ondersteuning voor de modelleurs die met deze versie van het model willen rekenen.
 
 **Onderdeel F is als volgt ingedeeld:**
 * Op pagina [[F.1 Afbakening van de Leidraad]] wordt uitgelegd wat de Leidraad omvat en hoe de Startnalyse en het Vesta MAIS model hiervan een onderdeel vormt.
