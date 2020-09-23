@@ -13,15 +13,16 @@ Dan volgen nu de stappen om het Vesta MAIS-model te installeren.
 
 Ten behoeve van de installatie is het noodzakelijk om over de volledige admin-rechten op de laptop te beschikken.
 De hardware-vereisten voor het installeren en runnen van Vesta MAIS zijn:  
-a.       RAM: minimaal 8 Gb  
+a.       RAM: minimaal 16 Gb  
 b.       HD/SSD: minimaal 30 Gb beschikbaar, waarvan:  
 -    ongeveer 10 Gb nodig is voor SourceData  
 -    ongeveer 100 Mb voor de GeoDMS software en de Vesta MAIS project data;  
 -    en de rest voor opslag van (tussen) resultaten.  
+-    let op: wanneer je de Vesta MAIS versie Leidraad 2020 gebruikt en de batches gaat runnen om de datapakketten voor de gemeentes en NL als geheel door te rekenen stijgt de benodigde harddisk ruimte van minimaal 30 Gb richting 150 Gb.
   
 De software-vereisten voor het installeren en runnen van Vesta MAIS zijn:  
 a.       Operating system: 64 bits versie van Windows x64  
-b.       Windows versie: Vista, 7, 8, of 10  
+b.       Windows versie: 10 en windows 2008 server zijn getest en werken correct. Andere Windows versies draaien Vesta MAIS mogelijk ook correct. Bij eventuele problemen met het runnen van Vesta MAIS wanneer u een andere versie van Windows gebruikt kunt u contact opnemen via Info-Vesta@pbl.nl.
   
 ## Installatie Vesta MAIS
 Alvorens met Vesta MAIS te kunnen werken dienen de volgende drie stappen doorlopen te worden:
