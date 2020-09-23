@@ -20,7 +20,7 @@ b.       HD/SSD: minimaal 30 Gb beschikbaar, waarvan:
 -    ongeveer 10 Gb nodig is voor SourceData  
 -    ongeveer 100 Mb voor de GeoDMS software en de Vesta MAIS project data;  
 -    en de rest voor opslag van (tussen) resultaten.  
--    let op: wanneer je de Vesta MAIS versie Leidraad 2020 gebruikt en de batches gaat runnen om de datapakketten voor de gemeentes en NL als geheel door te rekenen stijgt de benodigde harddisk ruimte van minimaal 30 Gb richting 150 Gb.
+-    _let op: wanneer je de Vesta MAIS versies Leidraad 2019 of Leidraad 2020 gebruikt en de batches gaat runnen om de datapakketten voor de gemeentes en NL als geheel door te rekenen stijgt de benodigde harddisk ruimte van minimaal 30 Gb richting 150 Gb._
   
 De software-vereisten voor het installeren en runnen van Vesta MAIS zijn:  
 a.       Operating system: 64 bits versie van Windows x64  
