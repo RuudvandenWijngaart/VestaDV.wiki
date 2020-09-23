@@ -1,3 +1,5 @@
+_Nota bene: Op dit moment wordt de Vesta MAIS Wiki ge-update. De Vesta MAIS Wiki beschrijft op dit moment Vesta MAIS versie 4.0. Met de aanstaande lancering van Vesta MAIS versie 5.0 (gepland voor oktober 2020) worden de Wiki pagina's allen opnieuw onder de loep genomen. Daarnaast is op 24 september de Startanalyse 2020 versie van het Vesta MAIS model gelanceerd. Meer informatie hierover vind u in [[onderdeel F|F)-Vesta-MAIS-in-de-Leidraad]]._
+
 **_Disclaimer: In verband met recente updates is het mogelijk dat bepaalde stappen niet juist werken. Dit wordt binnenkort geüpdatet._**
 
 Vesta MAIS kan vele verschillende resultaten doorrekenen. Om de beginnende gebruiker op weg te helpen wordt in onderdeel [[E.1 Belangrijke Resultaten]] een omschrijving gegeven van de resultaten die de meeste gebruikers nodig zullen hebben bij hun analyse naar de warmtetransitie. De bijbehorende GUI paden van de resultaten zullen ook gepresenteerd worden zodat de gebruiker zelf deze resultaten kan visualiseren met de GUI of zelf een selectie van resultaten kan maken met de batch procedure.
