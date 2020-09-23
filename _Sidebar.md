@@ -58,8 +58,8 @@
 * [[F.1 Afbakening van de Leidraad]]
 * [[F.2 Het gebruik van Vesta MAIS in de Startanalyse]]
 * [[F.3 Installatie en instellingen Leidraad versie]]
-    *[[F.3.1 Installatie en instellingen Leidraad versie 2019]]
-    *[[F.3.2 Installatie en instellingen Leidraad versie 2020]]
+  *[[F.3.1 Installatie en instellingen Leidraad versie 2019]]
+  *[[F.3.2 Installatie en instellingen Leidraad versie 2020]]
 * [[F.4 Uitvoeren van een run met de Leidraad versie]]
 
 [[G) Usecase]]
