@@ -1,4 +1,4 @@
 Deze doorschakelpagina brengt u bij de instructies voor 'Installatie en instellingen van de Leidraad versie'. Op onderstaande pagina's wordt in stappen uitgelegd hoe je de Leidraad versie installeert en instelt om vervolgens zelf aan de slag te gaan met het model. De Leidraad versie heeft een afwijkend stappenplan vergeleken met de default versie van het model.
 
-* Pagina F.3.1 Installatie en instellingen Leidraad versie jaargang 2019 beschrijft de installatie-instructies voor de Vesta MAIS versie die gebruikt is t.b.v. de Startanalyse 2019.
-* Pagina F.3.2 Installatie en instellingen Leidraad versie jaargang 2020 beschrijft de installatie-instructies voor de Vesta MAIS versie die gebruikt is t.b.v. de Startanalyse 2020.
+* Pagina [[F.3.1 Installatie en instellingen Leidraad versie 2019]] beschrijft de installatie-instructies voor de Vesta MAIS versie die gebruikt is t.b.v. de Startanalyse 2019.
+* Pagina [[F.3.2 Installatie en instellingen Leidraad versie 2020]] beschrijft de installatie-instructies voor de Vesta MAIS versie die gebruikt is t.b.v. de Startanalyse 2020.
