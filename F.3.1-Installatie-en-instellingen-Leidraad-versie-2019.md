@@ -12,19 +12,19 @@ _Optioneel_: De Leidraad versie kan naast de default versie van Vesta MAIS geïn
 
 **2. Installatie VestaDV-Leidraad-2019 project map:**
 * Ga naar de ['VestaLeidraad2019' branch](https://github.com/RuudvandenWijngaart/VestaDV/tree/VestaLeidraadOktober2019) op de 'code' pagina van Github en klik op de groene knop "Clone or Download" en kies voor "Download zip".
-* Plaats de uitgepakte bestanden (de map VestaDV-VestaLeidraad[datum]) in de map genaamd `PD`.
+* Plaats de uitgepakte bestanden (de map VestaDV-VestaLeidraadOktober2019) in de map genaamd `PD`.
 
 **3. Installatie Vesta Leidraad 2019 SourceData:**
 * Download de SourceData zip file van [[deze webpagina| https://geoservice.pbl.nl/download/opendata/VESTA/Leidraad/SD_VestaLeidraadOktober2019.zip]].
 * Pak deze bestanden uit in de `Vesta-Leidraad-2019` hoofd-folder. Gebruik hiervoor zip-software zoals WinRAR of 7Zip. De standaard Windows zip-software werkt hiervoor niet (!). De zip-file is password-protected en kan worden opgevraagd bij het Vesta MAIS team van PBL (zie hiervoor pagina [[B.1 Installeren]]). _Het password is hetzelfde als bij de corresponderende default versie van Vesta MAIS (versie 4.0)._ 
-* Na het uitpakken van de source data wordt de map `Leidraad` aangemaakt. Voor gemak hernoem deze map naar `SourceDataLeidraad2019_[datum]`, waarbij [datum] staat voor het moment wanneer deze sourcedata is vrij gegeven (bijvoorbeeld: Oktober2019).
+* Na het uitpakken van de source data wordt de map `Leidraad` aangemaakt. Voor gemak hernoem deze map naar `SourceDataLeidraad2019`.
 
 Na deze installatiestappen waarbij gebruik is gemaakt van de standaard paden dient de gehele folderstructuur er als volgt uit te zien:
 
 * Hoofdmap: `C:\Vesta-Leidraad-2019`
 * PD-map: `C:\Vesta-Leidraad-2019\PD`
 * LD-map: `C:\Vesta-Leidraad-2019\LD`
-* SourceData-map: `C:\Vesta-Leidraad\SourceDataLeidraad2019_[datum]`
+* SourceData-map: `C:\Vesta-Leidraad\SourceDataLeidraad2019`
 
 In de Windowsverkenner ziet dat er als volgt uit:
  
