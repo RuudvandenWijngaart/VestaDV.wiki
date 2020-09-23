@@ -28,7 +28,7 @@ Na deze installatiestappen waarbij gebruik is gemaakt van de standaard paden die
 
 In de Windowsverkenner ziet dat er als volgt uit:
  
-[[images/mapstructuur_vestaleidraad.jpg]]
+[[images/mapstructuur_vestaleidraad2019.jpg]]
 
 ## Installatie GeoDMS software
 GeoDMS wordt gebruikt als de grafische interface van het model. De Leidraad versie van Vesta MAIS gebruikt een afwijkende GeoDMS versie in vergelijking met de default versie van Vesta MAIS. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
