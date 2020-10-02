@@ -10,7 +10,7 @@ De leercurve van Vesta MAIS is steil wat vraagt om een geduldige leerreis. Je ku
 
 **De Wiki is als volgt opgezet:**
 
-**[[A) Algemene beschrijving]]:** Hier wordt ingegaan op de algemene achtergrond van Vesta MAIS: Waarvoor Vesta MAIS is ontworpen en voor welke doeleinden is het wel én niet geschikt.
+**[[A) Algemene beschrijving]]:** Hier wordt ingegaan op de algemene achtergrond van Vesta MAIS; waarvoor is Vesta MAIS ontworpen en voor welke doeleinden is het wel én niet geschikt?
 
 **[[B) Installatie instructies]]:** Om met het Vesta MAIS-model aan de slag te kunnen gaan moet de modelleur allereerst het model installeren. In dit onderdeel wordt stapsgewijs toegelicht welke bestanden, programma's en instellingen er benodigd zijn voor een goede werking van het Vesta MAIS-model. Tevens bevat dit onderdeel een aantal tips & tricks bedoelt om de modelleur te helpen in de bediening van het Vesta MAIS-model.
 
