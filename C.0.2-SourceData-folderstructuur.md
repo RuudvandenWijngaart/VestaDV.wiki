@@ -3,21 +3,19 @@ De SoureData folder, ook wel SD genoemd, wordt gebruikt voor (grote) (GIS-) bron
 
 De folder is opgedeeld in de volgende subfolders:
 
-1. **aanbod**: de ruimtelijke data aangaande de gebiedsmaatregelen betreffende het aanbod van energie: de puntbronnen, WKO en de geothermie in het shp-bestandsformaat (een veel gebruikt en open GIS-formaat). Ook de ligging van de gasleidingen van Stedin (Utrecht, Zuid-Holland, deel Friesland) is in deze folder opgenomen en dient enkel ter referentie.
+1. **aanbod**: Omvat de ruimtelijke data van de gebiedsmaatregelen die het energieaanbod verzorgen: de midden-temperatuur en lage-temperatuur puntbronnen (in .csv format), WKO en geothermiecontouren (een veel gebruikt en open GIS-formaat). Ook de ligging van de gasleidingen van Stedin (Utrecht, Zuid-Holland, deel Friesland) is in deze folder opgenomen en dient enkel ter referentie.
 
-2. **BAG**: BAG-bestanden in intern fss-formaat. vbo.fss, pand.fss en nummeraanduiding.fss zijn de bestanden die feitelijk worden gebruikt; waarbij vbo staat voor VerblijfsObject. De BAG kan worden geupdate, zie hiervoor: [[D.5 Importeren van nieuwe BAG data]].
+2. **BAG**: BAG-bestanden in intern fss-formaat. vbo.fss, pand.fss en nummeraanduiding.fss zijn de bestanden die feitelijk worden gebruikt; waarbij vbo staat voor VerblijfsObject. De BAG kan worden geüpdatet, zie hiervoor: [[D.5 Importeren van nieuwe BAG data]].
 
 3. **CBS**: Data aangaande Kerncijfers Wijken en Buurten van het CBS.
 
-4. **hulpbestanden**: GIS-bestanden tbv gebiedsindelingen en klimaatbestanden.
+4. **hulpbestanden**: GIS-bestanden t.b.v. gebiedsindelingen en klimaatbestanden.
 
-5. **PHN**: Pand Hoogte Bestand van Nederland ten behoeve van regionaal rekenen.
-
-6. **RO**: Bestanden met de toekomstige **R**uimtelijke **O**ntwikkeling voor 4 zichtjaren (2020, 2030, 2040 en 2050). Er zijn twee scenario's opgenomen: 'WLO-Hoog' en 'WLO-Laag'. De RO bestanden brengen wijzigingen aan ten opzichte van het vorige zichtjaar:
-    * Wonen: Voor 15 woningtypes wordt de nieuwbouw (zogenaamde uitleg) in absolute aantallen en de gebieden waar gesloopt wordt (in combinatie met BAG komt men tot absolute aantallen) gegeven. Het gaat om gridcellen van 100 * 100 meter (1 hectare).
-    * Utiliteit : Voor 6 utiliteitstypes wordt de nieuwbouw gegeven in BVO (Bedrijfsvloeroppervlak) in vierkante meters. De sloop wordt uitgedrukt in fracties (inbreiding en resterend).
+5. **RO**: Bestanden met de toekomstige **R**uimtelijke **O**ntwikkeling voor 4 zichtjaren (2020, 2030, 2040 en 2050). Er zijn twee scenario's opgenomen: 'WLO-Hoog' en 'WLO-Laag'. De RO bestanden brengen wijzigingen aan ten opzichte van het vorige zichtjaar:
+    * Wonen: Geeft aan waar nieuwbouw woningen worden geplaatst en waar bestaande woningen worden gesloopt in absolute aantallen.
+    * Utiliteit : Geeft aan waar nieuwbouw utiliteiten worden geplaatst gegeven in BVO (Bedrijfsvloeroppervlak) in vierkante meters. De sloop wordt uitgedrukt in fracties (inbreiding en resterend).
     * Glastuinbouw: Per hectare wordt aangegeven waar glastuinbouw bij komt of verdwijnt. 
 
-    In de code wordt default het WLO-Hoog-scenario aangeroepen (folder "20151123_RO_WLO_hoog_concentratie").
+    Deze RO informatie is verwerkt in een kaart met gridcellen van 100 * 100 meter (1 hectare) die aangeven waar de nieuwbouw en sloop plaatsvinden. In de code wordt default het WLO-Hoog-scenario aangeroepen (folder "20151123_RO_WLO_hoog_concentratie").
 
-7. **vraag**: (GIS-)bestanden ten behoeve van de bebouwingscomponenten glastuinbouw en wonen (energielabels)
+6. **vraag**: (GIS-)bestanden ten behoeve van de bebouwingscomponenten glastuinbouw en wonen (energielabels)
