@@ -15,7 +15,7 @@ De GUI is een handige interface om door het model te navigeren. Echter, soms is 
 Het is mogelijk om binnen Crimson Editor te zoeken in alle verschillende dms-files tegelijk. Dit kan makkelijk zijn wanneer een gebruiker wilt weten waar een bepaalde variabele/parameter (nog meer) in de code te vinden is. Om dit te doen moeten de volgende stappen gezet worden:
 -	Open Crimson Editor
 -	Open een dms-bestand
--	Klik op het kopje ‘Search’, er verschijnt dan een drop-down lijst met hierin ‘Find in Files’ waarmee een pop-up browser wordt geopend (Shortcut: CTRL+SHIFT+F)
+-	Klik op het kopje ‘Search’, er verschijnt dan een drop-down lijst met hierin ‘Find in Files’ waarmee een pop-up browser wordt geopend (sneltoets: CTRL+SHIFT+F)
 -	Vul in de invulregel ‘Find what’ in op welke term u wilt zoeken
 -	De invulregel ‘File type’ staat standaard op * .* waarmee op elke type bestand gezocht wordt
 -	In de invulregel ‘Folder’ staat standaard de folder waarin de geopende dms file te vinden is
@@ -23,20 +23,20 @@ Het is mogelijk om binnen Crimson Editor te zoeken in alle verschillende dms-fil
 -	Wanneer de gebruiker in alle dms-files wil zoeken dan moet het vakje ‘Look in subfolders’ aangevinkt worden
 
 ### Achterhalen van betekenis variabelen
-Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te intrepeteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[C.0.4 Naamgeving variabelen]]. Indien de afkorting niet te vinden is wordt aangeraden om de variabele op te zoeken in de code. Dit kan door de resultaten in de GUI te selecteren en Ctrl+E te klikken om de Crimson Editor te openen. De code wordt geopend op de plaats waar de variabele wordt berekend. Aan de hand van de berekening is vaak af te leiden wat de afgekorte variabele betekent en in welke eenheid het wordt gepresenteerd.
+Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te interpreteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[C.0.4 Naamgeving variabelen]]. Indien de afkorting niet te vinden is wordt aangeraden om de variabele op te zoeken in de code. Dit kan door de variabele in de GUI te selecteren, vervolgens met rechter muisknop te klikken op de variabele en in het drop-down menu op 'Edit config source'te klikken (of Ctrl+E als sneltoets). De code wordt geopend in de Crimson Editor op de plaats waar de variabele wordt berekend. Aan de hand van de berekening is vaak af te leiden wat de afgekorte variabele betekent en in welke eenheid het wordt gepresenteerd.
 
 ## GUI
 
 ### Meerdere resultaten weergeven met GUI
 
-Resultaten weergegeven met de GUI kunnen naast elkaar weergegeven worden in 1 overzicht via de table view. In het figuur hieronder hebben we de resultaten weergegeven m.b.t. de metervraag naar warmte van warmtenetten per buurt in 2020 (`/Resultaten/R1_2020/EnergyResults/Metervraag/gebouwen/WarmteKoudeLevering/V_warmte`). Na het openen van deze resultaten met de table view zien we alleen de metervraag variabele met een ID variabele (die de buurten representeren). Indien we willen weten welke buurten hoort bij de betreffende metervraag kunnen we hulp variabelen slepen in de table view. In het figuur hieronder hebben we vervolgens de variabele 'BU_NAAM' en ‘GM_NAAM’ in het overzicht gesleept (`/Invoer/RuimtelijkeData/StudieGebied/Buurt/[BU_NAAM en GM_NAAM]/`). Nu zien we bij welke buurt en gemeente de metervraag naar warmte hoort.
+Resultaten in de GUI kunnen naast elkaar weergegeven worden in 1 overzicht via de 'table view'. In het figuur hieronder hebben we de resultaten weergegeven m.b.t. de metervraag naar warmte van warmtenetten per buurt in 2020 (`/Resultaten/R1_2020/EnergyResults/Metervraag/gebouwen/WarmteKoudeLevering/V_warmte`). Na het openen van deze resultaten met de table view zien we alleen de metervraag variabele met een ID variabele (die de buurten representeren). Indien we willen weten welke buurten hoort bij de betreffende metervraag kunnen we hulpvariabelen slepen in de table view. In het figuur hieronder hebben we vervolgens de variabele 'BU_NAAM' en ‘GM_NAAM’ in het overzicht gesleept (`/Invoer/RuimtelijkeData/StudieGebied/Buurt/[BU_NAAM en GM_NAAM]/`). Nu zien we bij welke buurt en gemeente de metervraag naar warmte hoort.
 [[images/dataslepengui.jpg]]
 
-Meerdere variabelen kunnen in een table overview gesleept worden wanneer zij eenzelfde Domain Unit hebben. Of variabelen eenzelfde Domain Unit hebben kan controleert worden door in de GUI aan de rechterkant naar de 'Detail pages' te gaan en op ‘properties’ te klikken wanneer een variabele geselecteerd is.
+Meerdere variabelen kunnen in een table overview gesleept worden wanneer zij eenzelfde 'Domain Unit' hebben. Of variabelen eenzelfde Domain Unit hebben kan controleert worden door in de GUI aan de rechterkant naar de 'Detail pages' te gaan en op ‘properties’ te klikken wanneer een variabele geselecteerd is.
 
 ### Zelf samengestelde resultaten exporteren met GUI
 
-Resultaten uit de table-overview van de GUI kunnen geëxporteerd worden naar een csv. format. Dit format kan later geopend worden met Excel voor verdere verwerking. Om de resultaten te exporteren moeten de volgende stappen doorlopen worden:
+Resultaten uit de table view van de GUI kunnen geëxporteerd worden naar een csv. format. Dit format kan later geopend worden met Excel voor verdere verwerking. Om de resultaten te exporteren moeten de volgende stappen doorlopen worden:
 
 * Selecteer een willekeurige datapunt in het overzicht (belangrijk: selecteer niet een gehele kolom door op de variabele naam te klikken). 
 * Vervolgens druk je linksbovenin op het ‘Select all objects in the active layer’ knop om alle data te selecteren (zie figuur). 
@@ -59,7 +59,7 @@ Met de nieuwe achtergrondkaart binnen Vesta MAIS (sinds versie 3.2) is het detai
 
 ## Gebruik van GIT
 
-Ten behoeve van eventuele verdere (eigen) ontwikkeling van het Vesta MAIS-model kan het nuttig zijn GIT en Github te installeren. Hiermee kan een clone van het project als lokale repository gemaakt worden. Zo behoud je een orginele (zonder zelf gemaakte aanpassingen) versie van het Vesta MAIS-model op je pc.
+Ten behoeve van eventuele verdere (eigen) ontwikkeling van het Vesta MAIS-model kan het nuttig zijn GIT en Github te installeren. Hiermee kan een clone van het project als lokale repository gemaakt worden. Zo behoud je een originele (zonder zelf gemaakte aanpassingen) versie van het Vesta MAIS-model op je pc.
 
 Zie: 
 * https://git-scm.com/
