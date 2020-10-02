@@ -9,12 +9,12 @@
 In bijvoorbeeld de container `/Invoer/Kengetallen/Bebouwing` worden energiekentallen-bestanden ingelezen ten behoeve van het inschatten van de warmtevraag van de verschillende bebouwingscomponenten. De databestanden zijn op uw computer terug te vinden op de volgende locatie: `%ProjDataDir%\data`
 
 Op dit moment staan hier verschillende .csv-bestanden, waarbij de energiekentallen worden beschreven in de volgende bestanden:
--	20190704_Glastuinbouw_BAG
--	20190918_Utiliteiten_BAG
--	20190918_Woningen_BAG
--	20190704_Glastuinbouw_Nieuwbouw_BAG
--	20190704_Utiliteiten_ Nieuwbouw_BAG
--	20190704_Woningen_ Nieuwbouw_BAG
+-	20200615_Glastuinbouw_BAG
+-	20200615_Utiliteiten_BAG
+-	20200827_Woningen_BAG
+-	20200615_Glastuinbouw_Nieuwbouw_BAG
+-	20200615_Utiliteiten_ Nieuwbouw_BAG
+-	20200615_Woningen_ Nieuwbouw_BAG
 
 In deze bestanden staat het energieverbruik voor de modelobjecten afhankelijk van verschillende componenten. Hierbij wordt op dit moment het onderscheid in energiegebruik gemaakt op basis van de volgende componenten (tussen haakjes het voorbeeld voor woningen uitgelicht):
 -	Type bebouwing (vrijstaand, rijtjeswoning, flat, etc.)
