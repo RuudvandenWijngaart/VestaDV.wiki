@@ -26,34 +26,34 @@ Het gekozen ruimtelijk niveau wordt binnen Vesta MAIS aangeduid met PlanRegio. H
 
 **Container Rapportage**
 
-Dit geeft de mogelijkheden voor rapportage weer. Het is mogelijk om de resultaten te laten zien voor verschillende institutionele niveaus in Nederland, dus gemeentes, buurten, Energieregio's of Nederland als geheel. In het geval gekozen wordt voor ‘gemeete’, dan worden de resultaten weergegeven voor alle gemeeten van Nederland. 
-Daarnaast is het mogelijk om een additionele onderverdeling te kiezen, onderscheid makend naar bijvoorbeeld woningtype of bouwjaarklasse. Deze onderverdelingen kunnen worden gekozen door een cijfer te kiezen bij de parameter ‘WoningBestaandRapGroep’.
+Dit geeft de mogelijkheden voor rapportage weer. Het is mogelijk om de resultaten te laten zien voor verschillende institutionele niveaus in Nederland, dus gemeentes, buurten, Energieregio's of Nederland als geheel. In het geval gekozen wordt voor ‘gemeente’, dan worden de resultaten weergegeven voor alle gemeenten van Nederland. Het niveau waarop de resultaten worden gerapporteerd hangt samen met het gekozen Planregio niveau. Indien de gebruiker de Planregio heeft aangepast, worden automatisch de rapportage in Basis.dms aangepast conform het ingestelde Planregio niveau (hier zijn dus geen aanpassingen noodzakelijk door de gebruiker).
+In de container Rapportage is het ook mogelijk om een additionele onderverdeling te kiezen, onderscheid makend naar bijvoorbeeld woningtype of bouwjaarklasse. Deze onderverdelingen kunnen worden gekozen door een cijfer te kiezen bij de parameter ‘WoningBestaandRapGroep’ en ‘UtilBestaandRapGroep’.
  
 **Container Beleid & Container EIA** (investeringssubsidies)
 
 In het Vesta MAIS model kan gerekend worden met investeringssubsidies voor verschillende onderdelen in de warmteketen. Hierbij kan het percentage van het investeringsbedrag opgegeven worden. Deze verschillende onderdelen in de keten zijn weergegeven met de volgende termen (enkele voorbeelden):
--	Rs_LokaleOpwekking: Een subsidie op gebouwgebonden installaties zoals zon-PV of een elektrische warmtepomp
--	Rs_Gebouwverbetering: Hierbij gaat het om een subsidie op de schilverbeteringen, zoals beschreven in het kopje “Energiebesparing”
--	Rs_Ongeriefsvergoeding: Binnen Vesta MAIS wordt een ongeriefsvergoeding meegenomen voor wanneer bewoners hun woning uit moeten vanwege een verbouwing. 
--	Rs_ProjectManagement: Daarnaast worden ook de project managements kosten meegenomen.
--	id: Inpandige distributie, hierbij gaat het om bijvoorbeeld de kosten voor het vervangen van de radiatoren door een LT-afgiftesysteem in een gebouw
--	wd: Wijkdistributie, de netten die aangelegd moeten worden in de wijk zelf
--	pt: Primair Tansport, de pijpleiding om de warmte te transporteren van de primaire warmtebron naar de desbetreffende wijk
+-	Rs_LokaleOpwekking: De investeringskosten van gebouwgebonden installaties zoals zon-PV of een elektrische warmtepomp
+-	Rs_Gebouwverbetering: De investeringenskosten van schilverbeteringen, zoals beschreven in het kopje “Energiebesparing”
+-	Rs_Ongeriefsvergoeding: De ongeriefsvergoeding voor wanneer bewoners hun woning uit moeten vanwege een verbouwing. 
+-	Rs_ProjectManagement: Project management kosten
+-	id: Investeringskosten van inpandige distributie, hierbij gaat het om bijvoorbeeld de kosten voor het vervangen van de radiatoren door een LT-afgiftesysteem in een gebouw
+-	wd: Investeringskosten van wijkdistributie, de netten die aangelegd moeten worden in de wijk zelf
+-	pt: Investeringskosten van primair Tansport, de pijpleiding om de warmte te transporteren van de primaire warmtebron naar de desbetreffende wijk
 -	WKO: De investeringskosten van het WKO systeem
+-	LT: De investeringskosten van lage temperatuur warmtenetten met puntbron
+-	H2: De investeringskosten van waterstofnetten
 
-Door middel van het aanpassen van de factor achter deze verschillende onderdelen is het mogelijk om het percentage investeringssubsidie te bepalen. Hierbij is 0.1 een investeringssubsidie van 10% van de investeringskosten voor het desbetreffende onderdeel.
+Door middel van het aanpassen van de factor achter deze verschillende onderdelen is het mogelijk om een percentage voor de investeringssubsidie in te vullen. Hierbij is 0.1 een investeringssubsidie van 10% van de investeringskosten voor het desbetreffende onderdeel.
 
-Bovenaan is hier ook nog de instelling ‘R_SplitIncentiveFactor’ opgenomen. Dit is het aandeel van de vermeden kosten dat de eigenaar krijgt in het geval van een investering in energiebesparing of lokale opwekking. Om de investering terug te verdienen ontvangt de investeerder (de verhuurder) een gedeelte van de uitgespaarde energiekosten over de rest van de levensduur van de maatregel. Standaard staat dit op 80%, wat betekend dat 80% van de uitgespaarde energiekosten naar de verhuurder en 20% van de uitgespaarde energiekosten komen ten goede aan de huurder.
+Naast de boven beschreven componenten is ook nog de instelling ‘R_SplitIncentiveFactor’ opgenomen voor het verbruik en vastecht. Dit omvat het aandeel van de vermeden verbruiks- of vastrechtkosten dat de gebouweigenaar krijgt in plaats van de gebruiker in het geval van een investering in energiebesparing of lokale opwekking. Om de investering terug te verdienen ontvangt de gebouweigenaar (de investeerder) een gedeelte van de uitgespaarde energiekosten over de rest van de levensduur van de maatregel. Standaard staat dit op 80%, wat betekent dat 80% van de uitgespaarde energiekosten naar de gebouweigenaar (bijv. verhuurder) gaat en 20% van de uitgespaarde energiekosten komen ten goede aan de gebruiker (bijv. huurder).
  
-**Container EEA** (Exploitatiesubsidies)
+**Container SDE**
 
-De exploitatiesubsidies zijn onderverdeeld in twee categorieën, namelijk de exploitatiekosten gerelateerd aan de totale jaarlijkse kosten (O&M + kapitaallasten) en aan de energiekosten. De opzet van een subsidie op de totale jaarlijkse kosten volgt dezelfde opzet als de investeringssubsidies. Het is dus mogelijk om een bepaalde subsidie te geven op de totale jaarlijkse kosten voor bepaalde actoren in de keten. De meeste van de actoren zijn hetzelfde als voor de investeringssubsidies.
-
-Daarnaast is het mogelijk om een exploitatiesubsidie te introduceren die lijkt op de SDE+ subsidie. Hierbij gaat het dus om een subsidie op de hoeveelheid GJ geleverde duurzame energie. Hierbij kan er onderscheid worden gemaakt naar de verschillende gebiedsopties die warmte zouden kunnen leveren. De SDE subsidie voor WKO wordt opgegeven bij de parameter ‘SDE_WKO’, de SDE subsidie voor de overige gebiedsopties wordt bepaald in de parameter ‘SDE’ waarbij het dus mogelijk is om te variëren in de warmtebronnen. 
+Middels de container SDE kan in het model exploitatiesubidies worden ingevoerd. Hierbij gaat het dus om een subsidie op de hoeveelheid GJ geleverde duurzame energie. Hierbij kan er onderscheid worden gemaakt naar de verschillende gebiedsopties die warmte zouden kunnen leveren. De SDE subsidie voor waterstof, lage-temperatuur warmtenetten en WKO wordt opgegeven bij de parameters ‘SDE_H2’, ‘SDE_LT’ en ‘SDE_WKO’. De SDE subsidie voor de overige gebiedsopties wordt bepaald in de parameter ‘SDE’, waarbij het  mogelijk is om de subsidie te variëren per type warmtebronnen. 
 
 **Container RuimtelijkeVraag**
 
-Onder de container RuimtelijkeVraag vind u de container Drager. In deze container kunt u de verwachtingen in de algemene vraag naar verschillende onderdelen van de energievraag binnen de gebouwde omgeving definiëren. Dus als er in het algemeen wordt verwacht dat de elektriciteitsvraag gerelateerd aan apparatuur nog gaat stijgen dan moet de factor ‘ElektrischeApparatuur’ aangepast worden van 1.0 naar bijvoorbeeld 1.05. Hiermee zou de elektriciteitsvraag (voor apparaten) voor alle gebouwen stijgen met 5% ten opzichte van de originele getallen beschreven in het [[Energiekentallenbestand| C.5.3 Kengetallen]]. Hetzelfde zou gelden voor warmwatervraag, als in het algemeen wordt verwacht dat deze met 5% daalt dan moet de factor 1.0 voor ‘WarmWater’ aangepast worden naar 0.95. Op deze manier is het mogelijk om algemene trends in de energievraag binnen de gebouwde omgeving mee te nemen binnen Vesta MAIS.  
+Onder de container RuimtelijkeVraag vind je de container Drager. In deze container kan je de verwachtingen in de algemene vraag naar verschillende onderdelen van de energievraag binnen de gebouwde omgeving definiëren. Dus als er door de gebruiker wordt verwacht dat de elektriciteitsvraag gerelateerd aan apparatuur nog gaat stijgen dan moet de factor ‘ElektrischeApparatuur’ aangepast worden van 1.0 naar bijvoorbeeld 1.05. Hiermee zou de elektriciteitsvraag (voor apparaten) voor alle gebouwen stijgen met 5% ten opzichte van de originele getallen beschreven in het [[Energiekentallenbestand| C.5.3 Kengetallen]]. Hetzelfde zou gelden voor de andere onderdelen zoals de warmwatervraag. Als de gebruiker verwacht dat deze met 5% daalt dan moet de factor 1.0 voor ‘TapWater’ aangepast worden naar 0.95. Op deze manier is het mogelijk om algemene trends in de energievraag binnen de gebouwde omgeving mee te nemen binnen Vesta MAIS.  
  
 **Container Lokaal**
 
@@ -93,7 +93,7 @@ In het startjaar worden de besparing-instellingen ingelezen maar er wordt nog ni
 **Container Kosten** (kostenontwikkelingen en leercurves)
 
 Binnen Vesta MAIS zijn er verschillende schuiven die de kosten en opbrengsten van Vesta MAIS beïnvloeden. De belangrijkste schuiven worden hier uitgelicht. In Vesta MAIS is voor elke kosteninschatting een maximum en een minimum opgenomen, de schuif ‘VerbeterMinMaxSchuif’ bepaald of wordt uitgegaan van de maximale of minimale kosteninschattingen. In de default situatie staat deze op 0.5 en wordt dus uitgegaan van de gemiddelde kosteninschatting. De kosteninschattingen zelf zitten ergens anders in het model, namelijk in de [[Container Kengetallen| C.5.3 Kengetallen]]. In deze container worden de kostenontwikkelingen middels leercurves gedefinieerd en ingelezen. Ook deze leercurves kunnen desgewenst worden aangepast.
-Met de schuif ‘LeercurveMinMaxSchuif’ kan worden ingesteld of wordt uitgegaan van de optimistische of pessimistische leercurve. In de uitgangssituatie wordt van de gemiddelde leercurve uitgegaan. Daarnaast is het mogelijk om de leercurve in zijn geheel mee te nemen of niet, dit wordt aangegeven met de ‘LeercurveGebruikSchuif’. Tenslotte geeft de laatste schuif onder de container Kosten, de ‘IndividueleVerwarmingSchuif’,  aan welk percentage van de meergezinswoningen blokverwarming hebben. Dit heeft invloed op de businesscase van warmtenetten, omdat wanneer er blokverwarming aanwezig is de kosten voor de koppeling aan het warmtenet lager zijn.
+Met de schuif ‘LeercurveMinMaxSchuif’ kan worden ingesteld of wordt uitgegaan van de optimistische of pessimistische leercurve. In de uitgangssituatie wordt van de gemiddelde leercurve uitgegaan. Daarnaast is het mogelijk om de leercurve in zijn geheel mee te nemen of niet, dit wordt aangegeven met de ‘LeercurveGebruikSchuif’. Ten slotte geeft de laatste schuif onder de container Kosten, de ‘IndividueleVerwarmingSchuif’,  aan welk percentage van de meergezinswoningen blokverwarming hebben. Dit heeft invloed op de businesscase van warmtenetten, omdat wanneer er blokverwarming aanwezig is de kosten voor de koppeling aan het warmtenet lager zijn.
  
 **Container Voorkeuren & Container Aanbodopties**
 
