@@ -1,5 +1,3 @@
-_Nota bene: De leidraad-versie van het model kent twee jaargangen, 2019 en 2020. Op dit moment wordt de Vesta MAIS Wiki ge-update. Hierdoor kan het zijn dat op verschillende plekken enkel nog de jaargang van 2019 wordt beschreven. De installatie instructies voor jaargang 2020 vind u reeds [[hier | F.3.2 Installatie en instellingen Leidraad versie 2020]]._
-
 ## Wat is de Leidraad?
 Een grootdeel van alle gebouwen in Nederland worden op dit moment verwarmd met behulp van aardgas. In de komende decennia zal aardgas uitgefaseerd en vervangen worden voor duurzame alternatieven. Voor gemeenten is hierin een belangrijker rol weggelegd. Gemeenten zijn volgens het Klimaatakkoord de regisseurs van de warmtetransitie voor de gebouwde omgeving. Gemeenten kunnen een belangrijke rol spelen bij de lokale coördinatie om op lokaal niveau een keuze te maken voor alternatieven voor aardgas. Om die redenen hebben gemeenten de taak om voor het einde van 2021 een [Transitievisie warmte](https://www.rvo.nl/onderwerpen/duurzaam-ondernemen/duurzame-energie-opwekken/aardgasvrij/aan-de-slag-met-aardgasvrij/transitievisie-warmte-en-wijkuitvoeringsplan) op te stellen.
 
