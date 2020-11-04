@@ -1,5 +1,3 @@
-_Nota bene: De leidraad-versie van het model kent twee jaargangen, 2019 en 2020. Op dit moment wordt de Vesta MAIS Wiki ge-update. Hierdoor kan het zijn dat op verschillende plekken enkel nog de jaargang van 2019 wordt beschreven. De installatie instructies voor jaargang 2020 vind u reeds [[hier | F.3.2 Installatie en instellingen Leidraad versie 2020]]._
-
 In de Startanalyse wordt een aangepaste versie van het Vesta MAIS model gebruik. Ten behoeve van deze analyse zijn verschillende aanpassingen in het model gemaakt. Deze aanpassingen zijn gebundeld en opgeslagen als de Leidraad versie van Vesta MAIS. Hoe de Leidraad versie werkt en verschil ten opzicht van de default versie van Vesta MAIS wordt beschreven in dit onderdeel. Dit onderdeel behandelt de theorie van de laatste Leidraad 2020 versie.
 
 ## Hoe verschilt de Leidraad versie van de default versie?
