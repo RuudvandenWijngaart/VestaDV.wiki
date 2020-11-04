@@ -1,5 +1,3 @@
-_Nota bene: De leidraad-versie van het model kent twee jaargangen, 2019 en 2020. Op dit moment wordt de Vesta MAIS Wiki ge-update. Hierdoor kan het zijn dat op verschillende plekken enkel nog de jaargang van 2019 wordt beschreven. De installatie instructies voor jaargang 2020 vind u reeds [[hier | F.3.2 Installatie en instellingen Leidraad versie 2020]]._
-
 Om de bediening van de Leidraad versie volledig te begrijpen is het van belang om stil te staan bij de structuur. Zoals in onderdeel [[F.2 | F.2 Het gebruik van Vesta MAIS in de Startanalyse]] schematisch beschreven is, bestaat deze versie uit een verzameling van strategieberekeningen die met elkaar vergeleken worden. Per sub-strategie wordt een volledige modelrun doorgerekend om vervolgens vergeleken te worden met de andere sub-strategieën binnen dezelfde (hoofd)strategie _S'X'_, waarna de resulterende (hoofd)strategieën vervolgens met elkaar vergeleken zullen worden om de variant te bepalen met de laagste nationale kosten. In dit onderdeel wordt uitlegt welke handelingen nodig zijn om een doorrekening te maken zoals in de Startanalyse.
 
 ## Achtergrond
