@@ -45,5 +45,8 @@ De Startanalyse is een analyse uitgevoerd op het niveau van Nederland, gebruik m
 - _Broncapaciteit in kolom F_: 50
 - _Status van de bron in kolom I_: Optie B (Optie A = warmtebron beschikbaar vanaf 2030, Optie B = warmtebron beschikbaar t/m in ieder geval 2030, Optie C = warmtebron t/m 2030 beschikbaar)
 
+Je puntbronnenbestand dient er als volgt uit te zien, zie figuur hieronder (met Excel):
+[[imagesUsecase_Leidraad_BMC.jpg]]
+
 Tot slot, doorloop de batchrun procedure zoals beschreven in onderdeel [[F.4 Uitvoeren van een run met de Leidraad versie]] om te onderzoeken hoe de toewijzing van de 'gas strategieën' S4 en S5 veranderen voor buurten in Nederland.
 
