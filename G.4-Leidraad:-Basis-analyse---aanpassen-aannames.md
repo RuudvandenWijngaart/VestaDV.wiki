@@ -27,6 +27,6 @@ De beschikbaarheid van duurzame gassen is niet oneindig in Nederland. Het model 
 
 _Tip: als je rekent met een studiegebied, houdt dan rekening mee dat de groengas en waterstof beschikbaarheid geschaald dienen te worden naar de omvang van je studiegebied._
 
-4. Tot slot, doorloop de batchrun procedure zoals beschreven in onderdeel [[F.4 Uitvoeren van een run met de Leidraad versie]] om te onderzoeken hoe de toewijzing van de 'gas strategieën' S4 en S5 veranderen voor buurten in Nederland.
+Tot slot, doorloop de batchrun procedure zoals beschreven in onderdeel [[F.4 Uitvoeren van een run met de Leidraad versie]] om te onderzoeken hoe de toewijzing van de 'gas strategieën' S4 en S5 veranderen voor buurten in Nederland.
 
 
