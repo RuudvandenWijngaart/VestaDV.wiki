@@ -3,10 +3,11 @@ In de Leidraad basis analyse gaan we middels de GUI specifieke aannames binnen d
 Probeer aan de hand van de opdracht zelf opzoek te gaan naar hoe de aannames veranderd kunnen worden. Indien hulp nodig is kan je kijken naar het onderdeel: Stappenplan. Hier wordt per stap uitgelegd welke handelingen verricht moeten worden. Ook kan dit stappenplan gebruikt worden om te controleren of je de opdracht juist hebt uitgevoerd.
 
 ## Opdracht
-Verander de volgende aannames in het model:
+De beschikbaarheid van duurzame gassen is niet oneindig in Nederland. Het model rekent met een maximale beschikbare volume groengas en waterstof wat gebruikt kan worden om buurten te verwarmen. In deze opdracht veranderen we de aannames in het model die beperken hoeveel duurzame gassen we kunnen gebruiken in Nederland:
 
 - Verhoog het beschikbare volume groengas met 10%
-- Verlaag het beschikbare volume waterstof met 20%.
+- Verlaag het beschikbare volume waterstof met 20%
+
 
 ## Stappenplan
 
@@ -25,5 +26,7 @@ Verander de volgende aannames in het model:
 3. In de Crimson editor kan je vervolgens op regel 48 het maximale beschikbare volume waterstof aanpassen; `1200000000[units/m3]`
 
 _Tip: als je rekent met een studiegebied, houdt dan rekening mee dat de groengas en waterstof beschikbaarheid geschaald dienen te worden naar de omvang van je studiegebied._
+
+4. Tot slot, doorloop de batchrun procedure zoals beschreven in onderdeel [[F.4 Uitvoeren van een run met de Leidraad versie]] om te onderzoeken hoe de toewijzing van de 'gas strategieën' S4 en S5 veranderen voor buurten in Nederland.
 
 
