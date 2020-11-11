@@ -11,7 +11,7 @@ In dit onderdeel worden verschillende usecases behandeld. De usecases zijn bedoe
 
 Onderdelen G1 t/m G3 bevatten usecases voor specifiek de 'default versie' van Vesta MAIS. Deze usecases zijn ook toepasbaar op de 'Leidraad versie', echter de antwoorden en doorlopen stappen kunnen afwijken t.o.v. de 'default versie'.
 
-* Op pagina [[ G.1 Default: Basis analyse - navigeren met de GUI]] wordt een opdracht gepresenteerd die een beginnende gebruiker kan uitvoeren. Op deze manier leert de gebruiker hoe op een makkelijke en snelle manier met de GUI specifieke resultaten gepresenteerd kan worden.
+* Op pagina [[ G.1 Default: Basis analyse navigeren met de GUI]] wordt een opdracht gepresenteerd die een beginnende gebruiker kan uitvoeren. Op deze manier leert de gebruiker hoe op een makkelijke en snelle manier met de GUI specifieke resultaten gepresenteerd kan worden.
 * Op pagina [[ G.2 Default: Geavanceerde analyse I - aanpassen van energieprijzen]] wordt een opdracht gepresenteerd op het niveau van een geavanceerde gebruiker. Met deze opdracht leert de gebruiker hoe de energieprijzen veranderd kan worden om deze vervolgens door te rekenen.
 * Op pagina [[ G.3 Default: Geavanceerde analyse II - definiëren van runs en rekenstappen]] wordt wederom een opdracht gepresenteerd op het niveau van een geavanceerde gebruiker. Met deze opdracht leert de gebruiker hoe verschillende runs, met afwijkende toekomstscenario's kan worden gedefinieerd. Hierdoor krijgt de gebruiker een indruk van de werking van de 'overerving' structuur in Vesta MAIS. Vervolgens dient de gebruiker de runs door te rekenen.
 
