@@ -19,6 +19,7 @@ De beschikbaarheid van duurzame gassen is niet oneindig in Nederland. Het model 
 3. In de Crimson editor kan je vervolgens op regel 49 van SharedInvoer.dms het maximale beschikbare volume groengas aanpassen; `1650000000[units/m3]`
 
 _GUI pad groengas beschikbaarheid_
+
 [[images/Usecase_Leidraad_GG.jpg]]
 
 ### Waterstof
