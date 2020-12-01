@@ -12,18 +12,22 @@ De PD folder met de modeldata bestaat uit de volgende mappen:
 
 3. **data**: Een deel van de invoerbestanden voor Vesta MAIS is te vinden in deze map, met name de invoerbestanden van energiekentallen voor verschillende typen bebouwing en de prijsscenario’s voor energiedragers.
 
-4. **doc**: Documenten over de werking van het model, waaronder bijvoorbeeld het functioneel ontwerp. 
+4. **ESDL**: Bestanden die een koppeling maken met de ESDL (Energy System Description Language) van TNO. Deze bestanden zijn _alleen_ relevant als je Vesta wilt gebruiken in de ESDL omgeving van TNO. Voor meer informatie over ESDL zie: [[https://github.com/EnergyTransition/ESDL]].
 
-5. **html**: Metadata behorende bij bestanden - container items
+5. **doc**: Documenten over de werking van het model, waaronder bijvoorbeeld het functioneel ontwerp.  
 
-6. **Installaties**: In deze folder staan 'arrangementen' van warmtetechnieken gedefinieerd die het model gaat doorreken (bijvoorbeeld de combinatie van een elektrische lucht-warmtepomp in combinatie met isoleren naar schillabel B).
+6. **html**: Metadata behorende bij bestanden - container items
 
-7. **model**: Deze folder bevat de modelconfiguratie, de kern van het model. In deze map worden de rekenregels voor het model gedefinieerd. De code is geschreven in de GeoDMS syntax en opgeslagen in .dms bestanden (Data Model Server bestanden), de file extensie die wordt gebruikt binnen GeoDMS. Meer informatie over de GeoDMS syntax is te vinden op: http://www.objectvision.nl/geodms
+7. **Installaties**: In deze folder staan 'arrangementen' van warmtetechnieken gedefinieerd die het model gaat doorreken (bijvoorbeeld de combinatie van een elektrische lucht-warmtepomp in combinatie met isoleren naar schillabel B).
 
-8. **Runs**: De run-specifieke instellingen worden vastgesteld in eigen .dms bestanden. Met deze runs kan de gebruiker zelf scenario's ontwerpen en doorrekenen. Een run wordt vastgesteld op basis van drie verschillende bestanden, namelijk:
+8. **model**: Deze folder bevat de modelconfiguratie, de kern van het model. In deze map worden de rekenregels voor het model gedefinieerd. De code is geschreven in de GeoDMS syntax en opgeslagen in .dms bestanden (Data Model Server bestanden), de file extensie die wordt gebruikt binnen GeoDMS. Meer informatie over de GeoDMS syntax is te vinden op: [[http://www.objectvision.nl/geodms]].
+
+9. **Resultaten**: Bevat 'startresultaten' die Vesta MAIS nodig heeft voor haar berekeneningen. In deze map vind je een lijst die per buurt aangeeft of de luchtwarmtepomp (s1a) of een bodemwarmtepomp (s1b) de goedkoopste optie is van de twee. Deze lijst gebruikt het model om te bepalen welke type warmtepomp het beste is per buurt.
+
+10. **Runs**: De run-specifieke instellingen worden vastgesteld in eigen .dms bestanden. Met deze runs kan de gebruiker zelf scenario's ontwerpen en doorrekenen. Een run wordt vastgesteld op basis van drie verschillende bestanden, namelijk:
    * Runfile, bijvoorbeeld "Referentie.dms"
    * De basisinstellingen voor het startjaar, te vinden in "Basis.dms" in de map 'DefaultSettings'
-   * De basisinstellingen voor toekomstige jaren, te vinden in "Toekomst.dms" in de map 'DefaultSettings'
+   * De basisinstellingen voor toekomstige jaren, te vinden in "Toekomst.dms" in de map 'DefaultSettings'.
 
 ## LocalData Directory
 Bij Vesta MAIS doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta MAIS een folder nodig om de tussenresultaten en eindresultaten op te slaan. Dat is de LD (Local Data) map. In de code van Vesta MAIS en de Grafische User Interface (GUI) wordt de folder aangeroepen als `%LocalDataDir%`. _Wanneer de gebruiker precies dezelfde installatie instructies gevolgd heeft als in onderdeel [[B.1 Installeren]] wordt met `%LocalDataDir%` dus het volgende pad aangeroepen op je computer: `C:\Vesta\LD\VestaDV-[versienummer]\`._
