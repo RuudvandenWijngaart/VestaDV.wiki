@@ -4,7 +4,7 @@
 
 * **Hoe werkt het?:** In de container 'SharedInvoer' worden kan de volgende gedeelde invoerdata ingesteld worden: 
 
-1. Studiegebied: Zo kan je met Vesta MAIS slechts voor een bepaald gebied (bijvoorbeeld een gemeente) door rekenen, in plaats van heel Nederland.
+1. Studiegebied: Zo kan je met Vesta MAIS slechts voor een bepaald gebied (bijvoorbeeld een gemeente) door rekenen, in plaats van heel Nederland. Om een selectie te maken gebruik hierbij de CBS buurt en gemeentecodes (GM0000, BU0000000000).
 2. Keuzes om gevoeligheidsanalyses door te rekenen: Er zijn verschillende standaard gevoelgigheidsanalyses opgenomen in Vesta MAIS die de gebruik aan kan zetten.
 3. Beschikbaarheid van groengas en waterstofgas: De gebruiker kan zelf instellen hoeveel groengas en waterstofgas beschikbaar is voor de gebouwde omgeving ten behoeve van de warmtevoorziening.
 
