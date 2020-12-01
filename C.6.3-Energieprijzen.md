@@ -5,6 +5,8 @@
   * Biomassa
   * Kolen
 
+De prijzen voor groen elektriciteit omvat de kosten voor de productie van elektriciteit uit klimaatneutrale bronnen.
+
 * **Locatie:** `/Invoer/energieprijzen`
 
 * **Hoe werkt het?:**
@@ -12,8 +14,8 @@ De energieprijzen bestanden zijn te vinden op de volgende locatie: `%ProjDir%\da
 
   * 20200812_Energieprijzen_KEV2019_Aardgas
   * 20200812_Energieprijzen_KEV2019_Groengas
-  * 20190909_Energieprijzen_KEV2019_Elek
-  * 20190909_Energieprijzen_KEV2019_GroenElek
+  * 20200812_Energieprijzen_KEV2019_Elek
+  * 20200812_Energieprijzen_KEV2019_GroenElek
   * OverigeKosten
 
 In deze bestanden wordt de ontwikkeling van de energieprijzen beschreven van 2010 tot 2050. Waarbij de ontwikkeling van gas– groengas- en elektriciteitsprijzen (onderverdeeld in grijze en groene elektriciteit) in aparte CSV-bestanden staan. De ontwikkeling van energieprijzen van de andere energiedragers (biomassa en kolen) wordt beschreven in het OverigeKosten bestand. De CO2-prijs is opgenomen in de aardgas- en elektriciteitsprijs (gecombineerd met een CO2-intensiteit per kWh, te vinden in de tweede kolom van de bijbehorende CSV-bestanden).
@@ -36,7 +38,7 @@ Voor aardgas en groengas worden de volgende categorieën onderscheiden:
 Voor aardgas en groengas wordt Glastuinbouw apart onderscheiden, omdat de gasprijs voor deze sector afwijkt ten opzichte van de andere gebruikers. 
 
 **Hoe aan te passen?**
-In Vesta MAIS is het mogelijk om zelf energieprijzen te definiëren. In dit geval moet de gebruiker zelf een CSV-bestand aanmaken met een template gelijk aan de originele prijsbestanden. Voor een uitgebreide toelichting verwijzen we u naar de volgende pagina [[G.2 Geavanceerde analyse I]].
+In Vesta MAIS is het mogelijk om zelf energieprijzen te definiëren. In dit geval moet de gebruiker zelf een CSV-bestand aanmaken met een template gelijk aan de originele prijsbestanden. Voor een uitgebreide toelichting verwijzen we u naar de volgende pagina [[G.2 Default   Geavanceerde analyse I   aanpassen van energieprijzen]].
 
 **Bronnen**
 * Klimaat- en Energieverkenning (KEV) 2019, Planbureau voor de Leefomgeving
