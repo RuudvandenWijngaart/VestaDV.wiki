@@ -2,4 +2,4 @@
 
 * **Locatie:** `/model`
 
-* **Hoe werkt het?:** Het gros van de rekenschema's zijn verzameld in de lager gelegen container [[CalculationSchemes|C.6.1 CalculationSchemes]], oftewel rekenschema's. In de lager gelegen container [[ReportingMetaData|C.6.2 ReportingMetaData]] worden er twee rekenschema's aangeroepen, één gericht op de rapportage van financiële outputindicatoren en één gericht op modeltechnische 'transformaties'.
+* **Hoe werkt het?:** Het gros van de rekenschema's zijn verzameld in de lager gelegen container [[CalculationSchemes|C.7.1 CalculationSchemes]], oftewel rekenschema's. In de lager gelegen container [[ReportingMetaData|C.7.2 ReportingMetaData]] worden er twee rekenschema's aangeroepen, één gericht op de rapportage van financiële outputindicatoren en één gericht op modeltechnische 'transformaties'.
