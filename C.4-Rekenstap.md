@@ -2,4 +2,4 @@
 
 * **Locatie:** `/rekenstap`
 
-* **Hoe werkt het?:** In de container 'rekenstap' worden de rekenstappen die het model gebruikt ingelezen. Standaard zit er in het model 5 rekenstappen: 2010, 2020, 2030, 2040 en 2050. 2010 is de initialisatie jaar voor het model waarin de startinstellingen worden ingeladen. In 2020, 2030, 2040 en 2050 worden toekomstige ontwikkelingen doorgerekend. In Vesta MAIS is het mogelijk om de rekenstappen aan te passen.
+* **Hoe werkt het?:** In de container 'rekenstap' worden de rekenstappen die het model gebruikt ingelezen. Standaard zit er in het model 6 rekenstappen: 2025, 2030, 2035, 2040, 2045 en 2050. 2020 is rekenstap 0 en omvat het initialisatie jaar voor het model waarin de startinstellingen worden ingeladen. In 2025, 2030, 2035, 2040, 2045 en 2050 worden toekomstige ontwikkelingen doorgerekend. In Vesta MAIS is het mogelijk om deze rekenstappen aan te passen.
