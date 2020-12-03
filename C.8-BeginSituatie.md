@@ -1,0 +1,5 @@
+* **Beschrijving:** In de container BeginSituatie worden de instellingen en formules opgehaald voor het opstellen van het initalisatiejaar (rekenstap 0).
+
+* **Locatie:** `/BeginSituatie/`
+
+* **Hoe werkt het?:** De bestanden in de container BeginSituatie definiëren de uitgangspositie van het model. Hier zie je bijvoorbeeld dat het model ophaalt welke infrastructuren en typen bebouwing aanwezig moeten zijn in de begin situatie. Ook wordt hier gedefinieerd welke gebouwen momenteel al aangesloten zijn op een bestaand warmtenet. De gebruiker kan deze container gebruiken om aanpassingen te maken in de uitgangspositie van het model. Echter, wij raden aan om dit soort instellingen aan te passen in de 'invoer container'. Aanpassingen in de invoer container zijn overzichtelijker en gemakkelijker is voor de gebruiker. De invoer container bevat immers de data opgehaald om de begin situatie te definiëren. 
