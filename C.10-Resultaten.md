@@ -2,7 +2,7 @@
 
 * **Locatie:** `/Resultaten`
 
-* **Hoe werkt het?:** Genoemde resultaten kunnen in [[rapportage vorm|E) Presentatie van resultaten]] worden verkregen door middel van het uitvoeren van een [[batch-run|D.3 Resultaten genereren met batch procedure]]. Ook kan de data handmatig worden weggeschreven vanuit de GUI door middel van de exportfunctie, zie hiervoor onderdeel [[B.4 Tips voor de gebruiker]].
+* **Hoe werkt het?:** Genoemde resultaten kunnen in [[rapportage vorm|E) Presentatie van resultaten]] worden verkregen door middel van het uitvoeren van een [[batch-run|D.3 Resultaten genereren met batch procedure]]. Ook kan de data handmatig worden weggeschreven vanuit de GUI door middel van de exportfunctie, zie hiervoor onderdeel [[B.4 Tips voor de gebruiker]]. Deze resultaten worden altijd gepresenteerd op 'Planregio' niveau. Standaard is de planregio gedefinieerd als buurt, want betekend dat de resultaten per buurt worden gepresenteerd
 
 ## Relevante Resultaten
 Voorbeeld zichtjaar 2030:
