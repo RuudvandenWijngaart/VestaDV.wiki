@@ -2,7 +2,7 @@
 
 * **Locatie:** `/TussenResultaten/`
 
-* **Hoe werkt het?:** Per zichtjaar worden hier de resultaten van alle tussenberekeningen weergegeven. Alle TussenResultaten zijn opvraagbaar om weer te geven in de GUI. Ook kan je tussenresultaten exporteren met de GUI, zie hiervoor onderdeel [[B.4 Tips voor de gebruiker]]. Hieronder volgt een opsomming van enkele relevante TussenResultaten, inclusief GeoDMS paden, om je op weg te helpen in het wegwijs worden binnen de TussenResultaten.
+* **Hoe werkt het?:** Per zichtjaar worden hier de resultaten van alle tussenberekeningen weergegeven. Alle TussenResultaten zijn opvraagbaar om weer te geven in de GUI. Ook kan je tussenresultaten exporteren met de GUI, zie hiervoor onderdeel [[B.4 Tips voor de gebruiker]]. De tussenresultaten worden verschillend gepresenteerd, maar voornamelijk als 'Planregio' (standaard is dat een buurt), BO (individuele bebouwingsobject) of dimensieloos (voor presentatie van o.a. factoren waar het model mee rekent). Hieronder volgt een opsomming van enkele relevante TussenResultaten, inclusief GeoDMS paden, om je op weg te helpen in het wegwijs worden binnen de TussenResultaten.
 
 ## Relevante TussenResultaten
 Voorbeeld zichtjaar 2030:
