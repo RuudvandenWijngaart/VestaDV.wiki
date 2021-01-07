@@ -1,8 +1,8 @@
-* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van uw modelrun instellingen. Met deze modelruninstellingen kan de gebruiker als het ware zelf een scenario ontwerpen. In het onderdeel [[D.1 Doorrekening van een run]] wordt nader context gegeven bij het concept van een modelrun.
+* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van je modelruninstellingen. Met deze modelruninstellingen kan de gebruiker als het ware zelf een scenario ontwerpen. In het onderdeel [[D.1 Doorrekening van een run]] wordt nader context gegeven bij het concept van een modelrun.
 
 * **Locatie:** `/Invoer/DefaultInstellingen`
 
-* **Hoe werkt het?**  De Defaultinstellingen kunnen onderverdeeld worden in **Basis** en **Rekenstap** (ook wel Toekomst genoemd) instellingen. Deze instellingen bepalen hoe de modelparameters er in het startjaar uitziet en hoe zij zich ontwikkellen in de toekomst.
+* **Hoe werkt het?**  De Defaultinstellingen kunnen onderverdeeld worden in **Basis-** en **Toekomst-** (ook wel Rekenstap genoemd) instellingen. Deze instellingen bepalen hoe de modelparameters er in het startjaar uitziet en hoe zij zich ontwikkellen in de toekomst. De instellingen kunnen door de gebruiker aangepast worden.
 
 ## De basisinstellingen
 
@@ -86,13 +86,13 @@ Daarnaast is het ook mogelijk om een vaste warmteprijs op te geven. Hierbij word
 
 De laatste instelling is de GroenGasFactor, deze factor geeft aan welk aandeel van het geleverde gas wordt geleverd door groen gas. Voor groengas wordt ook een andere groengasprijs gebruikt. Het gebruik van de GroenGasFactor heeft dus impact op de een rentabiliteitsafweging die het model maakt. Vervolgens heeft de GroenGasFactor ook impact op de CO2-emissies gerelateerd aan gas.
 
-## De Rekenstapinstellingen
+## De Toekomstinstellingen
 
-De rekenstap instellingen representeren de toekomstigeinstellingen komend ná het startjaar van de doorrekening. Standaard is er 1 stap aangemaakt die de instellingen van de toekomstige jaren (2025, 2030, 2035, 2040, 2045 en 2050) kunnen veranderen. De gebruiker kan ook zelf zelf meer van deze stappen aanmaken om te variëren in de instellingen. Met meerdere stappen kan de gebruiker specifieke toekomstigeinstellingen koppelen aan een bepaald zichtjaar, bijvoorbeeld stap 1 met beleidsveranderingen in 2025, stap 2 met nieuwe gebouw- en gebiedsopties in 2030 en stap 3 met nieuwe beleidsveranderingen in 2050.
+De rekenstapinstellingen representeren de toekomstinstellingen komend ná het startjaar van de doorrekening. Standaard is er 1 stap aangemaakt die de instellingen van de toekomstige jaren (2025, 2030, 2035, 2040, 2045 en 2050) kunnen veranderen. De gebruiker kan ook zelf zelf meer van deze stappen aanmaken om te variëren in de instellingen. Met meerdere stappen kan de gebruiker specifieke toekomstinstellingen koppelen aan een bepaald zichtjaar, bijvoorbeeld stap 1 met beleidsveranderingen in 2025, stap 2 met nieuwe gebouw- en gebiedsopties in 2030 en stap 3 met nieuwe beleidsveranderingen in 2050.
 
 * Pad in de GUI: `/Invoer/DefaultInstellingen/Rekenstap`
 
-* Pad op uw computer: `%ProjDir%\Runs\DefaultSettings\Rekstap.dms`
+* Pad op uw computer: `%ProjDir%\Runs\DefaultSettings\Rekenstap.dms`
 
 ### Beschrijving van de instellingen
 
