@@ -18,7 +18,7 @@ De volgende stappen dienen doorlopen te worden:
 
    a. Wil je de standaard resultaten berekenen zoals deze wordt weergegeven in de Startanalyse viewer? Roep dan in `%ProjDir%/Runs` het bestand batch_leidraad_runs.bat of batch_leidraad_runs_NL.bat aan voor respectievelijk een doorrekening van het studiegebied of voor heel Nederland. De resultaten worden geplaatst in je `%LD%` map.  
 
-   b. Wil je gedetailleerde bebouwingsdata berekenen zoals deze wordt gepresenteerd in de gemeenterapporten? Doep dan in `%ProjDir%/Runs het bestand batch_leidraad_runs.bat of batch_leidraad_runs_NL.bat aan voor respectievelijk een doorrekening van het studiegebied of voor heel Nederland. De resultaten worden geplaatst in je `%LD%` map. 
+   b. Wil je gedetailleerde bebouwingsdata berekenen zoals deze wordt gepresenteerd in de gemeenterapporten? Doep dan in `%ProjDir%/Runs` het bestand batch_leidraad_runs.bat of batch_leidraad_runs_NL.bat aan voor respectievelijk een doorrekening van het studiegebied of voor heel Nederland. De resultaten worden geplaatst in je `%LD%` map. 
 
 _Noot: Indien je geen studiegebied hebt ingesteld in stap 1, dan is je studiegebied standaard 'NL' en zal er geen verschil zitten in de resultaten die wordt gegenereerd tussen de twee batchfiles. Een doorrekening van een kleiner studiegebied is doorgaans sneller dan een doorrekening voor heel Nederland._
 
