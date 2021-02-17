@@ -1,48 +1,28 @@
-Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker toekomstscenario’s heeft gedefinieerd middels [[runfiles | D.1 Doorrekening van een run]] en deze data nu wil omzetten in analyseerbare resultaten. Standaard wordt met de batch procedure alle resultaten in het model berekend. De gebruiker kan ook ervoor kiezen om slechts een selectie van resultaten door te rekenen.
+Op deze pagina wordt beschreven welke stappen moeten worden gezet om tot resultaten te komen met de batch procedure. Hierbij wordt ervan uitgegaan dat een gebruiker toekomstscenario’s heeft gedefinieerd middels [[runfiles | D.1 Doorrekening van een run]] en deze data nu wil omzetten in analyseerbare resultaten. Standaard wordt met de batch procedure alle resultaten in het model berekend.
 
 Belangrijk om hierbij te vermelden is dat de stappen die op deze pagina worden beschreven uitgaan van een analyseniveau op nationale schaal. Vesta MAIS is in de voorbeeldberekeningen alleen gedraaid op nationale schaal en de bewerkingsstappen zijn daarom ook gebaseerd op uitvoer van dit niveau.
 
 ## Stappenplan batch procedure
-In de map 'Runs' (locatie: `%ProjDir%\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals opgezet in onderdeel [[D.1 Doorrekening van een run]]). Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta MAIS te draaien in batch-mode is er niet een grote knop met ' Start' erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd. Met de batch procedure worden alle resultaten in het model berekend. Indien de gebruiker slechts een selectie wil van de resultaten, bekijk dan ook het paragraaf _Selectie van resultaten met batch procedure_.
+In de map 'Runs' (locatie: `%ProjDir%\Runs\`) worden verschillende soorten runs weergegeven, waarbij elke run weer een toekomstscenario verkent met verschillende beleidsmaatregelen of omgevingsomstandigheden (zoals opgezet in onderdeel [[D.1 Doorrekening van een run]]). Maar voordat we de resultaten kunnen analyseren moeten we het model nog wel aanzetten. Om Vesta MAIS te draaien in batch-mode is er niet een grote knop met ' Start' erop of iets dergelijks, maar hiervoor moet een bestand worden geactiveerd. Met de batch procedure worden alle resultaten in het model berekend.
 
 Hiervoor moeten een aantal stappen worden doorlopen:
 
-**1.** De gebruiker klikt met de rechtermuisknop in de windows verkenner op het bestand **RunList.bat** (locatie: `%ProjDataDir%\batch\RunList.bat`), waarbij in het oppopmenu de knop 'Edit file' aangeklikt moet worden. Hiermee wordt een editor geopend (bijvoorbeeld de Crimson Editor of Notepad, afhankelijk van de bestandsassociatie met de bat-extensie) met daarin enkele regels tekst. De regels tekst vertegenwoordigen de namen van de runs welke worden gedraaid. In de afbeelding hieronder wordt de Referentie run aangeroepen.
+**1.** Stel de juiste paden in voor de batch-procedure: Open `%ProjDir%\Runs\path\set.bat` met een tekstverwerker (bijvoorbeeld Notepad of Crimson editor) en stel in de bovenste regels jouw machine specifieke paden in. Bij `prj_dir` moet verwezen worden naar je `%ProjDir% `(bijvoorbeeld `C:\Vesta\PD\VestaDV-OS5`), bij `log_dir` moet verwezen worden naar de map waar jij je logbestanden wilt opslaan (bijvoorbeeld `C:\Vesta\LD\Logfiles`) en `exe_dir` moet verwijzen naar de locatie van je GeoDMS versie (bijvoorbeeld `C:\Program Files\ObjectVision\GeoDms7206`). Sla je wijzigingen op.
 
-[[images/bat_bestand_runs.jpg]]
-_Voorbeeld van RunList.bat geopend in notepad._
+_N.b: Zorg ook ervoor dat in de GeoDMS GUI de paths van de LocalDataDir en SourceDataDir correct staan (in de GUI aan te passen via Tools/Opties). Indien je de installatie (zie [[[onderdeel B.2 | B.2 Instellingen aanpassen en controle na installatie]]) correct hebt uitgevoerd, dan staan deze paden al juist en is er geen verdere handeling nodig._
 
-**2.** Wanneer de gebruiker zijn/haar eigen runs wil draaien moeten de namen van deze runs worden ingevuld conform het voorbeeld in de afbeelding. Zorg ervoor dat de namen exact hetzelfde zijn zoals de namen van de runs zelf (de naam van de run van het dms-bestand).
+**2.** Geef de batch-procedure mee welke runfile doorgerekend moet worden: Open `%ProjDir%\Runs\batch_referentie.bat` met een tekstverwerker (bijvoorbeeld Notepad of Crimson editor). Wanneer je dit bestand opent zie je de volgende regel: `"%exe_path%" /L"%log_dir%\Referentie.txt"  "%prj_dir%\Runs\Referentie.dms" /Resultaten/Exports/GenerateAllIndicatoren`. Deze regel geeft aan dat de referentie run (Referentie.dms) wordt doorgerekend. Indien de gebruik zelf een modelrun heeft gemaakt met een andere naam, dient de gebruikt in de regel code 'Referentie' te vervangen met de zelf gedefinieerde runnaam. Sla je wijzigingen op.
 
-**3.** Als alle namen goed overgenomen zijn dan moet de gebruiker het bestand opslaan onder dezelfde naam (Runlist.bat)
+**3.** Dubbelklik met de linkermuisknop op het bestand **batch_referentie.bat**. Als alles goed gaat opent er nu een Command Prompt-scherm (een MS-DOS Prompt); een scherm waar een aantal regels worden weggeschreven. Na deze regels komt de naam van de run in beeld. Dit zal gedurende een periode blijven staan, het model is op dat moment aan het rekenen voor de betreffende run(s).
 
-**4.** Open RunAll.bat in een editor (bijvoorbeeld de Crimson Editor of Notepad) en pas het pad naar de LD-folder aan zoals zelf is ingesteld door de gebruiker (bijvoorbeeld van `C:\LD` naar `C:\Vesta\LD` indien wordt aangehouden aan de voorgestelde paden in onderdeel [[B.1 Installeren]]). Ook dient in dit bestand verwezen te worden naar de juiste versie van GeoDMS (zie regel 3 op de afbeelding).
+**4.** Na verloop van tijd zullen de resultaten worden opgeslagen in de Local Data directory onder `%LocalDataDir%\_runnaam_\`. Hier kunnen de resultaten bekeken worden.
 
-[[images/runAll_bat.jpg]]
-_Aanpassen van het pad naar LD in RunAll.bat en de versie van GeoDMS in een editor._
+## Het eindresultaat
 
-**5.** Dubbelklik met de linkermuisknop op het bestand **RunAll.bat** Als alles goed gaat opent er nu een Command Prompt-scherm (een MS-DOS Prompt); een scherm waar een aantal regels worden weggeschreven. Na deze regels komt de naam van de eerste run in beeld. Dit zal gedurende een periode blijven staan, het model is op dat moment aan het rekenen voor de betreffende run(s).
-
-[[images/RunAllPbl_bat_v2.jpg]]
-_Voorbeeld van RunAll.bat geactiveerd in Command Prompt (cmd.exe)._
-
-**6.** Indien de CalcCache reeds gevuld is komt eerst de melding (zie onderstaande figuur):
-'Removing CalcCache? C:\LD\VestaDV-master\CCRUN, Are you sure (Y/N)?'. Kies Y indien men eerder aangemaakte tijdelijke tussenresultaten wil verwijderen. Kies N indien men nog gebruik wilt maken van reeds eerder aangemaakte tijdelijke tussenresultaten.
-
-[[images/melding_removing_calccache_bij_bat.jpg]]  
-_Voorbeeld melding Removing CalcCache._
-
-**6.** Na verloop van tijd zullen de resultaten worden opgeslagen in de Local Data directory onder `%LocalDataDir%\_runnaam_\`. Hier kunnen de resultaten bekeken worden.
-
-**Het eindresultaat**
-
-Wanneer het model klaar is met het berekenen van de 1e run, dan gaat deze verder met de 2e run mocht deze gespecificeerd zijn. Op dit moment is het mogelijk om maximaal 5 runs op te nemen in de Runlijst (Runlist.bat).
+Wanneer het model klaar is met het berekenen van de 1e run, dan gaat deze verder met de 2e run mocht deze gespecificeerd zijn. Op dit moment is het mogelijk om maximaal 5 runs op te nemen in de batch-procedure (batch_referentie.bat).
 
 Het eindresultaat van deze stap kunnen dus bijvoorbeeld 5 mappen met resultaten zijn (met de betreffende run-naam in `%LocalDataDir%\Runs\`). De 5 mappen staan voor de 5 samengestelde runs van de gebruiker.
 
 Bij het veelvuldig draaien van runs kan het handig zijn om enige kennis te bezitten van de functie en werking van de Local Data (LD) map en de CalcCache waarin (tussen)resultaten worden opgeslagen. Bij foutmeldingen in het MS-DOS scherm kan het soms noodzakelijk zijn de folders in deze Local Data map geheel te wissen. Voor meer info, zie de volgende [link](http://www.objectvision.nl/geodms/calccache-guide).
 
 Voor meer informatie over het gebruik van de GeoDmsRun.exe, zie de volgende [link](http://www.objectvision.nl/geodms/users-guide/geodms-run).
-
-## Selectie van resultaten
-**Wordt binnenkort geüpdatet**
