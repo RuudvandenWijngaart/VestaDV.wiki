@@ -12,9 +12,9 @@ De volgende stappen dienen doorlopen te worden:
 
 1. Volg de werkwijze zoals beschreven in onderdeel [[D.1 | D.1 Doorrekening van een run]] tot en met onderdeel [[D.2 | D.2 Resultaten genereren met GUI]] om de instellingen van je runs (sub-strategieën) aan te passen. Je hoeft hier nog geen resultaten op te slaan, maar je GeoDMS dient correct geconfigureerd te zijn. Mocht je wijzigingen aangebracht hebben in runfiles of andere .dms bestanden, zorg dan aan de hand van de gegeven werkwijze ervoor dat alle runfiles werken. 
 
-2. Stel de juiste paden in voor de batch-procedures: Open `%ProjDir%\Runs\path\set.bat` met een tekstverwerker (bijvoorbeeld Notepad) en stel in de bovenste regels jouw machine specifieke paden in. Bij `prj_dir` moet verwezen worden naar je `%ProjDir% `(bijvoorbeeld `C:\Vesta-Leidraad-2020\PD\VestaDV-VestaStartanalyse2020`), bij `log_dir` moet verwezen worden naar de map waar jij je logbestanden wilt opslaan (bijvoorbeeld `C:\Vesta-Leidraad-2020\LD\Logfiles`) en `exe_dir` moet verwijzen naar de locatie van je GeoDMS versie 7182 (bijvoorbeeld `C:\Program Files\ObjectVision\GeoDms7206`). 
+2. Stel de juiste paden in voor de batch-procedures: Open `%ProjDir%\Runs\path\set.bat` met een tekstverwerker (bijvoorbeeld Notepad) en stel in de bovenste regels jouw machine specifieke paden in. Bij `prj_dir` moet verwezen worden naar je `%ProjDir% `(bijvoorbeeld `C:\Vesta-Leidraad-2020\PD\VestaDV-VestaStartanalyse2020`), bij `log_dir` moet verwezen worden naar de map waar jij je logbestanden wilt opslaan (bijvoorbeeld `C:\Vesta-Leidraad-2020\LD\Logfiles`) en `exe_dir` moet verwijzen naar de locatie van je GeoDMS versie (bijvoorbeeld `C:\Program Files\ObjectVision\GeoDms7206`). 
 
-3. Er zijn nu twee verschillende resultaten generen: 
+3. Er zijn nu twee verschillende resultaten te generen: 
 
    a. Wil je de standaard resultaten berekenen zoals deze wordt weergegeven in de Startanalyse viewer? Roep dan in `%ProjDir%/Runs` het bestand batch_leidraad_runs.bat of batch_leidraad_runs_NL.bat aan voor respectievelijk een doorrekening van het studiegebied of voor heel Nederland. De resultaten worden geplaatst in je `%LD%` map.  
 
