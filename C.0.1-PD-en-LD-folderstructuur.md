@@ -8,7 +8,7 @@ De PD folder met de modeldata bestaat uit de volgende mappen:
 
 1. **BagTools**: De folder bevat bestanden om regionaal te rekenen met Vesta MAIS
 
-2. **batch**: De folder bevat bestanden om een batchrun uit te voeren met het model
+2. **batch**: De folder bevat oudere bestanden om een batchrun uit te voeren met het model. Deze bestanden zijn niet bruikbaar voor de gebruiker.
 
 3. **CombineerRuns**: De folder bevat bestanden om de strategievarianten zoals gedefinieerd in de Startanalyse met elkaar te vergelijken. 
 
@@ -24,7 +24,7 @@ De PD folder met de modeldata bestaat uit de volgende mappen:
 
 9. **model**: Deze folder bevat de modelconfiguratie, de kern van het model. In deze map worden de rekenregels voor het model gedefinieerd. De code is geschreven in de GeoDMS syntax en opgeslagen in .dms bestanden (Data Model Server bestanden), de file extensie die wordt gebruikt binnen GeoDMS. Meer informatie over de GeoDMS syntax is te vinden op: [[http://www.objectvision.nl/geodms]].
 
-10. **Resultaten**: Bevat 'startresultaten' die Vesta MAIS nodig heeft voor haar berekeneningen. In deze map vind je een lijst die per buurt aangeeft of de luchtwarmtepomp (s1a) of een bodemwarmtepomp (s1b) de goedkoopste optie is van de twee. Deze lijst gebruikt het model om te bepalen welke type warmtepomp het beste is per buurt.
+10. **Resultaten**: Bevat 'startresultaten' die Vesta MAIS nodig heeft voor haar berekeningen. In deze map vind je een lijst die per buurt aangeeft of de luchtwarmtepomp (s1a) of een bodemwarmtepomp (s1b) de goedkoopste optie is van de twee. Deze lijst gebruikt het model om te bepalen welke type warmtepomp het beste is per buurt.
 
 11. **Runs**: De run-specifieke instellingen worden vastgesteld in eigen .dms bestanden. Met deze runs kan de gebruiker zelf scenario's ontwerpen en doorrekenen. Een run wordt vastgesteld op basis van drie verschillende bestanden, namelijk:
    * Runfile, bijvoorbeeld "Referentie.dms"
@@ -34,4 +34,4 @@ De PD folder met de modeldata bestaat uit de volgende mappen:
 ## LocalData Directory
 Bij Vesta MAIS doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta MAIS een folder nodig om de tussenresultaten en eindresultaten op te slaan. Dat is de LD (Local Data) map. In de code van Vesta MAIS en de Grafische User Interface (GUI) wordt de folder aangeroepen als `%LocalDataDir%`. _Wanneer de gebruiker precies dezelfde installatie instructies gevolgd heeft als in onderdeel [[B.1 Installeren]] wordt met `%LocalDataDir%` dus het volgende pad aangeroepen op je computer: `C:\Vesta\LD\VestaDV-[versienummer]\`._
 
-Ook de logfile van de runs wordt opgeslagen binnen deze mapstructuur (`%LocalDataDir%\log`). De logfile is van belang om eventuele problemen tijdens het runnen te kunnen opsporen (zoek op term error of/en warning).
+Ook de logfile van de runs wordt opgeslagen binnen deze mappenstructuur (`%LocalDataDir%\log`). De logfile is van belang om eventuele problemen tijdens het runnen te kunnen opsporen (zoek op term error of/en warning).
