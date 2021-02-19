@@ -1,16 +1,16 @@
 De bron voor de vastgoed informatie voor woningen en utiliteit in Vesta MAIS is de [BAG](https://www.kadaster.nl/bag). De BAG is een historische database waarin voor meerdere tijdsperioden informatie over panden en verblijfsobjecten is opgenomen. In Vesta wordt gebruik gemaakt van een momentopname (een zogenaamd snapshot) uit de BAG.  
 
-De BAG wordt vrijwel dagelijks geupdate en beschikbaar gesteld. Het is mogelijk om de in Vesta MAIS gebruikte BAG te updaten (bijvoorbeeld om vergelijkingen te maken tussen verschillende jaren). Hiervoor kan gebruik gemaakt worden van dezelfde GeoDMS software als gebruikt in Vesta MAIS.
+De BAG wordt vrijwel dagelijks geüpdatet en beschikbaar gesteld. Het is mogelijk om de in Vesta MAIS gebruikte BAG te updaten (bijvoorbeeld om vergelijkingen te maken tussen verschillende jaren). Hiervoor kan gebruik gemaakt worden van dezelfde GeoDMS software als gebruikt in Vesta MAIS.
 Wel dient hiervoor de door Object Vision beschikbaar gestelde BAG_Toolkit gedownload te worden, zie hiervoor de volgende [link](https://www.geodms.nl/BAG_Toolkit_1.1), sectie: Download. Echter, in Vesta MAIS versie 5.0 wordt de BAG-Toolkit meegeleverd met het model. Deze kan je vinden in de volgende map `%ProjDir%\BagTools`.
 
 ## Welke bestanden heb ik nodig?
 De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor meerdere toepassingen, waaronder Vesta MAIS. De Toolkit bestaat uit 3 configuraties, waarvan voor Vesta MAIS de eerste twee relevant zijn:
-* Xml2FSS: Om de BAG te converteren van xml-formaat naar het interne fss-formaat van de GeoDMS
+* Xml2FSS: Om de BAG te converteren van .xml-formaat naar het interne .FSS-formaat van de GeoDMS
 * MakeSnapshot: Om een momentopname van de BAG te maken en een aantal relevante afleidingen te doen
 * Geocode: Om te geocoderen op basis van de adressen van de BAG
 
 ## Update de BAG, Stappenplan
-1. Download de BAG van [inspireadressen](http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadressen.xml) (gebruik hiervoor Internet Explorer). Hier vindt u een zip file met meer dan 3.000 xml files. Unzip het bestand. Vervolgens worden er 8 mapjes aangemaakt, waaronder bijvoorbeeld '999LIG08082019.zip'. Selecteer de 8 mapjes en unzip al deze mapjes nogmaals. Het resultaat is één map met ruim 50GB aan .xml bestanden. Hernoem de map met de .xml bestanden naar: 'NGR'
+1. Download de BAG van [inspireadressen](http://geodata.nationaalgeoregister.nl/inspireadressen/atom/inspireadressen.xml) (gebruik hiervoor Internet Explorer). Hier vindt u een zip file met meer dan 3.000 .xml files. Unzip het bestand. Vervolgens worden er 8 mapjes aangemaakt, waaronder bijvoorbeeld '999LIG08082019.zip'. Selecteer de 8 mapjes en unzip al deze mapjes nogmaals. Het resultaat is één map met ruim 50GB aan .xml bestanden. Hernoem de map met de .xml bestanden naar: 'NGR'
 
 2. Maak de folder: `%SourceDataDir%\BAG\_date_\` aan, waarbij _date_ wordt vervangen door de datum waarop u de BAG-update uitvoert, met als formaat: yyyymmdd. Plaats de NGR map in de aangemaakte folder.
 
@@ -22,7 +22,7 @@ De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor mee
 
 6. Open het Xml2FSS.dms in de GeoDMS GUI en dubbelklik op de container: `MaakFSSBestanden`. Het verwerken van de XML bestanden kan even duren. _N.b: Zorg ook ervoor dat in de GeoDMS GUI de path van de SourceDataDir correct staat (in de GUI aan te passen via Tools/Opties). Indien je de installatie (zie [onderdeel B.2) correct hebt uitgevoerd, dan staan deze paden al juist en is er geen verdere handeling nodig._
 
-7. De resulterende FSS bestanden zijn weggeschreven naar een folder: `%SourceDataDir%\BAG\_date_\FSS.new` folder. Hernoem de FSS.new folder naar FSS. Alle XML bestanden zijn nu verwerkt tot een set van FSS bestanden per BAG ObjectType. Hieruit kunnen momentopnames van de BAG gemaakt worden.
+7. De resulterende FSS bestanden zijn weggeschreven naar een folder: `%SourceDataDir%\BAG\_date_\FSS.new` folder. Hernoem de FSS.new folder naar FSS. Alle .xml bestanden zijn nu verwerkt tot een set van .FSS bestanden per BAG ObjectType. Hieruit kunnen momentopnames van de BAG gemaakt worden.
 
 8. Open het bestand MakeSnapshot.dms met een text editor (bijvoorbeeld Crimson Editor).
 
@@ -32,7 +32,7 @@ De Bag Toolkit is bedoeld om de BAG te verwerken tot een bruikbare vorm voor mee
 
 11. Voor een volledige Vesta MAIS snapshot, die rekening houdt met gestapelde woningbouw, is ook het PHN (Pand Hoogte Nederland) bestand nodig. Dit bestand is te downloaden via de volgende [link](http://www.objectvision.nl/outgoing/PHN/PHN_20200101.fss.zip). 
 
-12. Binnen de BAG-toolkit vindt u in de map `cfg\MakeSnapshot\MakeSnapshot\`(als de BAG toolkit is gedownload) of in de map `%ProjDir%\BagToolkit\MakeSnapshot\MakeSnapshot` (indien je gebruik maakt Vesta MAIS 5.0) het bestand "afleidingen.dms". Binnen "afleidingen.dms" vind je een verwijzing naar de locatie waar het hoogtebestand moet staan. Standaard staat dit ingesteld op `%SourceDataDir%\PHN\PHN_20181001.fss`. Plaats het PHn bestand op deze locatie, of verander hier in de code het pad naar de locatie waar je het PHN bestand hebt of wilt opslaan.
+12. Binnen de BAG-toolkit vindt u in de map `cfg\MakeSnapshot\MakeSnapshot\`(als de BAG toolkit is gedownload) of in de map `%ProjDir%\BagToolkit\MakeSnapshot\MakeSnapshot` (indien je gebruik maakt Vesta MAIS 5.0) het bestand "afleidingen.dms". Binnen "afleidingen.dms" vind je een verwijzing naar de locatie waar het hoogtebestand moet staan. Standaard staat dit ingesteld op `%SourceDataDir%\PHN\PHN_20181001.fss`. Plaats het PHN bestand op deze locatie, of verander hier in de code het pad naar de locatie waar je het PHN bestand hebt of wilt opslaan.
 
 13. Open het MakeSnapshot.dms bestand in de GeoDMSGUI en dubbelklik op het item : `snapshot__date_/MaakVolledigeSnapshot` voor een volledige snapshot. Dit proces kan even duren. 
 
@@ -58,7 +58,7 @@ Dit attribuut is volledig afgeleid van de pand geometrie en de vbo - pand relati
 2. nr_bouwlagen: Dit attribuut is bepaald door de panden te relateren aan het Pand Hoogte Bestand Nederland (PHN). De veronderstelde verdiepingshoogte hierbij is standaard 2.8 meter (dit is inclusief de vloerdikte).
 
 ## Knippen van de BAG, Stappenplan
-Met Vesta MAIS versie 5.0 hoeft geen BAG knip meer uitgevoerd te worden om regionaal te rekenen. Zie onderdeel [[D.4 Regionaal rekenen]] voor de uitleg hierover. Voor de meeste gebruikers voldoet het regionaal rekenen middels het aanpassen van het 'studiegebied'. Echter, indien de gebruiker met een afwijkende regioselectie (zelf gedefinieerde regio) wilt rekenen kan alsnog gekozen worden om een handmatige BAG knip uit te voeren.
+Met Vesta MAIS versie 5.0 hoeft geen BAG knip meer uitgevoerd te worden om regionaal te rekenen. Zie [[onderdeel D.4|D.4 Regionaal rekenen]] voor de uitleg hierover. Voor de meeste gebruikers voldoet het regionaal rekenen middels het aanpassen van het 'studiegebied'. Echter, indien de gebruiker met een afwijkende regioselectie (zelf gedefinieerde regio) wilt rekenen kan alsnog gekozen worden om een handmatige BAG knip uit te voeren.
 
 Met een BAG knip worden alleen panden meegenomen die binnen de aangegeven gebiedsgrenzen vallen. Er zijn 2 manieren om een knip uit te voeren (let in het bestand MakeShapshot.dms op welke methode commented is om te zien welke actief is). Tussen stap **10** en **11** van het stappenplan hierboven dient één van de volgende handeling uitgevoerd te worden:
 
