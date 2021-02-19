@@ -1,4 +1,4 @@
-* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van je modelruninstellingen. Met deze modelruninstellingen kan de gebruiker als het ware zelf een scenario ontwerpen. In het [[onderdeelD.1|D.1 Doorrekening van een run]] wordt nader context gegeven bij het concept van een modelrun.
+* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van je modelruninstellingen. Met deze modelruninstellingen kan de gebruiker als het ware zelf een scenario ontwerpen. In het [[onderdeel D.1|D.1 Doorrekening van een run]] wordt nader context gegeven bij het concept van een modelrun.
 
 * **Locatie:** `/Invoer/DefaultInstellingen`
 
@@ -6,7 +6,7 @@
 
 ## De basisinstellingen
 
-De basis instellingen vermelden de instellingen voor het startjaar van de doorrekening. Dit bestand wordt bovendien tevens gebruikt als basis voor de toekomstige instellingen per zichtjaar middels een overervingsstructuur. Zie [[deze pagina|D.1 Doorrekening van een run]] voor een uitleg van de overervingsstructuur. 
+De basis instellingen vermelden de instellingen voor het startjaar van de doorrekening. Dit bestand wordt bovendien tevens gebruikt als basis voor de toekomstige instellingen per zichtjaar middels een overervingsstructuur. Zie [[onderdeel D.1|D.1 Doorrekening van een run]] voor een uitleg van de overervingsstructuur. 
 
 * Pad in de GUI: `/Invoer/DefaultInstellingen/Basis`
 
@@ -18,7 +18,7 @@ Er is een grote diversiteit aan instellingen mogelijk binnen dit bestand, welke 
 
 **Parameter PlanRegio** 
 
-Middels de parameter Planregio kan ingesteld worden op welk geografisch niveau de rentabiliteit van gebiedopties worden doorgerekend en hoe de hoofd outputindicatoren (zie[[container Resultaten| C.10 Resultaten]]) worden gepresenteerd. Het is mogelijk het het rekeniveau voor gebiedsopties en presentatieniveau aan te passen. Er worden op dit moment twee verschillende ruimtelijke niveaus onderscheiden om mee te rekenen: buurt en gemeente. Hierbij worden de CBS-buurtenindeling en CBS-gemeentenindeling aangehouden. Standaard rekent het model op buurtniveau.
+Middels de parameter Planregio kan ingesteld worden op welk geografisch niveau de rentabiliteit van gebiedopties worden doorgerekend en hoe de hoofd outputindicatoren (zie [[container Resultaten| C.10 Resultaten]]) worden gepresenteerd. Het is mogelijk het het rekeniveau voor gebiedsopties en presentatieniveau aan te passen. Er worden op dit moment twee verschillende ruimtelijke niveaus onderscheiden om mee te rekenen: buurt en gemeente. Hierbij worden de CBS-buurtenindeling en CBS-gemeentenindeling aangehouden. Standaard rekent het model op buurtniveau.
 
 **Parameter HasStartingArcSet**
 
@@ -74,7 +74,7 @@ In dit onderdeel worden de instellingen voor de gebouwopties beschreven. Gebouwo
 
 **Container Kosten** (kostenontwikkelingen en leercurves)
 
-Binnen Vesta MAIS zijn er verschillende schuiven die de kosten en opbrengsten van Vesta MAIS beïnvloeden. De belangrijkste schuiven worden hier uitgelicht. In Vesta MAIS is voor elke kosteninschatting een maximum en een minimum opgenomen, de schuif ‘VerbeterMinMaxSchuif’ bepaald of wordt uitgegaan van de maximale of minimale kosteninschattingen. In de default situatie staat deze op 0.5 en wordt dus uitgegaan van de gemiddelde kosteninschatting. De kosteninschattingen zelf zitten ergens anders in het model, namelijk in de [[Container Kengetallen| C.6.2 Kengetallen]]. In deze container worden de kostenontwikkelingen middels leercurves gedefinieerd en ingelezen. Ook deze leercurves kunnen desgewenst worden aangepast.
+Binnen Vesta MAIS zijn er verschillende schuiven die de kosten en opbrengsten van Vesta MAIS beïnvloeden. De belangrijkste schuiven worden hier uitgelicht. In Vesta MAIS is voor elke kosteninschatting een maximum en een minimum opgenomen, de schuif ‘VerbeterMinMaxSchuif’ bepaald of wordt uitgegaan van de maximale of minimale kosteninschattingen. In de default situatie staat deze op 0.5 en wordt dus uitgegaan van de gemiddelde kosteninschatting. De kosteninschattingen zelf zitten ergens anders in het model, namelijk in de [[container Kengetallen| C.6.2 Kengetallen]]. In deze container worden de kostenontwikkelingen middels leercurves gedefinieerd en ingelezen. Ook deze leercurves kunnen desgewenst worden aangepast.
 Met de schuif ‘LeercurveMinMaxSchuif’ kan worden ingesteld of wordt uitgegaan van de optimistische of pessimistische leercurve. In de uitgangssituatie wordt van de gemiddelde leercurve uitgegaan. Daarnaast is het mogelijk om de leercurve in zijn geheel mee te nemen of niet, dit wordt aangegeven met de ‘LeercurveGebruikSchuif’. Ten slotte geeft de laatste schuif onder de container Kosten, de ‘IndividueleVerwarmingSchuif’, aan welk percentage van de meergezinswoningen blokverwarming hebben. Dit heeft invloed op de businesscase van warmtenetten, omdat wanneer er blokverwarming aanwezig is de kosten voor de koppeling aan het warmtenet lager zijn.
  
 **Container GebiedOpties**
@@ -113,4 +113,4 @@ De gebouwopties die worden meegenomen met de rentabiliteitsafweging kunnen per t
 
 **Container GebiedOpties**
 
-Daarnaast is het mogelijk om het aantal gebiedsopties in te stellen dat wordt meegenomen in het betreffende zichtjaar, waarbij het ook mogelijk is om te variëren in welke gebiedsopties worden meegenomen. Hiervoor gebruik je de 'container GebiedsOpties'. Het minimum van de in te stellen gebiedsopties is 0 en het maximum is 10. Het gekozen 'aantal' moet ook terugkomen in de opties hieronder. Wanneer het ingestelde aantal 5 is dan moeten eronder ook 5 gebiedsopties terugkomen. Bij deze opties geldt dat de volgorde van de lijst met gebiedsopties een belangrijke rol speelt. Dit bepaald namelijk de volgorde waarin de gebiedsopties worden meegenomen. Hierbij wordt per gebied eerst gekeken of optie 1 rendabel is, wanneer deze niet rendabel is dan wordt gekeken naar de rentabiliteit van optie 2 enz.. Hierdoor kan het zo zijn dat optie 2 misschien wel meer rendabel is dan optie 1, maar omdat optie 1 eerder in de rangorde staat wordt deze toegepast. De volgorde van de gebiedsopties is dus ook een belangrijke input voor Vesta MAIS.
+Daarnaast is het mogelijk om het aantal gebiedsopties in te stellen dat wordt meegenomen in het betreffende zichtjaar, waarbij het ook mogelijk is om te variëren in welke gebiedsopties worden meegenomen. Hiervoor gebruik je de 'container GebiedsOpties'. Het minimum van de in te stellen gebiedsopties is 0 en het maximum is 10. Het gekozen 'aantal' moet ook terugkomen in de opties hieronder. Wanneer het ingestelde aantal 5 is dan moeten eronder ook 5 gebiedsopties terugkomen. Bij deze opties geldt dat de volgorde van de lijst met gebiedsopties een belangrijke rol speelt. Dit bepaald namelijk de volgorde waarin de gebiedsopties worden meegenomen. Hierbij wordt per gebied eerst gekeken of optie 1 rendabel is, wanneer deze niet rendabel is dan wordt gekeken naar de rentabiliteit van optie 2 enzovoort. Hierdoor kan het zo zijn dat optie 2 misschien wel meer rendabel is dan optie 1, maar omdat optie 1 eerder in de rangorde staat wordt deze toegepast. De volgorde van de gebiedsopties is dus ook een belangrijke input voor Vesta MAIS.
