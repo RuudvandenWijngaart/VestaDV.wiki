@@ -15,7 +15,7 @@ Net als elk ander model kent Vesta MAIS beperkingen. Bij de toepassing van Vesta
 
 Daarnaast zijn er nog enkele algemene aannames die een rol kunnen spelen bij de toepassing van Vesta MAIS:
 * Het model beschouwt het jaargemiddelde energiegebruik en modelleert geen korter durende tijdspatronen. Energieopslag zoals WKO kan echter wel worden gemodelleerd en is gebaseerd op relevante jaarlijkse grootheden.
-* De CO2-emissies veroorzaakt door de productie van elektriciteit zijn gebaseerd op een gemiddelde uitstoot van de totale elektriciteitproductie in Nederland. Luchtemissies zoals NOx, SO2, fijn stof en VOS zijn toegevoegd als outputs van Vesta MAIS. Hierbij is het wel belangrijk om te vermelden dat de luchtemissies gerelateerd aan hout- en pelletkachels niet in Vesta MAIS zitten. Als de gebruiker deze informatie wilt hebben zal dit buiten het model om moeten worden ingeschat.
+* De CO2-emissies veroorzaakt door de productie van elektriciteit zijn gebaseerd op een gemiddelde uitstoot van de totale elektriciteitsproductie in Nederland. Luchtemissies zoals NOx, SO2, fijn stof en VOS zijn toegevoegd als outputs van Vesta MAIS. Hierbij is het wel belangrijk om te vermelden dat de luchtemissies gerelateerd aan hout- en pelletkachels niet in Vesta MAIS zitten. Als de gebruiker deze informatie wilt hebben zal dit buiten het model om moeten worden ingeschat.
 
 Naast deze algemene beperking gaan we dieper in op vier specifieke beperkingen die de modelleur tegen gaat komen bij het gebruik van het model.
 
