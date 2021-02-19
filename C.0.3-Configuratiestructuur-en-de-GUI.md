@@ -53,41 +53,23 @@ De (Crimson Editor) editor waarmee de code kan worden bekeken en eventueel aange
 ## Voorbeelden van relevante GUI tree items
 Hieronder worden enkele relevant GUI tree items besproken.
 
-Een belangrijke input voor een Vesta MAIS-run is het energieprijzenbestand, zie afbeelding hieronder. In dit bestand wordt onderscheid gemaakt naar jaren en verschillende componenten van een elektriciteitsprijs voor verschillende actoren. De data wordt ingelezen uit verschillende .csv-bestanden in de map `%ProjDataDir%/data`, zoals beschreven in [[C.6.4 Energieprijzen]]. In de uitgangssituatie zijn dit de volgende bestanden:
-* 20200812_Energieprijzen_KEV2019_Elek.csv (zichtbaar in de afbeelding hieronder)
-* 20200812_Energieprijzen_KEV2019_GroenElek.csv
-* 20200812_Energieprijzen_KEV2019_Gas.csv
-* 20200812_Energieprijzen_KEV2019_GroenGas.csv
-* OverigeKosten
-* TypeInfo
+Een belangrijke input voor een Vesta MAIS-run is het energieprijzenbestand, zie afbeelding hieronder. In dit bestand wordt onderscheid gemaakt naar jaren en verschillende componenten van een elektriciteitsprijs voor verschillende actoren. De data wordt ingelezen uit verschillende .csv-bestanden in de map `%ProjDataDir%/data`, zoals beschreven in [[C.6.3 Energieprijzen]].
 
 [[images/table_GUI.jpg]]
  
-De energievraag per woning wordt bepaald aan de hand van kengetallen voor verschillende woningtypes binnen verschillende bouwjaren. De kengetallen data wordt hieronder weergegeven. De energievraag bestaat uit verschillende componenten zoals ruimteverwarming, warmwater en elektriciteitsvraag. De kengetallen worden in het model toegekend aan de woningen van dat woningtype en bouwjaar uit de BAG. De kengetallen data staat op dezelfde plek als de energieprijzen in de `%ProjDataDir%\data` folder. In de uitgangssituatie zijn dit de volgende bestanden:
-* 20200827_Woningen_BAG
-* 20200615_Woningen_Nieuwbouw_BAG
-* 20200615_Utiliteiten_BAG
-* 20200615_Utiliteiten_Nieuwbouw_BAG
-* 20200615_Glastuinbouw_BAG
-* 20200615_Glastuinbouw_Nieuwbouw_BAG
+De energievraag per woning wordt bepaald aan de hand van kengetallen voor verschillende woningtypes binnen verschillende bouwjaren. De kengetallen data wordt hieronder weergegeven. De energievraag bestaat uit verschillende componenten zoals ruimteverwarming, warmwater en elektriciteitsvraag. De kengetallen worden in het model toegekend aan de woningen van dat woningtype en bouwjaar uit de BAG. De kengetallen data staat op dezelfde plek als de energieprijzen in de `%ProjDataDir%\data` folder.
 
 [[images/table2_GUI.jpg]]
  
 De twee voorbeelden hierboven geven aan op welke plekken verschillende invoerdata te vinden is. Binnen de Vesta MAIS configuratie zijn de resultaten van de berekeningen die deze invoerdata gebruiken op te vragen onder de containers: 'TussenResultaten' en 'Resultaten', voor alle verschillende zichtjaren.
  
-Zo zijn er de volgende belangrijke resultaten te zien (voorbeelden voor het zichtjaar 2020):
-
-* Energielabel in het betreffende zichtjaar voor bestaande woningen:
-`/TussenResultaten/Jxxxx/BebouwingsComponenten/BestaandeWoning/energielabel/CurrValue`
-   
+Zo zijn er onder andere de volgende belangrijke resultaten te zien:
+ 
 * Totale Metervraag in het betreffende zichtjaar voor bestaande woningen:  
-`/TussenResultaten/Jxxxx/AllocatieResultaten/BestaandeWoning/Metervraag/totaal`
+`/TussenResultaten/RXxxxx/AllocatieResultaten/BestaandeWoning/Metervraag/totaal`
 
-* Toegekende gebiedsoptie per buurt:
-`/TussenResultaten/Jxxxx/StateNaAllocatie/GebiedsOptie`
-
-* Toegekende warmteoptie per object (BAG):
-`/TussenResultaten/Jxxxx/Allocatie/BestaandeWoning/WarmteAllocatie` 
+* Toegekende warmteoptie in het betreffende zichtjaar voor bestaande woningen:
+`/TussenResultaten/RXxxxx/AllocatieResultaten/BestaandeWoning/WarmteAllocatie` 
 
 ## Highlights / synthese
 Zoals besproken kan de GeoDMS GUI gebruikt worden om de (tussen)resultaten te bekijken van elke rekenstap binnen Vesta MAIS. De GeoDMS GUI is daarmee een manier om inzicht te krijgen in het rekenmodel, waarbij de resultaten van alle tussenstappen om te komen tot het eindresultaat in te zien zijn. Hierbij is het mogelijk om de berekeningen te bekijken op individueel niveau waar deze op dit niveau berekend worden, daarnaast is het mogelijk om kaarten te laten zien van data met een ruimtelijk component.
