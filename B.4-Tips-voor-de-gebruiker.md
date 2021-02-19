@@ -12,18 +12,18 @@ De GUI is een handige interface om door het model te navigeren. Echter, soms is 
 
 ### Zoeken in Crimson Editor
 
-Het is mogelijk om binnen Crimson Editor te zoeken in alle verschillende dms-files tegelijk. Dit kan makkelijk zijn wanneer een gebruiker wilt weten waar een bepaalde variabele/parameter (nog meer) in de code te vinden is. Om dit te doen moeten de volgende stappen gezet worden:
+Het is mogelijk om binnen Crimson Editor te zoeken in alle verschillende .dms files tegelijk. Dit kan makkelijk zijn wanneer een gebruiker wilt weten waar een bepaalde variabele/parameter (nog meer) in de code te vinden is. Om dit te doen moeten de volgende stappen gezet worden:
 -	Open Crimson Editor
--	Open een dms-bestand
+-	Open een .dms bestand
 -	Klik op het kopje ‘Search’, er verschijnt dan een drop-down lijst met hierin ‘Find in Files’ waarmee een pop-up browser wordt geopend (sneltoets: CTRL+SHIFT+F)
 -	Vul in de invulregel ‘Find what’ in op welke term u wilt zoeken
 -	De invulregel ‘File type’ staat standaard op * .* waarmee op elke type bestand gezocht wordt
--	In de invulregel ‘Folder’ staat standaard de folder waarin de geopende dms file te vinden is
--	Wanneer de gebruiker nu op een term zoekt dan wordt alleen gekeken binnen de huidige dms-file waar deze term terugkomt
--	Wanneer de gebruiker in alle dms-files wil zoeken dan moet het vakje ‘Look in subfolders’ aangevinkt worden
+-	In de invulregel ‘Folder’ staat standaard de folder waarin de geopende .dms file te vinden is
+-	Wanneer de gebruiker nu op een term zoekt dan wordt alleen gekeken binnen de huidige .dms file waar deze term terugkomt
+-	Wanneer de gebruiker in alle .dms files wil zoeken dan moet het vakje ‘Look in subfolders’ aangevinkt worden
 
 ### Achterhalen van betekenis variabelen
-Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te interpreteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[C.0.4 Naamgeving variabelen]]. Indien de afkorting niet te vinden is wordt aangeraden om de variabele op te zoeken in de code. Dit kan door de variabele in de GUI te selecteren, vervolgens met rechter muisknop te klikken op de variabele en in het drop-down menu op 'Edit config source'te klikken (of Ctrl+E als sneltoets). De code wordt geopend in de Crimson Editor op de plaats waar de variabele wordt berekend. Aan de hand van de berekening is vaak af te leiden wat de afgekorte variabele betekent en in welke eenheid het wordt gepresenteerd.
+Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te presenteren. Daardoor kan het lastig zijn om te interpreteren waar een afkoring voor staat. Een aantal afkortingen van variabelen worden gepresenteerd in [[onderdeel C.04|C.0.4 Naamgeving variabelen]]. Indien de afkorting niet te vinden is wordt aangeraden om de variabele op te zoeken in de code. Dit kan door de variabele in de GUI te selecteren, vervolgens met rechter muisknop te klikken op de variabele en in het drop-down menu op 'Edit config source'te klikken (of Ctrl+E als sneltoets). De code wordt geopend in de Crimson Editor op de plaats waar de variabele wordt berekend. Aan de hand van de berekening is vaak af te leiden wat de afgekorte variabele betekent en in welke eenheid het wordt gepresenteerd.
 
 ## GUI
 
