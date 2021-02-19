@@ -1,6 +1,4 @@
-_Nota bene: Op dit moment wordt de Vesta MAIS Wiki ge-update. De Vesta MAIS Wiki beschrijft op dit moment Vesta MAIS versie 4.0. Met de aanstaande lancering van Vesta MAIS versie 5.0 (gepland voor oktober 2020) worden de Wiki pagina's allen opnieuw onder de loep genomen. Daarnaast is op 24 september de Startanalyse 2020 versie van het Vesta MAIS model gelanceerd. Meer informatie hierover vind u in [[onderdeel F|F)-Vesta-MAIS-in-de-Leidraad]]._
-
-In dit onderdeel worden de benodigde stappen om met het Vesta MAIS-model te kunnen gaan werken uiteengezet. Houd rekening mee dat dit onderdeel betrekking heeft op de installatie van de default versie van Vesta MAIS. Indien je de Leidraad versie van Vesta MAIS wilt installeren, ga dan naar onderdeel F.
+In dit onderdeel worden de benodigde stappen om met het Vesta MAIS-model te kunnen gaan werken uiteengezet. Houd rekening mee dat dit onderdeel betrekking heeft op de installatie van de default versie van Vesta MAIS. Indien je de Leidraad versie van Vesta MAIS wilt installeren, ga dan naar [[onderdeel F|F)-Vesta-MAIS-in-de-Leidraad]].
 
 **Onderdeel B is als volgt ingedeeld:**
 * Op de pagina [[B.1 Installeren]] wordt stapsgewijs uitgelegd welke programma's en instellingen er moeten worden geïnstalleerd om met het Vesta MAIS-model te kunnen werken.
