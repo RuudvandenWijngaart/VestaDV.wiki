@@ -28,7 +28,7 @@ b.       Windows versie: 10 en Windows 2008 server zijn getest en werken correct
 Alvorens met Vesta MAIS te kunnen werken dienen de volgende drie stappen doorlopen te worden:
 
 **1. Aanmaken folderstructuur:**
-* Maak een hoofdfolder onder de root van de schijf aan genaamd `Vesta` of kies een eigen gekozen naam en bovenliggende folderstructuur. 
+* Maak een hoofdfolder onder de root van de schijf (bijv. `C:\`)  aan genaamd `Vesta` of kies een eigen gekozen naam en bovenliggende folderstructuur. 
 * Maak in de folder `Vesta` de volgende folders aan: `PD` en `LD`. PD staat voor Project Directory en LD staat voor Local Data.
 
 **2. Installatie VestaDV project map:**
