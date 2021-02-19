@@ -1,5 +1,3 @@
-_Nota bene: Op dit moment wordt de Vesta MAIS Wiki ge-update. De Vesta MAIS Wiki beschrijft op dit moment Vesta MAIS versie 4.0. Met de aanstaande lancering van Vesta MAIS versie 5.0 (gepland voor oktober 2020) worden de Wiki pagina's allen opnieuw onder de loep genomen. Daarnaast is op 24 september de Startanalyse 2020 versie van het Vesta MAIS model gelanceerd. Meer informatie hierover vind u in [[onderdeel F|F)-Vesta-MAIS-in-de-Leidraad]]._
-
 Onderdeel C beslaat de Technische Beschrijving van het Vesta MAIS, of in andere woorden, de modeltechnische handleiding voor modelleurs. 
 
 **Onderdeel C onderverdeeld als volgt:**
