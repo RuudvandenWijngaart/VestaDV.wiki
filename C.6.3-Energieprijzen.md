@@ -38,10 +38,10 @@ Voor aardgas en groengas worden de volgende categorieën onderscheiden:
 Voor aardgas en groengas wordt Glastuinbouw apart onderscheiden, omdat de gasprijs voor deze sector afwijkt ten opzichte van de andere gebruikers. 
 
 **Hoe aan te passen?**
-In Vesta MAIS is het mogelijk om zelf energieprijzen te definiëren. In dit geval moet de gebruiker zelf een CSV-bestand aanmaken met een template gelijk aan de originele prijsbestanden. Voor een uitgebreide toelichting verwijzen we u naar de volgende pagina [[G.2 Default   Geavanceerde analyse I   aanpassen van energieprijzen]].
+In Vesta MAIS is het mogelijk om zelf energieprijzen te definiëren. In dit geval moet de gebruiker zelf een CSV-bestand aanmaken met een template gelijk aan de originele prijsbestanden. Voor een uitgebreide toelichting verwijzen we u naar de volgende pagina [[onderdeel G.2|G.2 Default   Geavanceerde analyse I   aanpassen van energieprijzen]].
 
 **Bronnen**
-* Klimaat- en Energieverkenning (KEV) 2019, Planbureau voor de Leefomgeving
+* Klimaat- en Energieverkenning (KEV) 2019, Planbureau voor de Leefomgeving, url:
 https://www.pbl.nl/publicaties/klimaat-en-energieverkenning-2019
 
 
