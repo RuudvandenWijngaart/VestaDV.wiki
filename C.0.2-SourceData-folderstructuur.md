@@ -5,7 +5,7 @@ De folder is opgedeeld in de volgende subfolders:
 
 1. **aanbod**: Omvat de ruimtelijke data van de gebiedsmaatregelen die het energieaanbod verzorgen: de midden-temperatuur en lage-temperatuur puntbronnen (in .csv format), WKO en geothermiecontouren (GIS-formaat). Ook de ligging van de gasleidingen van Stedin (Utrecht, Zuid-Holland, deel Friesland) is in deze folder opgenomen en dient enkel ter referentie.
 
-2. **BAG**: De BAG beschrijft de locatie en de eigenschappen van verschillende panden in Nederland, waar Vesta MAIS vervolgens mee rekent. De BAG-bestanden zijn opgenomen in een intern .fss formaat. Vbo.fss, pand.fss en nummeraanduiding.fss zijn de bestanden die feitelijk worden gebruikt; waarbij vbo staat voor VerblijfsObject.  De BAG kan worden geüpdatet, zie hiervoor: [[D.5 Importeren van nieuwe BAG data]].
+2. **BAG**: De BAG beschrijft de locatie en de eigenschappen van verschillende panden in Nederland, waar Vesta MAIS vervolgens mee rekent. De BAG-bestanden zijn opgenomen in een intern .fss formaat. Vbo.fss, pand.fss en nummeraanduiding.fss zijn de bestanden die feitelijk worden gebruikt; waarbij vbo staat voor VerblijfsObject.  De BAG kan worden geüpdatet, zie hiervoor [[onderdeel D.5|D.5 Importeren van nieuwe BAG data]].
 
 3. **CBS**: Data aangaande Kerncijfers Wijken en Buurten van het CBS.
 
