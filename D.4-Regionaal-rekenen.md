@@ -10,13 +10,13 @@ In Vesta MAIS 5.0 is het zeer gemakkelijk om regionaal te rekenen (de BagToolkit
 
 1.	Navigeer met de GUI naar het volgende pad `/SharedInvoer/Studiegebied`
 2.	Open de parameter met de Crimson Editor (ctrl + E)
-3.	Verander het studiegebied van ‘NL’ naar het gebied van interesse aan de hand van de CBS gemeentecodes. Indien het studiegebied meerdere gemeenten omvat kunnen er meerdere gemeentecodes ingevuld worden, gescheiden met een komma. De gebruiker heeft ook de mogelijkheid om een RES-regio als studiegebied te selecteren. In SharedInvoer.dms zijn voorbeelden opgenomen hoe het studiegebied ingevoerd kan worden; NL, gemeente, slectie van gemeentes en RESregio. Als de gebruiker kan deze voorbeelden gebruiken door comments (aangeduid in de code met://) te verwijderen en te plaatsen.
+3.	Verander het studiegebied van ‘NL’ naar het gebied van interesse aan de hand van de CBS gemeentecodes. Indien het studiegebied meerdere gemeenten omvat kunnen er meerdere gemeentecodes ingevuld worden, gescheiden met een komma. De gebruiker heeft ook de mogelijkheid om een RES-regio als studiegebied te selecteren. In SharedInvoer.dms zijn voorbeelden opgenomen hoe het studiegebied ingevoerd kan worden; NL, gemeente, selectie van gemeentes en RESregio. Als de gebruiker kan deze voorbeelden gebruiken door comments (aangeduid in de code met://) te verwijderen en te plaatsen.
 
 [[images/studiegebied.jpg]]
 
 ## Wat is het resultaat?
 Het resultaat van het knippen is dus een geknipt gebouwenbestand. Het model zal resultaten genereren rekening houdend met de gebouwen die binnen de grenzen van het studiegebied vallen. _Hierbij dient opgemerkt te worden dat enkel het gebouwenbestand wordt geknipt._ 
 
-Het model leest ook andere ruimtelijke data in, zoals bijvoorbeeld warmtebronnen. Warmtebronnen zijn gedefinieerd in WarmteBronnen.dms (GUI pad: `Invoer/RuimtelijkeData/Warmtebronnen`). Aan de hand van vormbestanden (.shp en .dbf bestanden) worden deze bronnen ingeladen. Echter, het model maakt geen ruimtelijke knip in deze bestanden. Met een gespecificeerd studiegebied wordt dus gerekent met warmtebronnen op nationale schaal. Het zou dus zo kunnen zijn dat je geknipte gebouwenbestand gebruik maakt van warmtebronnen buiten je studiegebied.
+Het model leest ook andere ruimtelijke data in, zoals bijvoorbeeld warmtebronnen. Warmtebronnen zijn gedefinieerd in WarmteBronnen.dms (GUI pad: `Invoer/RuimtelijkeData/Warmtebronnen`). Aan de hand van vormbestanden (.shp en .dbf bestanden) worden deze bronnen ingeladen. Echter, het model maakt geen ruimtelijke knip in deze bestanden. Met een gespecificeerd studiegebied wordt dus gerekend met warmtebronnen op nationale schaal. Het zou dus zo kunnen zijn dat je geknipte gebouwenbestand gebruik maakt van warmtebronnen buiten je studiegebied.
 
 Indien je overige ruimtelijke data wilt aanpassen, zoals de warmtebronnen, moeten de vormbestand (.shp en .dbf bestanden) aangepast worden. Dit kan je doen met een GIS-programma. Voor een volledig overzicht van alle ruimtelijke data die de modelleur mogelijk zelf wil aanpassen zie het volgende GUI pad: `Invoer/RuimtelijkeData`.
