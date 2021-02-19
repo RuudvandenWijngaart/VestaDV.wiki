@@ -21,12 +21,15 @@ Er is een grote diversiteit aan instellingen mogelijk binnen dit bestand, welke 
 Middels de parameter Planregio kan ingesteld worden op welk geografisch niveau de rentabiliteit van gebiedopties worden doorgerekend en hoe de hoofd outputindicatoren (zie[[container Resultaten| C.10 Resultaten]]) worden gepresenteerd. Het is mogelijk het het rekeniveau voor gebiedsopties en presentatieniveau aan te passen. Er worden op dit moment twee verschillende ruimtelijke niveaus onderscheiden om mee te rekenen: buurt en gemeente. Hierbij worden de CBS-buurtenindeling en CBS-gemeentenindeling aangehouden. Standaard rekent het model op buurtniveau.
 
 **Parameter HasStartingArcSet**
+
 Met deze parameter kan ingesteld worden of huidig bestaande warmtenetten wel of niet worden meegenomen in de doorrekening. Dit is een 'bool' variabele, welke ingesteld kan worden met true of false. Indien deze waarde false is, betekent dit dat het model er van uitgaat dat er geen huidige bestaande warmtenetten aanwezig zijn in Nederland.
 
 **Attribute BS_isActive**
+
 Met deze atribute kan ingesteld worden welke type bebouwing meegenomen wordt in de doorrekening; woningen, utiliteit en glastuibouw. Dit is een 'bool' variabele, welke ingesteld kan worden met true of false. Door true of false in te stellen op de relatieve posities van de bebouwing kan keuzes gemaakt worden in de doorrekening van de type bebouwing.
 
 **Parameter BC_doNieuwbouw**
+
 Met deze parameter kan ingesteld worden of nieuwbouw wordt meegenomen in de doorrekening. Dit is een 'bool' variabele, welke ingesteld kan worden met true of false. Indien deze waarde false is, betekent dit dat het model er van uitgaat dat er geen nieuwbouw plaatsvind in Nederland voor de zichtjaren.
 
 **Container Rapportage**
@@ -106,7 +109,7 @@ Wanneer een gebouwoptie of gebiedoptie wordt toegepast, hangt af van de afweging
 
 **Container GebouwOpties**
 
-De gebouwopties die worden meegenomen met de rentabiliteitsafweging kunnen per type bebouwing worden gedefinieerd; Bestaande of nieuwbouw woningen, utiliteit en glastuinbouw. Hiervoor gebruikt je de 'container GebouwOpties'. Per type bebouwing kan ingesteld worden welke arrangementen van gebouwopties worden meegenomen in de afweging. Een arrangement bestaat uit schillabel sprong en/of installatie. Met 'Criteria/Aways en Never' kan ingesteld worden welke arrangement in overweging wordt genomen. Indien de gebruiker zelf arrangementen wilt maken of aanpassen dien de gebruiker aanpassingen door te voeren in de map `%ProjDir%\installaties`. Het bestand GebouwOptie.csv worden de arrangementen gedefinieerd, bestaand uit een combinatie van een warmtetechniek en een schillabelsprong. In installatie.csv kunnen de eigenschappen van de installaties gedefinieerd worden, die onderdeel uitmaken van de arrangement in GebouwOptie.csv. In Performance.csv kunnen de prestatie eigenschappen van de installatie in combinatie met verschillende schillabels gedefinieerd worden. [Binnenkort komt er een Usecase beschikbaar die ingaat op arrangementen van gebouwopties].
+De gebouwopties die worden meegenomen met de rentabiliteitsafweging kunnen per type bebouwing worden gedefinieerd; Bestaande of nieuwbouw woningen, utiliteit en glastuinbouw. Hiervoor gebruikt je de 'container GebouwOpties'. Per type bebouwing kan ingesteld worden welke arrangementen van gebouwopties worden meegenomen in de afweging. Een arrangement bestaat uit schillabel sprong en/of installatie. Met 'Criteria/Aways en Never' kan ingesteld worden welke arrangement in overweging wordt genomen. Indien de gebruiker zelf arrangementen wilt maken of aanpassen dient de gebruiker aanpassingen door te voeren in de map `%ProjDir%\installaties`. Het bestand GebouwOptie.csv worden de arrangementen gedefinieerd, bestaand uit een combinatie van een warmtetechniek en een schillabelsprong. In installatie.csv kunnen de eigenschappen van de installaties gedefinieerd worden, die onderdeel uitmaken van de arrangement in GebouwOptie.csv. In Performance.csv kunnen de prestatie eigenschappen van de installatie in combinatie met verschillende schillabels gedefinieerd worden. [Binnenkort komt er een Usecase beschikbaar die ingaat op arrangementen van gebouwopties].
 
 **Container GebiedOpties**
 
