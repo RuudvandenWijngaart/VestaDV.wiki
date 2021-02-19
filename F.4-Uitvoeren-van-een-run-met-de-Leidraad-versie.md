@@ -5,7 +5,7 @@ In onderdeel D van deze Wiki is de bediening van de default-versie van Vesta MAI
 
 Echter, in de Startanalyse dienen de sub-strategieën met elkaar vergeleken te worden om uiteindelijk inzicht te krijgen in de strategie met de laagste nationale kosten. Voor de vergelijking vn zijn complete sets resultaten van al deze sub-scenario’s vereist. Dit gaat niet efficiënt met de GUI, omdat de GUI slechts één sub-strategie (middels een runfile per sub-strategie) per keer kan inladen. Dit zou betekenen dat de gebruiker handmatige alle sub-strategie moet inladen en de resultaten er van moet berekenen. Het produceren van de sets resultaten van alle sub-strategieën kan veel efficiënter berekent worden via batch-procedures. De batchprocedure berekent met 'één druk op de knop' alle sets resultaten van de sub-strategieën door en maakt tevens een vergelijking tussen de strategieën op basis van de laagste nationale kosten. De benodigde handelingen worden hieronder in het stappenplan beschreven. 
 
-_Tip: `%ProjDir%\Technische_toelichting_VestaLeidraadOktober2019.pdf` biedt een overzicht van hoe de verschillende run- en batchfiles aan elkaar gerelateerd zijn._
+_Tip: `%ProjDir%\Technische_toelichting_Startanalyse_aardgasvrije_buurten_2020.pdf` biedt een overzicht van hoe de verschillende run- en batchfiles aan elkaar gerelateerd zijn._
 
 ## Stappenplan
 De volgende stappen dienen doorlopen te worden:
