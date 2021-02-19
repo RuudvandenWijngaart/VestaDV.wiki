@@ -1,8 +1,8 @@
-* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van je modelruninstellingen. Met deze modelruninstellingen kan de gebruiker als het ware zelf een scenario ontwerpen. In het onderdeel [[D.1 Doorrekening van een run]] wordt nader context gegeven bij het concept van een modelrun.
+* **Beschrijving:** In deze container zijn een groot aantal 'standaardinstellingen' verzameld welke deel uitmaken van je modelruninstellingen. Met deze modelruninstellingen kan de gebruiker als het ware zelf een scenario ontwerpen. In het [[onderdeelD.1|D.1 Doorrekening van een run]] wordt nader context gegeven bij het concept van een modelrun.
 
 * **Locatie:** `/Invoer/DefaultInstellingen`
 
-* **Hoe werkt het?**  De Defaultinstellingen kunnen onderverdeeld worden in **Basis-** en **Toekomst-** (ook wel Rekenstap genoemd) instellingen. Deze instellingen bepalen hoe de modelparameters er in het startjaar uitziet en hoe zij zich ontwikkellen in de toekomst. De instellingen kunnen door de gebruiker aangepast worden.
+* **Hoe werkt het?**  De Defaultinstellingen kunnen onderverdeeld worden in **Basis-** en **Toekomst-** (ook wel Rekenstap genoemd) instellingen. Deze instellingen bepalen hoe de modelparameters er in het startjaar uitziet en hoe zij zich ontwikkelen in de toekomst. De instellingen kunnen door de gebruiker aangepast worden.
 
 ## De basisinstellingen
 
@@ -18,7 +18,7 @@ Er is een grote diversiteit aan instellingen mogelijk binnen dit bestand, welke 
 
 **Parameter PlanRegio** 
 
-Middels de parameter Planregio kan ingesteld worden op welk geografisch niveau de rentabiliteit van gebiedopties worden doorgereken en hoe de hoofd outputindicatoren (zie[[container Resultaten| C.10 Resultaten]]) worden gepresenteerd. Het is mogelijk het het rekeniveau voor gebiedsopties en presentatieniveau aan te passen. Er worden op dit moment twee verschillende ruimtelijke niveaus onderscheiden om mee te rekenen: buurt en gemeente. Hierbij worden de CBS-buurtenindeling en CBS-gemeentenindeling aangehouden. Standaard rekent het model op buurtniveau.
+Middels de parameter Planregio kan ingesteld worden op welk geografisch niveau de rentabiliteit van gebiedopties worden doorgerekend en hoe de hoofd outputindicatoren (zie[[container Resultaten| C.10 Resultaten]]) worden gepresenteerd. Het is mogelijk het het rekeniveau voor gebiedsopties en presentatieniveau aan te passen. Er worden op dit moment twee verschillende ruimtelijke niveaus onderscheiden om mee te rekenen: buurt en gemeente. Hierbij worden de CBS-buurtenindeling en CBS-gemeentenindeling aangehouden. Standaard rekent het model op buurtniveau.
 
 **Parameter HasStartingArcSet**
 Met deze parameter kan ingesteld worden of huidig bestaande warmtenetten wel of niet worden meegenomen in de doorrekening. Dit is een 'bool' variabele, welke ingesteld kan worden met true of false. Indien deze waarde false is, betekent dit dat het model er van uitgaat dat er geen huidige bestaande warmtenetten aanwezig zijn in Nederland.
@@ -27,7 +27,7 @@ Met deze parameter kan ingesteld worden of huidig bestaande warmtenetten wel of 
 Met deze atribute kan ingesteld worden welke type bebouwing meegenomen wordt in de doorrekening; woningen, utiliteit en glastuibouw. Dit is een 'bool' variabele, welke ingesteld kan worden met true of false. Door true of false in te stellen op de relatieve posities van de bebouwing kan keuzes gemaakt worden in de doorrekening van de type bebouwing.
 
 **Parameter BC_doNieuwbouw**
-Met deze parameter kan ingesteld worden of nieuwbouw wordt meegenomen in de doorrekeing. Dit is een 'bool' variabele, welke ingesteld kan worden met true of false. Indien deze waarde false is, betekent dit dat het model er van uitgaat dat er geen nieuwbouw plaatsvind in Nederland voor de zichtjaren.
+Met deze parameter kan ingesteld worden of nieuwbouw wordt meegenomen in de doorrekening. Dit is een 'bool' variabele, welke ingesteld kan worden met true of false. Indien deze waarde false is, betekent dit dat het model er van uitgaat dat er geen nieuwbouw plaatsvind in Nederland voor de zichtjaren.
 
 **Container Rapportage**
 
@@ -51,11 +51,11 @@ In het Vesta MAIS model kan gerekend worden met investeringssubsidies voor versc
 
 Door middel van het aanpassen van de factor achter deze verschillende onderdelen is het mogelijk om een percentage voor de investeringssubsidie in te vullen. Hierbij is 0.1 een investeringssubsidie van 10% van de investeringskosten voor het desbetreffende onderdeel.
 
-Naast de boven beschreven componenten is ook nog de instelling ‘R_SplitIncentiveFactor’ opgenomen voor het verbruik en vastecht. Dit omvat het aandeel van de vermeden verbruiks- of vastrechtkosten dat de gebouweigenaar krijgt in plaats van de gebruiker in het geval van een investering in energiebesparing of lokale opwekking. Om de investering terug te verdienen ontvangt de gebouweigenaar (de investeerder) een gedeelte van de uitgespaarde energiekosten over de rest van de levensduur van de maatregel. Standaard staat dit op 80%, wat betekent dat 80% van de uitgespaarde energiekosten naar de gebouweigenaar (bijv. verhuurder) gaat en 20% van de uitgespaarde energiekosten komen ten goede aan de gebruiker (bijv. huurder).
+Naast de boven beschreven componenten is ook nog de instelling ‘R_SplitIncentiveFactor’ opgenomen voor het verbruik en vastrecht. Dit omvat het aandeel van de vermeden verbruiks- of vastrechtkosten dat de gebouweigenaar krijgt in plaats van de gebruiker in het geval van een investering in energiebesparing of lokale opwekking. Om de investering terug te verdienen ontvangt de gebouweigenaar (de investeerder) een gedeelte van de uitgespaarde energiekosten over de rest van de levensduur van de maatregel. Standaard staat dit op 80%, wat betekent dat 80% van de uitgespaarde energiekosten naar de gebouweigenaar (bijv. verhuurder) gaat en 20% van de uitgespaarde energiekosten komen ten goede aan de gebruiker (bijv. huurder).
  
 **Container SDE**
 
-Middels de container SDE kan in het model exploitatiesubidies worden ingevoerd. Hierbij gaat het dus om een subsidie op de hoeveelheid GJ geleverde duurzame energie. Hierbij kan er onderscheid worden gemaakt naar de verschillende gebiedsopties die warmte zouden kunnen leveren. De SDE subsidie voor waterstof, lage-temperatuur warmtenetten en WKO wordt opgegeven bij de parameters ‘SDE_H2’, ‘SDE_LT’ en ‘SDE_WKO’. De SDE subsidie voor de overige gebiedsopties wordt bepaald in de parameter ‘SDE’, waarbij het  mogelijk is om de subsidie te variëren per type warmtebronnen. 
+Middels de container SDE kan in het model exploitatiesubsidies worden ingevoerd. Hierbij gaat het dus om een subsidie op de hoeveelheid GJ geleverde duurzame energie. Hierbij kan er onderscheid worden gemaakt naar de verschillende gebiedsopties die warmte zouden kunnen leveren. De SDE subsidie voor waterstof, lage-temperatuur warmtenetten en WKO wordt opgegeven bij de parameters ‘SDE_H2’, ‘SDE_LT’ en ‘SDE_WKO’. De SDE subsidie voor de overige gebiedsopties wordt bepaald in de parameter ‘SDE’, waarbij het  mogelijk is om de subsidie te variëren per type warmtebronnen. 
 
 **Container RuimtelijkeVraag**
 
@@ -67,7 +67,7 @@ Binnen Vesta MAIS is het mogelijk om verschillende gebouwgebonden-installaties m
  
 **Container Gebouwopties**
 
-In dit onderdeel worden de instellingen voor de gebouwopties beschreven. Gebouwopties omvatten veranderingen aan het gebouw ten behoeve van de warmtetransitie, zoals sprongen in schillabels en het plaatsen van elektrische warmtepompen. per type bebouwing kan de gebouwopties ingesteld worden (zie hiervoor o.a. de containers BestaandeWoning en BestaandeUtil). In het basis bestand, oftewel de instellingen voor het startjaar, wordt standaard de HR en VR-ketels op aardgas ingesteld zonder isolatie voor de verschillende typen bebouwing. In het startjaar wordt de begin situatie ingelezen en dus nog niet gerekend aan de verduurzaming van de gebouwde omgeving. Echter, mocht de gebruiker daar behoefte aan hebben dan kan hier de uitgangspositie voor de gebouwopties aangepast. Voor de meeste gebruikers is het interessanter om een aanpassing te maken in de gebouwpties voor zichtjaren. zie hiervoor het bestand Rekenstap.dms en de sectie Rekenstap hieronder. Daar gaan we ook nader in op de verandering van van de gebouwopties.
+In dit onderdeel worden de instellingen voor de gebouwopties beschreven. Gebouwopties omvatten veranderingen aan het gebouw ten behoeve van de warmtetransitie, zoals sprongen in schillabels en het plaatsen van elektrische warmtepompen. per type bebouwing kan de gebouwopties ingesteld worden (zie hiervoor o.a. de containers BestaandeWoning en BestaandeUtil). In het basis bestand, oftewel de instellingen voor het startjaar, wordt standaard de HR en VR-ketels op aardgas ingesteld zonder isolatie voor de verschillende typen bebouwing. In het startjaar wordt de begin situatie ingelezen en dus nog niet gerekend aan de verduurzaming van de gebouwde omgeving. Echter, mocht de gebruiker daar behoefte aan hebben dan kan hier de uitgangspositie voor de gebouwopties aangepast. Voor de meeste gebruikers is het interessanter om een aanpassing te maken in de gebouwopties voor zichtjaren, zie hiervoor het bestand Rekenstap.dms en de sectie Rekenstap hieronder. Daar gaan we ook nader in op de verandering van van de gebouwopties.
 
 **Container Kosten** (kostenontwikkelingen en leercurves)
 
@@ -98,7 +98,7 @@ De rekenstapinstellingen representeren de toekomstinstellingen komend ná het st
 
 De toekomstige instellingen geven aan waar de modelleur wilt afwijken van de basisinstellingen zoals deze zijn opgesteld voor het startjaar. Hierbij geldt het principe dat wanneer er niks wordt opgegeven in Rekenstap.dms er uit wordt gegaan van de instellingen in Basis.dms. Alle beschreven instelling onder het kopje 'Basis' kunnen dus middels het 'Rekenstap' bestand aangepast worden voor toekomstige zichtjaren. Standaard zijn er twee aanpassingen ten opzichte van de basis instellingen al gedefinieerd door PBL, namelijk de instellingen voor gebouwopties en gebiedsopties. Deze worden hieronder toegelicht. 
 
-Het is mogelijk om per toekomstige zichtjaar te differentiëren in de toekomstige instellingen middels verschillende stappen. Standaard is er 1 stap aangemaakt die de instellingen van de toekomstige jaren (2025, 2030, 2035, 2040, 2045 en 2050) kunnen veranderen. De gebruiker kan ook zelf zelf meer van deze stappen aanmaken om te variëren in de instellingen. Met meerdere stappen kan de gebruiker specifieke toekomstigeinstellingen koppelen aan een bepaald zichtjaar, _bijvoorbeeld stap 1 met beleidsveranderingen in 2025, stap 2 met nieuwe gebouw- en gebiedsopties in 2030 en stap 3 met nieuwe beleidsveranderingen in 2050_. De stappen in toekomstige zichtjaren werken met een overervingsstructuur, deze wordt verder toegelicht in de [[runfile|D.1 Doorrekening van een run]].
+Het is mogelijk om per toekomstige zichtjaar te differentiëren in de toekomstige instellingen middels verschillende stappen. Standaard is er 1 stap aangemaakt die de instellingen van de toekomstige jaren (2025, 2030, 2035, 2040, 2045 en 2050) kunnen veranderen. De gebruiker kan ook zelf zelf meer van deze stappen aanmaken om te variëren in de instellingen. Met meerdere stappen kan de gebruiker specifieke toekomstige instellingen koppelen aan een bepaald zichtjaar, _bijvoorbeeld stap 1 met beleidsveranderingen in 2025, stap 2 met nieuwe gebouw- en gebiedsopties in 2030 en stap 3 met nieuwe beleidsveranderingen in 2050_. De stappen in toekomstige zichtjaren werken met een overervingsstructuur, deze wordt verder toegelicht in de [[runfile|D.1 Doorrekening van een run]].
 
 **Parameter KiesMaatschappelijk**
 
@@ -106,7 +106,7 @@ Wanneer een gebouwoptie of gebiedoptie wordt toegepast, hangt af van de afweging
 
 **Container GebouwOpties**
 
-De gebouwopties die worden meegenomen met de rentabiliteitsafweging kunnen per type bebouwing worden gedefinieerd; Bestaande of nieuwbouw woningen, utiliteit en glastuinbouw. Hiervoor gebruikt je de 'container GebouwOpties'. Per type bebouwing kan ingesteld worden welke arrangementen van gebouwopties worden meegenomen in de afweging. Een arrangement bestaat uit schillabel sprong en/of installatie. Met 'Criteria/Aways en Never' kan ingesteld worden welke arrangement in overweging wordt genomen. Indien de gebruiker zelf arrangementen wilt maken of aanpassen dien de gebruiker aanpassingen door te voeren in de map `%ProjDir%\installaties`. Voor meer informatie over het aanpassen van arrangementen zie [[[binnenkort beschikbaar]]].
+De gebouwopties die worden meegenomen met de rentabiliteitsafweging kunnen per type bebouwing worden gedefinieerd; Bestaande of nieuwbouw woningen, utiliteit en glastuinbouw. Hiervoor gebruikt je de 'container GebouwOpties'. Per type bebouwing kan ingesteld worden welke arrangementen van gebouwopties worden meegenomen in de afweging. Een arrangement bestaat uit schillabel sprong en/of installatie. Met 'Criteria/Aways en Never' kan ingesteld worden welke arrangement in overweging wordt genomen. Indien de gebruiker zelf arrangementen wilt maken of aanpassen dien de gebruiker aanpassingen door te voeren in de map `%ProjDir%\installaties`. Het bestand GebouwOptie.csv worden de arrangementen gedefinieerd, bestaand uit een combinatie van een warmtetechniek en een schillabelsprong. In installatie.csv kunnen de eigenschappen van de installaties gedefinieerd worden, die onderdeel uitmaken van de arrangement in GebouwOptie.csv. In Performance.csv kunnen de prestatie eigenschappen van de installatie in combinatie met verschillende schillabels gedefinieerd worden. [Binnenkort komt er een Usecase beschikbaar die ingaat op arrangementen van gebouwopties].
 
 **Container GebiedOpties**
 
