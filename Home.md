@@ -29,4 +29,4 @@ Wij wensen u een interessante onderzoeksreis met Vesta MAIS!
 *Het Vesta MAIS team*
 
 ## Versiebeheer
-De laatste default versie van het Vesta MAIS-model is versie 'OS5' (februari 2021). De laatste Startanalyse versie van het Vesta MAIS-model is versie '2020' (september 2020). De wijzigingen ten opzichte van eerdere versies staan in de 'Release notes' in de 'doc' folder van het model. Het is ook mogelijk om nog oudere versies van het model te gebruiken. In Github ga je naar _code_ pagina, selecteer vervolgens de _branch_ van het model die je wilt hebben en navigeer via _commits_ naar de gewenste modelversie (zoeken over de tijd).
+De laatste default versie van het Vesta MAIS-model is versie '5.0' (februari 2021). De laatste Startanalyse versie van het Vesta MAIS-model is versie '2020' (september 2020). De wijzigingen ten opzichte van eerdere versies staan in de 'Release notes' in de 'doc' folder van het model. Het is ook mogelijk om nog oudere versies van het model te gebruiken. In Github ga je naar de _code_ pagina, selecteer vervolgens de _branch_ van het model die je wilt hebben en navigeer via _commits_ naar de gewenste modelversie (zoeken over de tijd).
