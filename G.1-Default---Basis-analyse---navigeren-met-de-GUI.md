@@ -24,7 +24,7 @@ Hieronder worden de resultaten (antwoorden van de opdrachten) gepresenteerd. De 
 * Binnen de geothermie TussenResultaten staan drie variabelen die opelkaar lijken qua naam. Deze drie variabelen kunnen mogelijk onze gewenste resultaten presenteren. Echter, welke van deze drie moeten wij hebben? Kijk in de code (schakelen van GUI naar Crimson Editor) om te zien hoe de drie variabelen berekend worden, om vervolgens de juiste variabele te selecteren.
 
 **Locatie**: 
-* `Referentie/Tussenresultaten/R3_2040/GebiedsAllocatie/GeoThermie/GebruikOptie`
+* `Referentie/Tussenresultaten/R4_2040/GebiedsAllocatie/GeoThermie/GebruikOptie`
 
 ### Utiliteitsgebouwen
 **Eindbeeld**:
