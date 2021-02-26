@@ -57,6 +57,6 @@ Nu hebben we ingesteld dat de aangemaakte runfile genaamd 'NewRun' gebruikt maak
 
 - `"%exe_path%" /L"%log_dir%\NewRun.txt"  "%prj_dir%\Runs\NewRun.dms" /Resultaten/Exports/GenerateAllIndicatoren`
 
-Sla de wijzingen op._Let op, om een batchrun uit te voeren, dient de gebruiker de batchrun juist in te stellen. Zie hiervoor [[onderdeel D.3 | D.3 Resultaten genereren met batch procedure]]._
+Sla de wijzingen op. _Let op, om een batchrun uit te voeren, dient de gebruiker de batchrun juist in te stellen. Zie hiervoor [[onderdeel D.3 | D.3 Resultaten genereren met batch procedure]]._
 
 2. Dubbelklik nu op Batch_referentie.bat (locatie: `%PD\Runs\batch_referentie.bat`). Het model gaat nu zowel je zelfgemaakte, als de standaard referentie run doorrekenen.
