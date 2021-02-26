@@ -1,15 +1,13 @@
-_Nota bene: Op dit moment wordt de Vesta MAIS Wiki ge-update. De Vesta MAIS Wiki beschrijft op dit moment Vesta MAIS versie 4.0. Met de aanstaande lancering van Vesta MAIS versie 5.0 (gepland voor oktober 2020) worden de Wiki pagina's allen opnieuw onder de loep genomen. Daarnaast is op 24 september de Startanalyse 2020 versie van het Vesta MAIS model gelanceerd. Meer informatie hierover vind u in [[onderdeel F|F)-Vesta-MAIS-in-de-Leidraad]]._
-
 In dit onderdeel worden verschillende usecases behandeld. De usecases zijn bedoelt als oefening, zodat de gebruiker in aanraking komt met zowel de basis als geavanceerde handelingen om het model te besturen. Tevens geven de usecases de gebruiker een indruk van de verschillende doeleinden waar het model voor gebruikt kan worden.
 
 **Bij deze usecases is gebruik gemaakt van de volgende software versies:**
-* Model: _Vesta MAIS 4.0 (Dec 5, 2019), tag: [8a231da](https://github.com/RuudvandenWijngaart/VestaDV/commit/8a231da87f4582f1d43ca479b5024a76fc88231f)_
-* SourceData: _versie 40 (Nov 1, 2019)_
-* GeoDMS GUI: _versie 7.202 (Okt 21, 2019)_
+* Model: _Vesta MAIS 5.0 (Feb, 2021)_
+* SourceData: _versie 40 (Sep, 2020)_
+* GeoDMS GUI: _versie 7.238 (DecOkt 21, 2020)_
 
 **Onderdeel F is als volgt opgebouwd:**
 
-Onderdelen G1 t/m G3 bevatten usecases voor specifiek de 'default versie' van Vesta MAIS. Deze usecases zijn ook toepasbaar op de 'Leidraad versie', echter de antwoorden en doorlopen stappen kunnen afwijken t.o.v. de 'default versie'.
+Onderdelen G1 t/m G3 bevatten usecases voor specifiek de 'default versie' van Vesta MAIS. Deze usecases zijn ook toepasbaar op de 'Leidraad versie', echter de antwoorden en de stappen om tot de antwoorden te komen kunnen afwijken t.o.v. de 'default versie'.
 
 * Op pagina [[ G.1 Default - Basis analyse - navigeren met de GUI]] wordt een opdracht gepresenteerd die een beginnende gebruiker kan uitvoeren. Op deze manier leert de gebruiker hoe op een makkelijke en snelle manier met de GUI specifieke resultaten gepresenteerd kan worden.
 * Op pagina [[ G.2 Default - Geavanceerde analyse I - aanpassen van energieprijzen]] wordt een opdracht gepresenteerd op het niveau van een geavanceerde gebruiker. Met deze opdracht leert de gebruiker hoe de energieprijzen veranderd kan worden om deze vervolgens door te rekenen.
