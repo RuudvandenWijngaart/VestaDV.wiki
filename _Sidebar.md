@@ -67,7 +67,7 @@
 * [[G.1 Default - Basis analyse - navigeren met de GUI]]
 * [[G.2 Default - Geavanceerde analyse I - aanpassen van energieprijzen]]
 * [[G.3 Default - Geavanceerde analyse II - definiëren van runs en rekenstappen]]
-* [[G.3 Default - Geavanceerde analyse III - aanpassen en aanmaken gebouwopties]]
+* [[G.4 Default - Geavanceerde analyse III - aanpassen en aanmaken gebouwopties]]
 * [[G.5 Leidraad - Basis analyse - aanpassen aannames]]
 * [[G.6 Leidraad - Geavanceerde analyse - verrijken modeldata]]
 
