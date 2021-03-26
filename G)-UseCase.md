@@ -1,18 +1,19 @@
 In dit onderdeel worden verschillende usecases behandeld. De usecases zijn bedoelt als oefening, zodat de gebruiker in aanraking komt met zowel de basis als geavanceerde handelingen om het model te besturen. Tevens geven de usecases de gebruiker een indruk van de verschillende doeleinden waar het model voor gebruikt kan worden.
 
 **Bij deze usecases is gebruik gemaakt van de volgende software versies:**
-* Model: _Vesta MAIS 5.0 (Feb, 2021)_
+* Model: _Vesta MAIS 5.0 (Mar, 2021)_
 * SourceData: _versie 40 (Sep, 2020)_
-* GeoDMS GUI: _versie 7.238 (DecOkt 21, 2020)_
+* GeoDMS GUI: _versie 7.206 (Dec 21, 2020)_
 
 **Onderdeel F is als volgt opgebouwd:**
 
-Onderdelen G1 t/m G3 bevatten usecases voor specifiek de default-versie van Vesta MAIS. Deze usecases zijn ook toepasbaar op de Leidraad-versie, echter de antwoorden en de stappen om tot de antwoorden te komen kunnen afwijken t.o.v. de default-versie.
+Onderdelen G1 t/m G4 bevatten usecases voor specifiek de default-versie van Vesta MAIS. Deze usecases zijn ook toepasbaar op de Leidraad-versie, echter de antwoorden en de stappen om tot de antwoorden te komen kunnen afwijken t.o.v. de default-versie.
 
 * Op pagina [[ G.1 Default - Basis analyse - navigeren met de GUI]] wordt een opdracht gepresenteerd die een beginnende gebruiker kan uitvoeren. Op deze manier leert de gebruiker hoe op een makkelijke en snelle manier met de GUI specifieke resultaten gepresenteerd kan worden.
 * Op pagina [[ G.2 Default - Geavanceerde analyse I - aanpassen van energieprijzen]] wordt een opdracht gepresenteerd op het niveau van een geavanceerde gebruiker. Met deze opdracht leert de gebruiker hoe de energieprijzen veranderd kan worden om deze vervolgens door te rekenen.
-* Op pagina [[ G.3 Default - Geavanceerde analyse II - definiëren van runs en rekenstappen]] wordt wederom een opdracht gepresenteerd op het niveau van een geavanceerde gebruiker. Met deze opdracht leert de gebruiker hoe verschillende runs, met afwijkende toekomstscenario's kan worden gedefinieerd. Hierdoor krijgt de gebruiker een indruk van de werking van de 'overerving' structuur in Vesta MAIS. Vervolgens dient de gebruiker de runs door te rekenen.
+* Op pagina [[ G.3 Default - Geavanceerde analyse II - definiëren van runs en rekenstappen]] wordt nog een opdracht gepresenteerd op het niveau van een geavanceerde gebruiker. Met deze opdracht leert de gebruiker hoe verschillende runs, met afwijkende toekomstscenario's kan worden gedefinieerd. Hierdoor krijgt de gebruiker een indruk van de werking van de 'overerving' structuur in Vesta MAIS. Vervolgens dient de gebruiker de runs door te rekenen.
+* Op pagina [[ G.4 Default - Geavanceerde analyse III - aanpassen en aanmaken gebouwopties]] wordt wederom een opdracht gepresenteerd op het niveau van een geavanceerde gebruiker. Met deze opdracht leert de gebruiker hoe gebouwopties bewerkt kunnen worden die het model in overweging neemt bij de rentabiliteitsafweging.
 
-Onderdelen G4 t/m G5 bevatten usecases voor specifiek de 'Leidraad-versie' van Vesta MAIS.
-* Op pagina [[ G.4 Leidraad - Basis analyse - aanpassen aannames]] wordt een opdracht gepresenteerd die een beginnende gebruiker kan uitvoeren met de Leidraad-versie model. Op deze manier leert de gebruiker hoe op een makkelijke en snelle manier met de GUI specifieke aannames in de Startanalyse aangepast kan worden.
-* Op pagina [[ G.5 Leidraad - Geavanceerde analyse - verrijken modeldata]] wordt een opdracht gepresenteerd die een geavanceerde gebruiker kan uitvoeren met de Leidraad-versie model. Hier leert de gebruiker hoe bepaalde invoer data verrijkt kan worden met lokale inzichten en kengetallen.
+Onderdelen G5 t/m G6 bevatten usecases voor specifiek de 'Leidraad-versie' van Vesta MAIS.
+* Op pagina [[ G.5 Leidraad - Basis analyse - aanpassen aannames]] wordt een opdracht gepresenteerd die een beginnende gebruiker kan uitvoeren met de Leidraad-versie model. Op deze manier leert de gebruiker hoe op een makkelijke en snelle manier met de GUI specifieke aannames in de Startanalyse aangepast kan worden.
+* Op pagina [[ G.6 Leidraad - Geavanceerde analyse - verrijken modeldata]] wordt een opdracht gepresenteerd die een geavanceerde gebruiker kan uitvoeren met de Leidraad-versie model. Hier leert de gebruiker hoe bepaalde invoer data verrijkt kan worden met lokale inzichten en kengetallen.
