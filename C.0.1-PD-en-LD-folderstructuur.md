@@ -29,7 +29,7 @@ De PD folder met de modeldata bestaat uit de volgende mappen:
 11. **Runs**: De run-specifieke instellingen worden vastgesteld in eigen .dms bestanden. Met deze runs kan de gebruiker zelf scenario's ontwerpen en doorrekenen. Een run wordt vastgesteld op basis van drie verschillende bestanden, namelijk:
    * Runfile, bijvoorbeeld "Referentie.dms"
    * De basisinstellingen voor het startjaar, te vinden in "Basis.dms" in de map 'DefaultSettings'
-   * De basisinstellingen voor toekomstige jaren, te vinden in "Toekomst.dms" in de map 'DefaultSettings'.
+   * De toekomstige instellingen voor zichtjaren, te vinden in "Rekenstap.dms" in de map 'DefaultSettings'.
 
 ## LocalData Directory
 Bij Vesta MAIS doorrekeningen wordt een aanzienlijke hoeveelheid data gegenereerd (tot tientallen GB), een groot deel van deze data is tijdelijk. Hiervoor heeft Vesta MAIS een folder nodig om de tussenresultaten en eindresultaten op te slaan. Dat is de LD (Local Data) map. In de code van Vesta MAIS en de Grafische User Interface (GUI) wordt de folder aangeroepen als `%LocalDataDir%`. _Wanneer de gebruiker precies dezelfde installatie instructies gevolgd heeft als in onderdeel [[B.1 Installeren]] wordt met `%LocalDataDir%` dus het volgende pad aangeroepen op je computer: `C:\Vesta\LD\VestaDV-[versienummer]\`._
