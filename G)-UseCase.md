@@ -2,8 +2,8 @@ In dit onderdeel worden verschillende usecases behandeld. De usecases zijn bedoe
 
 **Bij deze usecases is gebruik gemaakt van de volgende software versies:**
 * Model: _Vesta MAIS 5.0 (Mar, 2021)_
-* SourceData: _versie 40 (Sep, 2020)_
-* GeoDMS GUI: _versie 7.206 (Dec 21, 2020)_
+* SourceData: _versie 50 (Mar, 2021)_
+* GeoDMS GUI: _versie 7.206 (Dec, 2019)_
 
 **Onderdeel F is als volgt opgebouwd:**
 
