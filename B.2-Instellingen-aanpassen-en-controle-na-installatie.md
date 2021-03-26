@@ -7,7 +7,7 @@ De onderstaande afbeeldingen laten de stappen zien die doorlopen dienen te worde
     
 [[images/setup_config_geodms7202.jpg]]
 
-* Browse in de window naar het bestand "Referentie.dms", dit is te vinden onder `C:\Vesta\PD\VestaDV-[versienummer]\Runs` (indien gekozen is voor de geadviseerde padnamen bij installatie). Door deze file te selecteren open we het model met 'refentiewaarden'.
+* Browse in de window naar het bestand 'Referentie.dms', dit is te vinden onder `C:\Vesta\PD\VestaDV-[versienummer]\Runs` (indien gekozen is voor de geadviseerde padnamen bij installatie). Door deze file te selecteren open we het model met 'refentiewaarden'.
   
 * Er verschijnt nu een zogenaamde containerstuctuur in de linkerzijde van de GUI. Kies vervolgens voor de menu-optie 'Tools' en vervolgens in het uitklapmenu voor 'Options'.
    
