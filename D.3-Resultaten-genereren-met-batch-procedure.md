@@ -7,7 +7,7 @@ In de map 'Runs' (locatie: `%ProjDir%\Runs\`) worden verschillende soorten runs 
 
 Hiervoor moeten een aantal stappen worden doorlopen:
 
-**1.** Stel de juiste paden in voor de batch-procedure: Open `%ProjDir%\Runs\path\set.bat` met een tekstverwerker (bijvoorbeeld Notepad of Crimson editor) en stel in de bovenste regels jouw machine specifieke paden in. Bij `prj_dir` moet verwezen worden naar je `%ProjDir% `(bijvoorbeeld `C:\Vesta\PD\VestaDV-[versienummer]`), bij `log_dir` moet verwezen worden naar de map waar jij je logbestanden wilt opslaan (bijvoorbeeld `C:\Vesta\LD\Logfiles`) en `exe_dir` moet verwijzen naar de locatie van je GeoDMS versie (bijvoorbeeld `C:\Program Files\ObjectVision\GeoDms7238`). Sla je wijzigingen op.
+**1.** Stel de juiste paden in voor de batch-procedure: Open `%ProjDir%\Runs\path\set.bat` met een tekstverwerker (bijvoorbeeld Notepad of Crimson editor) en stel in de bovenste regels jouw machine specifieke paden in. Bij `prj_dir` moet verwezen worden naar je `%ProjDir% `(bijvoorbeeld `C:\Vesta\PD\VestaDV-[versienummer]`), bij `log_dir` moet verwezen worden naar de map waar jij je logbestanden wilt opslaan (bijvoorbeeld `C:\Vesta\LD\Logfiles`) en `exe_dir` moet verwijzen naar de locatie van je GeoDMS versie (bijvoorbeeld `C:\Program Files\ObjectVision\GeoDms7206`). Sla je wijzigingen op.
 
 _N.b: Zorg ook ervoor dat in de GeoDMS GUI de paths van de LocalDataDir en SourceDataDir correct staan (in de GUI aan te passen via Tools/Options/General Settings). Indien je de installatie (zie [[onderdeel B.2 | B.2 Instellingen aanpassen en controle na installatie]] correct hebt uitgevoerd, dan staan deze paden al juist en is er geen verdere handeling nodig._
 
@@ -27,6 +27,6 @@ Wanneer het model klaar is met het berekenen van de 1e run, dan gaat deze verder
 
 Het eindresultaat van deze stap kunnen dus bijvoorbeeld 5 mappen met resultaten zijn (met de betreffende run-naam in `%LocalDataDir%\Runs\`). De 5 mappen staan voor de 5 samengestelde runs van de gebruiker.
 
-Bij het veelvuldig draaien van runs kan het handig zijn om enige kennis te bezitten van de functie en werking van de Local Data (LD) map en de CalcCache waarin (tussen)resultaten worden opgeslagen. Bij foutmeldingen in het MS-DOS scherm kan het soms noodzakelijk zijn de folders in deze Local Data map geheel te wissen. Voor meer info, zie de volgende [link](http://www.objectvision.nl/geodms/calccache-guide).
+Bij het veelvuldig draaien van runs kan het handig zijn om enige kennis te bezitten van de functie en werking van de Local Data (LD) map en de CalcCache waarin (tussen)resultaten worden opgeslagen. Bij foutmeldingen in het MS-DOS scherm kan het soms noodzakelijk zijn de folders in deze Local Data map geheel te wissen.
 
 Voor meer informatie over het gebruik van de GeoDmsRun.exe, zie de volgende [link](http://www.objectvision.nl/geodms/users-guide/geodms-run).
