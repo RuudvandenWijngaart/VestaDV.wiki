@@ -32,11 +32,10 @@ Hieronder worden de resultaten (antwoorden van de opdrachten) gepresenteerd. De 
 [[images/usecasebasis_uti.jpg]]
 
 **Hulpstappen**:
-* We zijn geïnteresseerd in de warmteopties voor _bestaande utiliteitsgebouwen_. Dit type resultaat staat in de TussenResultaten container.
-* Het model maakt onderscheidt in bebouwing aan de hand van de term _bebouwingscomponenten_.
-* Er zijn twee variabelen die op elkaar lijken en het gewenste resultaat presenteren, namelijk; WarmteAllocatie en WarmteOptie. Het verschil is dat de één visueel presenteert en de andere tekstueel.
+* We zijn geïnteresseerd in de warmteopties die _gealloceert_ worden aan bepaalde type gebouwen. Dit type resultaat staat in de TussenResultaten container.
+* Het model maakt onderscheidt in bebouwing aan de hand van de verschillende _bebouwingscomponenten_, waaronder bestaande utiliteitsbouw.
 
-Locatie: `Referentie/TussenResultaten/R2_2030/BebouwingsComponenten/BestaandeUtil/WarmteAllocatie`
+Locatie: `/TussenResultaten/R2_2030/AllocatieResultaten/BestaandeUtil/WarmteAllocatie`
 
 ### WKO
 **Eindbeeld**:
