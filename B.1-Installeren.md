@@ -54,7 +54,7 @@ In de Windowsverkenner ziet dat er als volgt uit:
 ## Installatie GeoDMS software
 GeoDMS wordt gebruikt als de grafische user interface (GUI) van het model. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
   
-* Browse naar [deze webpagina](https://www.geodms.nl/GeoDms_Setups) en selecteer: GeoDms Version 7.206 for x64
+* Browse naar [deze webpagina](https://www.geodms.nl/Older_GeoDMS_versions#2019-12-04:_GeoDms_Version_7.206_for_x64) en selecteer: GeoDms Version 7.206 for x64
 * Installeer het setup bestand.
 * Kies tijdens de installatie van GeoDMS voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
