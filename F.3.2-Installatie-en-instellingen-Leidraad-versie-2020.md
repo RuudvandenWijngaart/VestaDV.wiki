@@ -1,11 +1,11 @@
-De Leidraad versie van Vesta MAIS heeft een afwijkende installatie van de default versie van Vesta MAIS. De stappen om de Leidraad versie **jaargang 2020** te installeren worden in dit onderdeel uitgelegd. De systeemvereisten voor de Leidraad versie zijn hetzelfde als de default versie van Vesta MAIS met uitzondering van de benodigde harddisk ruimte. Zie voor de systeemvereisten [[onderdeel B.1|B.1 Installeren]].
+De Leidraad-versie van Vesta MAIS heeft een afwijkende installatie van de default-versie van Vesta MAIS. De stappen om de Leidraad-versie **jaargang 2020** te installeren worden in dit onderdeel uitgelegd. De systeemvereisten voor de Leidraad-versie zijn hetzelfde als de default versie van Vesta MAIS met uitzondering van de benodigde harddisk ruimte. Zie voor de systeemvereisten [[onderdeel B.1|B.1 Installeren]].
 
-## Installatie van Vesta MAIS Leidraad versie jaargang 2020
-Om de met de Leidraad versie van Vesta MAIS te werken dienen de volgende stappen doorlopen te worden:
+## Installatie van Vesta MAIS Leidraad-versie jaargang 2020
+Om de met de Leidraad-versie van Vesta MAIS te werken dienen de volgende stappen doorlopen te worden:
 
 **1. Aanmaken folderstructuur**
 
-_Optioneel_: De Leidraad versie kan naast de default versie van Vesta MAIS geïnstalleerd worden, door dezelfde folderstructuur te gebruiken. Het aanmaken van een nieuwe folderstructuur is in principe niet nodig. Echter, om het overzicht te bewaren tussen de verschillende versies kan het handig zijn om een eigen nieuwe folderstructuur te maken voor de Leidraad versie. Zie hiervoor de volgende stappen. Als je de default versie van het model niet hebt geïnstalleerd is het noodzakelijk om de volgende stappen doorlopen te worden.
+_Optioneel_: De Leidraad-versie kan naast de default versie van Vesta MAIS geïnstalleerd worden, door dezelfde folderstructuur te gebruiken. Het aanmaken van een nieuwe folderstructuur is in principe niet nodig. Echter, om het overzicht te bewaren tussen de verschillende versies kan het handig zijn om een eigen nieuwe folderstructuur te maken voor de Leidraad-versie. Zie hiervoor de volgende stappen. Als je de default versie van het model niet hebt geïnstalleerd is het noodzakelijk om de volgende stappen doorlopen te worden.
 
 * Maak een hoofdfolder onder de root van de schijf (bijv. `C:\`) aan genaamd `Vesta-Leidraad-2020` of kies een eigen gekozen naam en bovenliggende folderstructuur. 
 * Maak in de folder `Vesta-Leidraad-2020` de volgende folders aan: `PD` en `LD`. PD staat voor Project Directory en LD staat voor Local Data.
@@ -31,7 +31,7 @@ In de Windowsverkenner ziet dat er als volgt uit:
 [[images/mapstructuur_vestaleidraad2020.jpg]]
 
 ## Installatie GeoDMS software
-GeoDMS wordt gebruikt als de grafische user interface (GUI) van het model. De Leidraad versie van Vesta MAIS gebruikt een afwijkende GeoDMS versie in vergelijking met de default versie van Vesta MAIS. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
+GeoDMS wordt gebruikt als de grafische user interface (GUI) van het model. De Leidraad-versie van Vesta MAIS gebruikt een afwijkende GeoDMS versie in vergelijking met de default versie van Vesta MAIS. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
 
 * Browse naar [deze webpagina](http://wiki.objectvision.nl/index.php/GeoDms_Setups) en selecteer: GeoDMS Version 7.206.
 * Klik vervolgens in het volgende scherm op _x64_ om GeoDMS te downloaden.
@@ -43,7 +43,7 @@ GeoDMS wordt gebruikt als de grafische user interface (GUI) van het model. De Le
 De installatie van de Crimson Editor (ten behoeve van het raadplegen van de code) en Python (voor de verwerking van de resultaten) wijken niet af van de default versie van Vesta MAIS. Ook de handelingen voor het updaten van het model wijken niet af. Voor deze stappen verwijzen we je door naar [[onderdeel B.1|B.1 Installeren]]. Indien deze stappen al doorlopen zijn voor de installatie van de default versie van Vesta MAIS hoeven de stappen niet nogmaals doorlopen te worden.
 
 ## Instellingen Aanpassen
-Na installatie van de Leidraad versie van Vesta MAIS dienen de juiste instellingen gekozen te worden. De onderstaande afbeeldingen laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand 'GeoDmsGui.exe' (versie 7.206) verschijnt de vrijwel lege GUI-interface.
+Na installatie van de Leidraad-versie van Vesta MAIS dienen de juiste instellingen gekozen te worden. De onderstaande afbeeldingen laten de stappen zien die doorlopen dienen te worden om de instellingen aan te passen. Na openen van het bestand 'GeoDmsGui.exe' (versie 7.206) verschijnt de vrijwel lege GUI-interface.
 
 * Vervolgens dient een model file geopend te worden waarin de model configuratie waarden zijn opgeslagen. Kies voor de menu-optie 'File' en vervolgens in het uitklapmenu voor 'Open Configuration File'.
      
