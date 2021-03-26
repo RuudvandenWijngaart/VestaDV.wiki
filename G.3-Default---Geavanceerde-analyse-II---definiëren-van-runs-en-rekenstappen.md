@@ -45,7 +45,7 @@ Nu hebben we ingesteld dat de aangemaakte runfile genaamd 'NewRun' gebruikt maak
 ### Aanpassen BioWKK optie vanaf 2040
 1. Om nogmaals een verandering in de toekomst door te voeren moeten we een extra rekenstap toevoegen. Open wederom het bestand RekenstapNR.dms met de crimson editor (locatie: `%ProjDir%\Runs\DefaultSettings\RekenstapNR.dms`).
 
-2. Maak in RekenstapNR.dms een nieuwe container aan met de naam 'Stap_2'. Vanwege de overervingsstructuur dient enkel de aangepaste instellingen gedefinieerd te worden. In dit geval gaat het dus om enkel de gebiedsopties aan te passen. Kopieer de code van de gebiedsopties uit 'Stap_1' en plak deze onder 'Stap_3'. Verwijder tot slot de BioWKK optie (zie afbeelding hieronder). _Let op, de container gebiedsopties wordt aangeroepen vanuit de container voorkeuren, dit betekent dat ook de container voorkeuren moet worden aangeroepen in je aangemaakte stap 2. Controleer vervolgens of alle `}` correct zijn geplaatst en alle containers sluiten._
+2. Maak in RekenstapNR.dms een nieuwe container aan met de naam 'Stap_2'. Vanwege de overervingsstructuur dient enkel de aangepaste instellingen gedefinieerd te worden. In dit geval gaat het dus om enkel de gebiedsopties aan te passen. Kopieer de code van de gebiedsopties uit 'Stap_1' en plak deze onder je zelfgemaakte container 'Stap_2'. Verwijder tot slot de BioWKK optie (zie afbeelding hieronder). _Let op, de container gebiedsopties wordt aangeroepen vanuit de container voorkeuren, dit betekent dat ook de container voorkeuren moet worden aangeroepen in je aangemaakte stap 2. Controleer vervolgens of alle `}` correct zijn geplaatst en alle containers sluiten._
 
 [[images/advuse_toekomst.jpg]] 
 
