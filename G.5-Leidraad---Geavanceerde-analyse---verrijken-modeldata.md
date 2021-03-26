@@ -26,6 +26,8 @@ De Startanalyse is een analyse uitgevoerd op het niveau van Nederland, gebruik m
 
 3. In de Crimson editor kan je vervolgens op regel 275 van Kengetallen.dms het percentage jaarlijkse onderhoudskosten over de totale investering aanpassen naar; `0.02[_yr]`
 
+_Let op, het aanpassen van het studiegebied heeft gevolgen voor de (ruimtelijke)data die het model inlaad. Zie voor uitleg onderdeel [[D.4 Regionaal rekenen]]._
+
 ### Kosten verzwaren elektriciteitsnet aansluitingen
 1. Open een willekeurig runfile met de GUI, bijvoorbeeld S1a_B_LuchtWP.dms. _Noot: de instellingen worden aangeroepen door alle runfiles (lees sub-strategieën, daarom maakt het niet uit welke runfile je opent._
 
