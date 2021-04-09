@@ -1,11 +1,16 @@
 In dit onderdeel worden verschillende usecases behandeld. De usecases zijn bedoelt als oefening, zodat de gebruiker in aanraking komt met zowel de basis als geavanceerde handelingen om het model te besturen. Tevens geven de usecases de gebruiker een indruk van de verschillende doeleinden waar het model voor gebruikt kan worden.
 
-**Bij deze usecases is gebruik gemaakt van de volgende software versies:**
+**Bij de default usecases is gebruik gemaakt van de volgende software versies:**
 * Model: _Vesta MAIS 5.0 (Mar, 2021)_
-* SourceData: _versie 50 (Mar, 2021)_
+* SourceData: _202103_SD50 (Mar, 2021)_
 * GeoDMS GUI: _versie 7.206 (Dec, 2019)_
 
-**Onderdeel F is als volgt opgebouwd:**
+**Bij de Leidraad usecases is gebruik gemaakt van de volgende software versies:**
+* Model: _VestaStartanalyse2020 (Sep, 2020)_
+* SourceData: _SourceData50 (Sep, 2020)_
+* GeoDMS GUI: _versie 7.206 (Dec, 2019)_
+
+**Onderdeel G is als volgt opgebouwd:**
 
 Onderdelen G1 t/m G4 bevatten usecases voor specifiek de default-versie van Vesta MAIS. Deze usecases zijn ook toepasbaar op de Leidraad-versie, echter de antwoorden en de stappen om tot de antwoorden te komen kunnen afwijken t.o.v. de default-versie.
 
