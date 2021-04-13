@@ -27,6 +27,12 @@ Het model maakt  veel gebruik van afgekorte variabelen om de resultaten te prese
 
 ## GUI
 
+### Navigeren van het model (de GUI) naar het functioneel ontwerp
+Het is mogelijk om vanuit de GUI naar het het functioneel ontwerp te navigeren op basis van een selectie van een onderwerp in de GUI. Het FO wordt dan geopend op de pagina waar het betreffende onderwerp dat je hebt geselecteerd in de GUI wordt besproken. Het procedé is alsvolgt:
+1. Selecteer eerst een GUI container-item dat je graag wilt nazoeken in het FO.
+2. Navigeer vervolgens naar de detailpages van dit specifieke container-item. Je vindt de detailpages aan de rechterzijde van je scherm.
+3. Open het metadata tabblad in de detailpages.
+
 ### Meerdere resultaten weergeven met GUI
 
 Resultaten in de GUI kunnen naast elkaar weergegeven worden in één overzicht via de 'table view'. In het figuur hieronder hebben we de resultaten weergegeven m.b.t. de metervraag naar warmte van warmtenetten per buurt in 2030 (`/Resultaten/R2_2030/EnergyResults/Metervraag/gebouwen/WarmteKoudeLevering/V_warmte`). Na het openen van deze resultaten met de 'table view' zien we alleen de metervraag variabele met een ID variabele (die de buurten representeren). Indien we willen weten welke buurten hoort bij de betreffende metervraag kunnen we hulpvariabelen slepen in de 'table view'. In het figuur hieronder hebben we vervolgens de variabele 'BU_NAAM' en ‘GM_NAAM’ in het overzicht gesleept (`/Invoer/RuimtelijkeData/StudieGebied/Buurt/[BU_NAAM en GM_NAAM]/`). Nu zien we bij welke buurt en gemeente de metervraag naar warmte hoort.
