@@ -9,6 +9,8 @@ Voordat u aan de slag gaat met Vesta MAIS, willen we u vragen om wat eenvoudige 
 Dit is geheel vrijblijvend, maar u zou ons er wel mee helpen. 
 Dan volgen nu de stappen om het Vesta MAIS-model te installeren.
 
+_**18-1-2022: momenteel ondersteunt Ecorys PBL bij het beheren van Info-Vesta@pbl.nl. Als u liever niet wilt dat Ecorys uw bericht aan Info-Vesta@pbl.nl inziet, dient u dit expliciet aan te geven in uw bericht.**_
+
 ## Technische vereisten
 
 Ten behoeve van de installatie is het noodzakelijk om over de volledige admin-rechten op de laptop te beschikken.
@@ -22,7 +24,7 @@ b.       HD/SSD: minimaal 30 Gb beschikbaar, waarvan:
   
 De software-vereisten voor het installeren en runnen van Vesta MAIS zijn:  
 a.       Operating system: 64 bits versie van Windows x64  
-b.       Windows versie: 10 en Windows 2008 server zijn getest en werken correct. Andere Windows versies draaien Vesta MAIS mogelijk ook correct. Bij eventuele problemen met het runnen van Vesta MAIS wanneer u een andere versie van Windows gebruikt kunt u contact opnemen via Info-Vesta@pbl.nl.
+b.       Windows versie: 10 en Windows 2008 server zijn getest en werken correct. Andere Windows versies draaien Vesta MAIS mogelijk ook correct.
   
 ## Installatie Vesta MAIS
 Alvorens met Vesta MAIS te kunnen werken dienen de volgende drie stappen doorlopen te worden:
