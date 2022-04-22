@@ -11,7 +11,7 @@ _Optioneel_: De Leidraad-versie kan naast de default versie van Vesta MAIS geïn
 * Maak in de folder `Vesta-Leidraad-2020` de volgende folders aan: `PD` en `LD`. PD staat voor Project Directory en LD staat voor Local Data.
 
 **2. Installatie VestaDV-Leidraad-2020 project map:**
-* Ga naar de ['VestaLeidraad2020' branch](https://github.com/RuudvandenWijngaart/VestaDV/tree/VestaStartanalyse2020) op de 'code' pagina van Github en klik op de groene knop "Clone or Download" en kies voor "Download zip".
+* Ga naar de ['VestaStartanalyse2020' branch](https://github.com/RuudvandenWijngaart/VestaDV/tree/VestaStartanalyse2020) op de 'code' pagina van Github en klik op de groene knop "Clone or Download" en kies voor "Download zip".
 * Plaats de uitgepakte bestanden (de map VestaDV-VestaStartanalyse2020) in de map genaamd `PD`.
 
 **3. Installatie Vesta Leidraad 2020 SourceData:**
