@@ -3,12 +3,12 @@ Het Vesta MAIS-model kan gebruikt worden om de effecten van de warmtetransitie i
 
 * De energieprestaties: het aandeel van fossiele/duurzame energiemix.
 * Kosten: de kosten die de gebouw- en gebiedsmaatregelen omvatten.
-* CO2-emmisies: De omvang van de CO2-emissies wanneer deze gebouw- en gebiedsmaatregelen in werking zijn gesteld.
+* CO2-emmisies: de omvang van de CO2-emissies wanneer deze gebouw- en gebiedsmaatregelen in werking zijn gesteld.
 
 Om de warmtetransitie voor een gebied door te rekenen maakt het model gebruik van verschillende uitgangspunten en scenario’s. Deze uitgangspunten en scenario’s vormen de ‘knoppen’ in het model waaraan gedraaid kan worden. Hier presenteren we enkele belangrijke ‘knoppen’ die interessant zouden zijn om het effect ervan te onderzoeken:
 
-* Energieprijzen: varianten in de opbouw van toekomstige energieprijzen en differentiatie van fossiele en duurzame energieprijzen (subsidie). Hiermee kan onderzocht worden hoe de ontwikkeling van de warmtetransitie afhankelijk is van de energieprijzen.
-* Warmtevoorzieningsmaatregelen: Bepaalde maatregelen “uitzetten”. Hiermee kan onderzocht worden wat er gebeurd met de ontwikkeling van de warmtetransitie als een bepaalde maatregel niet in overweging wordt genomen.
+* Energieprijzen: differentiëren van fossiele en duurzame energieprijzen (bijv. middels belastingen en subsidies). Hiermee kan onderzocht worden hoe de ontwikkeling van de warmtetransitie afhankelijk is van de energieprijzen.
+* Warmtevoorzieningsmaatregelen: bepaalde maatregelen “uitzetten”. Hiermee kan onderzocht worden wat er gebeurd met de ontwikkeling van de warmtetransitie als een bepaalde maatregel niet in overweging wordt genomen.
 
 ### Wat kan ik niet met het model?
 Net als elk ander model kent Vesta MAIS beperkingen. Bij de toepassing van Vesta MAIS is het belangrijk om te beseffen dat de nadruk van het model ligt op de warmtevoorziening van de gebouwde omgeving. De glastuinbouw wordt ook meegenomen in het model vanwege mogelijke synergie en/of concurrentie met de gebouwde omgeving voor warmte- en koudenetten. De focus binnen Vesta MAIS ligt op de warmtevraag, al wordt de elektriciteitsvraag wel degelijk meegenomen. De elektriciteitsvraag gerelateerd aan apparaten en verlichting wordt standaard als constant verondersteld per gebouw. De gebruiker kan deze elektriciteitsvraag echter beïnvloeden door een besparingsfactor per zichtjaar op te geven. De elektriciteitsvraag gerelateerd aan warmtepompen wordt wel apart gemodelleerd in het model, evenals de elektriciteitsproductie door micro-WKK en zon-PV.
