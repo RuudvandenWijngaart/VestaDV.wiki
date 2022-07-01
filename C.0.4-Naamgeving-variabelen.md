@@ -85,21 +85,37 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * _l: laagbouw
 * _h: hoogbouw
 
-### TODO
-*woniningen_bag.csv
+### Gebouweigenschappen
+* type_str: variabele naam voor aanduiding bouwtype, bijvoorbeeld 2-onder-1-kap woning
+* bouwjaar_str: variabele naam voor aanduiding bouwjaar, bijvoorbeeld 1975-1991
+* defaultlabel: verwacht energielabel bij combinatie van type bebouwing en het bouwjaar
+* Vrv_[label]: warmtevraag voor ruimteverwarming onder een bepaald schillabel (bijv. schillabel C)
+* Vvent_: ventilatievraag
+* Vww_: warmtevraag voor warmwater (tapwater)
+* Ve_: elektriciteitsvraag voor elektrische apparatuur
+* Vk_: koudevraag
+* _asl: vaste warmtevraagcomponent per aansluiting
+* _opp: variabele warmtevraagcomponent per vloeroppervlak
 * R_dakopp: aandeel dakoppervlak dat gebruikt kan worden voor energieopwek
-* R_stapel: gemiddeld aantal bouwlagen pe bouwtype
+* R_stapel: gemiddeld aantal bouwlagen per bouwtype
+
+### Gebouwspecifieke kostencomponenten
+* Ki_S[labelX][labelY]: investeringskosten voor schillabelsprong van label X naar label Y. Bijvoorbeeld Ki_SGC presenteert de investeringskosten voor een sprong van schillabel G naar C.
+* _max_: maximale kosteninschatting
+* _min_: minimale kosteninschatting
+* _asl: vaste kosten per aansluiting
+* _opp: variabele kosten per vloeroppervlak
 
 ## Warmtetechnieken
 ### Gebouw installaties
 * Zon_PV : zonnepanelen
 * Zon_V: zonneboiler
-* HR: Hoogrendementsketel
+* HR: googrendementsketel
 * mWKK : micro warmte kracht koppeling
 * EWV: elektrische weerstandsverwarming
-* eWP_lw: Lucht-water warmtepomp
-* eWP_ww: Water-water warmtepomp
-* eWP_bw: Bodem-water warmtepomp 
+* eWP_lw: lucht-water warmtepomp
+* eWP_ww: water-water warmtepomp
+* eWP_bw: bodem-water warmtepomp 
 * hWP: hybride warmtepomp
 * MTAS: middentemperatuurwarmte afgifte systeem
 * LTAS: lagetemperatuurwarmte afgifte systeem
@@ -125,10 +141,10 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 * eEffect_cap: additionele capaciteitsvraag elektriciteit als hulpenergie
 * COP: coefficient of performance
 
-### Installatie specifieke kostencomponenten
+### Installatiespecifieke kostencomponenten
 * _asl_: vaste kosten per aansluiting
 * _cap_: variabele kosten per vermogen (kW)
-* _opp_: variabele kosten per oppervlark (m2)
+* _opp_: variabele kosten per oppervlak (m2)
 * _min: minimale kosten inschatting
 * _max: maximale kosten inschatting
 * R_OH: ratio onderhoudskosten (ten opzichte van investeringskosten)
@@ -138,23 +154,23 @@ Deze pagina geeft een overzicht van afkortingen en terminologie die veelvuldig t
 
 ## Energieprijzen
 ### Actoren
-* KG_: Kleingebruiker
-* KMG_: Klein-Middelgroot gebruiker
-* MMG_: Midden-Middelgroot gebruiker
-* GG_: Grootgebruiker
-* GLAST_: Glastuinbouw
+* KG_: kleingebruiker
+* KMG_: klein-Middelgroot gebruiker
+* MMG_: midden-Middelgroot gebruiker
+* GG_: grootgebruiker
+* GLAST_: glastuinbouw
 
 ### Kostenpost
 Energiekostenposten worden in het model gevoerd met de eenheid EUR/kWh.
-* _PC_COM_EXCL_CO2: Commodity prijs excl. CO2
+* _PC_COM_EXCL_CO2: commodity prijs excl. CO2
 * _PC_CO2: CO2-kosten per kWh energie (` = P_CO2_KWH`)
-* _PC_DIS: Distributiekosten
-* _PC_TRANS: Transmissiekosten
-* _PC_NET: Totale net kosten (` = _PC_DIS + _PC_TRANS`)
+* _PC_DIS: distributienetkosten
+* _PC_TRANS: transmissienetkosten
+* _PC_NET: totale net kosten (` = _PC_DIS + _PC_TRANS`)
 * _PC_SDE: SDE-heffing
-* _PC_BEL: Energiebelasting
-* _PC_BTW: Belasting toegevoegde waarde (` = (_PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL) * 0.21`)
-* _P: Totale energieprijs (` = _PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL_ + PC_BTW`)
+* _PC_BEL: energiebelasting
+* _PC_BTW: belasting toegevoegde waarde (` = (_PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL) * 0.21`)
+* _P: totale energieprijs (` = _PC_COM_EXCL_CO2 + _PC_CO2 + _PC_NET + _PC_SDE +_PC_BEL_ + PC_BTW`)
 
 ### CO2 calculatie
 * P_CO2: CO2-prijs
