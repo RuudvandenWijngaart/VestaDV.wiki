@@ -2,9 +2,11 @@
 
 * **Locatie:** `/Invoer/RuimtelijkeData`
 
-* **Hoe werkt het?:** RuimtelijkeData bestaat uit informatie van de BAG, Ruimtelijke ontwikkeling bebouwing en Klimaat containers.
+* **Hoe werkt het?:** RuimtelijkeData bestaat uit informatie van de BAG, Ruimtelijke ontwikkeling bebouwing, warmtebronnen en klimaat.
 
 ## BAG
+**Locatie:** `/invoer/RuimtelijkeData/BAG`
+
 'BAG' staat voor de Basisregistratie Adressen en Gebouwen en zoals de naam al zegt is dit een database met daarin alle Adressen en Gebouwen in Nederland. Deze database wordt gevuld doordat gemeentes de gegevens over adressen en gebouwen centraal beschikbaar stellen in de BAG-database. Deze centrale BAG database wordt beheerd en landelijk ontsloten door het Kadaster. De BAG wordt gebruikt door verschillende organisaties voor verschillende doeleinden. Binnen Vesta MAIS wordt met name de ruimtelijke component van de BAG gebruikt voor de datamodel-objecten Pand (o.a. oppervlakte) en Verblijfsobject (o.a. functie).
 
 De BAG is een omvangrijke database en niet al deze data wordt gebruikt bij het draaien van Vesta MAIS. Dit is één van de redenen dat het PBL voor Vesta MAIS gebruik maakt van de BAG-tool, een instrument ontwikkeld door ObjectVision en de VU om de relevante gegevens voor Vesta MAIS en andere ruimtelijke modellen uit de centrale BAG database te halen en te coverteren naar een bruikbaar formaat (fss). In de BAG-tool wordt tevens informatie toegevoegd aangaande het woningtype op basis van de pandgeometrie en het aantal verdiepingen van het pand.
@@ -30,11 +32,10 @@ In de datum-folder staan vervolgens de volgende folders/bestanden:
 
 Voor panden is extra informatie nodig die niet standaard in de BAG zit. Het gaat om het woningtype en om het aantal verdiepingen van een pand. Deze zijn te koppelen in het snapshot proces in de BAG-tool.
 
-### Bronnen
-
 Op dit moment wordt de BAG van 1 januari 2020 meegeleverd met het Vesta MAIS-model. U kunt in de SourceData uw versie van de BAG nagaan.
 
 ## Ruimtelijke ontwikkeling bebouwing
+**Locatie:** `/invoer/RuimtelijkeData/Nieuwbouw` en `/invoer/RuimtelijkeData/Sloop`
 
 Zoals al beschreven in [[onderdeel A.2|A.2 Toepassingsgebied en beperkingen]] wordt de ruimtelijke ontwikkeling voor de gebouwde omgeving binnen Vesta MAIS gebaseerd op de WLO (referentie WLO). Hierbij wordt op basis van economische en demografische uitgangspunten de regionale ontwikkeling van sloop en nieuwbouw van woningen en utiliteit opgesteld. Deze ruimtelijke ontwikkeling kan afwijken van de verwachte ontwikkeling op lokaal of regionaal niveau en deze is daarom ook niet bedoeld voor een analyse op dit niveau. Het toevoegen van een geheel nieuwe ruimtelijke ontwikkeling (op lokale schaal) is op dit moment nog een arbeidsintensief proces, omdat er goed moet worden gekeken wat de plannen precies inhouden en daarna moeten deze nog worden vertaald naar geografische bestanden die gebruikt kunnen worden binnen Vesta MAIS.
 
@@ -60,6 +61,26 @@ Voor het aantal gesloopte woningen (Verblijfsobjecten) zie het aantal 0-waarden 
 `/TussenResultaten/J2020/BebouwingsComponenten/BestaandeWoning/RuimtelijkeVraagComponent/ResterendFactorBase`
 
 Nota bene: De **Utiliteit** en **Glastuinbouw** is op een gelijksoortige wijze geïmplementeerd.
+
+## Warmtebronnen
+**Locatie:** `/invoer/RuimtelijkeData/WarmteBronnen` en `/invoer/RuimtelijkeData/WarmteBronnen`
+
+Het Vesta MAIS-model leest ruimtelijke data in voor verschillende warmtebronnen. Dit betreffen datapunten als de locatie van de warmtebronnen en het bijbehorende vermogen van de warmtebron op een bepaalde locatie. Ruimtelijke data wordt ingelezen voor verschillende typen warmtebronnen:
+* MT-restwarmte
+* LT-restwarmte
+* Geothermie
+* WKO
+* TEO
+
+Elke type warmtebron heeft een eigen container met daarin de ruimtelijke data voor de warmtebron. De ruimtelijkedata voor MT- en LT-restwarmte is verkregen uit de [RVO warmteatlas](https://rvo.b3p.nl/viewer/app/Warmteatlas/v2). Deze data is samengesteld met behulp van het ECW, welke een uitvraag heeft gedaan aan Nederlandse gemeentes naar potentiele (rest)warmtebronnen. De ruimtelijke data voor geothermie is verkregen uit [ThermoGIS van TNO](https://www.thermogis.nl/). De ruimtelijke data voor WKO is verkregen uit de Open Warmteatlas van RVO. Tot slot, de ruimtelijke data voor TEO is gebaseerd op data van Stowa, Syntraal en Deltares.
+
+### Opzet bestand(en)
+
+De bestanden met de ruimtelijke data per type warmtebron zijn opgeslagen in de SourceData. Vanuit de SourceData wordt de ruimtelijk data van de warmtebronnen in het model geladen: `%SourceDataDir%\aanbod`. 
+
+Ruimtelijke data van de warmtebronnen geothermie, WKO en TEO (let op, de bestanden van TEO staan in de map WKO) zijn verwerkt als GIS bestanden. Als de gebruiker de geografische potentie van deze bronnen wilt aanpassen, dient gebruik gemaakt te worden van GIS software. Door een aanpassing te maken in de shapefile kan de gebruiker een nieuwe potentiekaart maken.
+
+Ruimtelijke data van MT- en LT-restwarmte (puntbronnen) is verwerkt in .csv bestanden. Als de gebruiker de locatie of vermogen van een restwarmtebron wilt aanpassen, dient gebruik gemaakt te worden van dataverwerking software als Excel. In Excel kan intuitief eigenschappen van bronnen aangepast worden, of nieuwe bronnen worden toegevoegd. Let op, de locatie van puntbronnen wordt gedefinieerd met X en Y coordinaten, conform het Rijksdriehoekscoördinaten systeem.
 
 
 
