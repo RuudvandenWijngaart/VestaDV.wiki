@@ -2,11 +2,13 @@
 
 * **Locatie:** `/Invoer/Kengetallen`
 
-* **Hoe werkt het?:** Zo wordt in de subcontainer 'Bebouwing' de warmtevraag van verschillende typen modelobjecten ingeladen. Andere subcontainers betreffen de container 'WarmteBronnen' waarbij niet-ruimtelijke gegevens over verschillende type warmtebronnen worden ingelezen. In de subcontainer 'Leercurves' vindt men de kostencurves welke een inschatting geven van de kostenontwikkeling van verschillende technologieën. De containers 'Infra' en 'Onderhoud' geven informatie over de fysieke infrastructuren die zijn meegenomen in het Vesta MAIS-model. Op deze pagina gaan we ter illustratie dieper in op de eerste subcontainer, waarin kengetallen voor de warmtevraag zijn verzameld.
+* **Hoe werkt het?:** Zo wordt in de subcontainer 'Bebouwing' de warmtevraag van verschillende typen modelobjecten ingeladen. Andere subcontainers betreffen de container 'WarmteBronnen' waarbij niet-ruimtelijke gegevens over verschillende type warmtebronnen worden ingelezen. In de subcontainer 'Leercurves' vindt men de kostencurves welke een inschatting geven van de kostenontwikkeling van verschillende technologieën. De containers 'Infra' en 'Onderhoud' geven informatie over de fysieke infrastructuren die zijn meegenomen in het Vesta MAIS-model. Op deze pagina gaan we ter illustratie dieper in op de eerste subcontainer, waarin kengetallen voor de warmtevraag zijn verzameld. Voor de naamgeving van variabelen wordt vaak gebruik gemaakt van afkortingen. Zie onderdeel [[C.0.4 Naamgeving variabelen]] voor een beschrijving voor een groot deel van deze afkortingen.
+
 
 ## Bebouwing kengetallen
+**Locatie**: `/Invoer/Kengetallen/Bebouwing`
 
-In bijvoorbeeld de container `/Invoer/Kengetallen/Bebouwing` worden energiekentallen-bestanden ingelezen ten behoeve van het inschatten van de warmtevraag van de verschillende bebouwingscomponenten. De databestanden zijn op uw computer terug te vinden op de volgende locatie: `%ProjDataDir%\data`
+In de container worden energiekentallen-bestanden ingelezen ten behoeve van het inschatten van de warmtevraag van de verschillende bebouwingscomponenten. De databestanden zijn op uw computer terug te vinden op de volgende locatie: `%ProjDataDir%\data`
 
 Op dit moment staan hier verschillende .csv-bestanden, waarbij de energiekentallen worden beschreven in de volgende bestanden:
 -	20200615_Glastuinbouw_BAG
