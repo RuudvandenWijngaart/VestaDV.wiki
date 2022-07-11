@@ -70,6 +70,7 @@
 * [[G.4 Default - Geavanceerde analyse III - aanpassen en aanmaken warmtetechnieken]]
 * [[G.5 Leidraad - Basis analyse - aanpassen aannames]]
 * [[G.6 Leidraad - Geavanceerde analyse - verrijken modeldata]]
+* [[G.7 Leidraad – Geavanceerde analyse II – runs en rekenstappen]]
 
 [[H) Documentatie Vesta wiki versies]]
 
