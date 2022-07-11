@@ -32,3 +32,19 @@ Totale warmtevraag (GJ) = Vrv_D_asl  + (Vrv_D_opp * 100) + Vww_asl + (Vww_opp * 
 Tip: gebruik [[[C.0.4-Naamgeving-variabelen]]](https://github.com/RuudvandenWijngaart/VestaDV/wiki/C.0.4-Naamgeving-variabelen) om te zoeken naar de variabelen die de kosten voor de schillabelsprongen en de warmtevraag voor ruimteverwarming specificeren.
 De volgende tabel laat de gemiddelde waarden (aangegeven met de letter ‘M’) zien van de relevante variabelen voor gebouwtype ‘vrijstaande woning’ met bouwperiode ‘1975 – 1991’. Deze waarden komen uit het databestand ‘20200827_Woningen_BAG.csv’. De waarden worden in dit voorbeeld vermenigvuldigd met factor ‘F’ om tot de gewenste waarden te komen.
 
+Variabele | Gemiddelde (M) | Factor (F) | Gecorrigeerde waarde (M*F) 
+-- | -- | -- | -- 
+Vrv_C_asl | 24,18 | 1,05 | 25,39
+Vrv_C_opp | 0,18 | 1,05 | 0,19
+Vrv_B_asl | 11,88 | 1,05 | 12,47
+Vrv_B_opp | 0,18 | 1,05 | 0,19
+Vrv_A_asl | 19,90 | 1,05 | 20,90
+Vrv_A_opp | 0,16 | 1,05 | 0.17
+Ki_SCB_min_asl | 7114,10 | 1,1 | 7825,51
+Ki_SCB_min_opp | 23,43 | 1,1 | 25,78
+Ki_SCB_max_asl | 11145,91 | 1,1 | 12260,50
+Ki_SCB_max_opp | 29,94 | 1,1 | 32,93
+Ki_SCA_min_asl | 28247,75 | 1,1 | 31072,52
+Ki_SCA_min_opp | 49,21 | 1,1 | 54,14
+Ki_SCA_max_asl | 51158,62 | 1,1 | 56274,48
+Ki_SCA_max_opp | 0,00 | 1,1 | 0,00
