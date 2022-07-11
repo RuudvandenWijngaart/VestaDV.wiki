@@ -69,9 +69,9 @@
 * [[G.3 Default - Geavanceerde analyse II - definiëren van runs en rekenstappen]]
 * [[G.4 Default - Geavanceerde analyse III - aanpassen en aanmaken warmtetechnieken]]
 * [[G.5 Default - Geavanceerde analyse IV - aanpassen gebouweigenschappen]]
-* [[G.5 Leidraad - Basis analyse - aanpassen aannames]]
-* [[G.6 Leidraad - Geavanceerde analyse - verrijken modeldata]]
-* [[G.7 Leidraad – Geavanceerde analyse II – runs en rekenstappen]]
+* [[G.6 Leidraad - Basis analyse - aanpassen aannames]]
+* [[G.7 Leidraad - Geavanceerde analyse I - verrijken modeldata]]
+* [[G.8 Leidraad – Geavanceerde analyse II – runs en rekenstappen]]
 
 [[H) Documentatie Vesta wiki versies]]
 
