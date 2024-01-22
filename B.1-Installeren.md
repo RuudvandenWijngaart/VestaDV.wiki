@@ -56,11 +56,14 @@ In de Windowsverkenner ziet dat er als volgt uit:
 ## Installatie GeoDMS software
 GeoDMS wordt gebruikt als de grafische user interface (GUI) van het model. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
   
-* Browse naar [deze webpagina](https://www.geodms.nl/Older_GeoDMS_versions#2019-12-04:_GeoDms_Version_7.206_for_x64) en selecteer: GeoDms Version 7.206 for x64
+* Browse naar [deze webpagina](https://github.com/ObjectVision/GeoDMS/releases/tag/v8.044).
+* Download het bestand GeoDms8044-Setup-x64.exe.
 * Installeer het setup bestand.
 * Kies tijdens de installatie van GeoDMS voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
-[[images/setup_geodms7206.jpg]] 
+
+![geodmsv8044](https://github.com/RuudvandenWijngaart/VestaDV/assets/106243975/d0b2b7c8-9ee6-4d54-8d34-1b3aecc04430)
+
 
 ## Installatie overige software
 Twee additionele software programma's zijn nodig om het Vesta MAIS-model volledig te kunnen besturen:
