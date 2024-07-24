@@ -33,7 +33,7 @@ In de Windowsverkenner ziet dat er als volgt uit:
 ## Installatie GeoDMS software
 GeoDMS wordt gebruikt als de grafische user interface (GUI) van het model. De Leidraad-versie van Vesta MAIS gebruikt een afwijkende GeoDMS versie in vergelijking met de default versie van Vesta MAIS. De volgende stappen dienen genomen te worden voor de installatie van GeoDMS:
 
-* Browse naar [deze webpagina](https://www.geodms.nl/Older_GeoDMS_versions#2019-12-04:_GeoDms_Version_7.206_for_x64) en selecteer: GeoDMS Version 7.206.
+* Browse naar [deze webpagina](https://[geodms.nl/docs/older-versions.html](https://geodms.nl/docs/older-versions.html)) en selecteer: GeoDMS Version 7.206.
 * Klik vervolgens in het volgende scherm op _x64_ om GeoDMS te downloaden.
 * Kies tijdens de installatie van GeoDMS voor de default voorgestelde bestandslocaties indien er geen reden is om hiervan af te wijken.
 
